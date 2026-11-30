@@ -252,9 +252,13 @@
         <button type="button" class="ds-pill" data-ds-cat="SEC">SEC</button>
         <button type="button" class="ds-pill" data-ds-cat="HEARTBEAT">HEARTBEAT</button>
       </div>
-      <div class="row-between">
-        <input id="mirror-ds-sym" class="intake-input mono" style="max-width:170px;font-size:13px;padding:6px 8px;" type="text" autocapitalize="characters" placeholder="Filter ticker…">
-        <button type="button" class="btn" id="btn-copy-stream">📋 Copy Stream</button>
+      <div class="row-between" style="flex-wrap:wrap;gap:6px;">
+        <input id="mirror-ds-sym" class="intake-input mono" style="max-width:160px;font-size:13px;padding:6px 8px;" type="text" autocapitalize="characters" placeholder="Filter ticker…">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button type="button" class="btn" id="btn-popout-stream" title="Pop out live auto-updating Decision-Making Transcript Window" style="border-color:rgba(14,165,233,0.45);color:var(--cyan);">⤢ Transcript Window</button>
+          <button type="button" class="btn" id="btn-download-stream" title="Download full session Decision-Making Transcript (.md)">⬇ Transcript .md</button>
+          <button type="button" class="btn" id="btn-copy-stream">📋 Copy</button>
+        </div>
       </div>
       <div class="ds-log" id="mirror-ds-log" role="log" aria-live="polite"></div>
       <div class="stat-sub mono" id="mirror-ds-foot">Session: — · Read-only (0% execution)</div>
@@ -879,6 +883,7 @@
       });
       if (pill) pill.textContent = `${filtered.length} / ${ds?.total_events ?? entries.length} EVENTS`;
       if (foot) foot.textContent = `Session: ${ds?.session_date_et || '—'} · Updated: ${ds?.updated_at_et || '—'} · Read-only (0% execution)`;
+      syncPopoutTranscriptWindow(ds);
       box.replaceChildren();
       if (!filtered.length) {
         const em = document.createElement('div');
@@ -970,14 +975,103 @@
         renderDecisionStream(currentSnap?.decision_stream);
       });
     }
+    function buildDecisionTranscriptMarkdown(ds) {
+      const entries = Array.isArray(ds?.entries) ? ds.entries : [];
+      const sess = ds?.session_date_et || selectedDate || 'SESSION';
+      const counts = ds?.counts_by_category || ds?.counts || {};
+      const lines = [
+        `# BULLY_SCAN 7.0 — Live Decision-Making Process Transcript (${sess})`,
+        ``,
+        `- **Session Date (ET)**: \`${sess}\``,
+        `- **Updated (ET)**: \`${ds?.updated_at_et || 'Live'}\``,
+        `- **Safety Mode**: \`PAPER_ONLY\` (\`trading_enabled: false\`)`,
+        `- **Total Events**: \`${ds?.total_events ?? entries.length}\` (ADMITTED=\`${counts.ADMITTED ?? 0}\` · BLOCKED=\`${counts.BLOCKED ?? 0}\` · RATCHET=\`${counts.RATCHET ?? 0}\` · TRADE=\`${counts.TRADE ?? 0}\` · SHOCKWAVE=\`${counts.SHOCKWAVE ?? 0}\` · SEC=\`${counts.SEC ?? 0}\`)`,
+        ``,
+        `## Chronological Decision-Making Stream`,
+        ``
+      ];
+      entries.forEach(e => {
+        const syms = Array.isArray(e.symbols) && e.symbols.length ? ` (\`${e.symbols.join(', ')}\`)` : '';
+        lines.push(`- **[${e.ts_et || ''}] [${e.category || 'EVENT'}]**${syms} — ${e.summary || ''}`);
+        if (e.detail) lines.push(`  - *Reasoning / Rule Provenance*: \`${e.detail}\``);
+      });
+      return lines.join('\n') + '\n';
+    }
+
+    let popoutTranscriptWin = null;
+    function syncPopoutTranscriptWindow(ds) {
+      if (!popoutTranscriptWin || popoutTranscriptWin.closed) return;
+      try {
+        const doc = popoutTranscriptWin.document;
+        const logEl = doc.getElementById('popout-tx-log');
+        const metaEl = doc.getElementById('popout-tx-meta');
+        if (!logEl || !metaEl) return;
+        const entries = Array.isArray(ds?.entries) ? ds.entries : [];
+        const counts = ds?.counts_by_category || ds?.counts || {};
+        metaEl.textContent = `Session: ${ds?.session_date_et || '—'} · Updated: ${ds?.updated_at_et || '—'} · Events: ${entries.length} (ADMITTED=${counts.ADMITTED ?? 0} · BLOCKED=${counts.BLOCKED ?? 0} · RATCHET=${counts.RATCHET ?? 0} · TRADE=${counts.TRADE ?? 0} · SHOCKWAVE=${counts.SHOCKWAVE ?? 0} · SEC=${counts.SEC ?? 0}) · PAPER ONLY (trading_enabled: false)`;
+        logEl.innerHTML = entries.slice().reverse().map(e => {
+          const cat = String(e.category || 'HEARTBEAT').toUpperCase();
+          return `<div class="tx-row tx-${escHtml(cat)}">
+            <div class="tx-head"><span class="tx-ts">${escHtml(e.ts_et || '')}</span> <span class="tx-cat">${escHtml(cat)}</span></div>
+            <div class="tx-sum">${escHtml(e.summary || '')}</div>
+            ${e.detail ? `<div class="tx-det">${escHtml(e.detail)}</div>` : ''}
+          </div>`;
+        }).join('');
+      } catch (_) {}
+    }
+
+    if ($('btn-popout-stream')) {
+      $('btn-popout-stream').onclick = () => {
+        popoutTranscriptWin = window.open('', 'bully_decision_transcript', 'width=980,height=820,resizable=yes,scrollbars=yes');
+        if (!popoutTranscriptWin) return;
+        const doc = popoutTranscriptWin.document;
+        doc.open();
+        doc.write(`<!doctype html><html><head><meta charset="utf-8"><title>BULLY_SCAN 7.0 — Live Decision-Making Transcript</title>
+        <style>
+          body{margin:0;padding:18px;background:#060a12;color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;}
+          h1{font-size:17px;margin:0 0 6px 0;color:#38bdf8;}
+          #popout-tx-meta{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#94a3b8;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #1e293b;}
+          .tx-row{padding:8px 10px;margin-bottom:6px;border-radius:6px;background:#0f172a;border-left:3px solid #475569;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;}
+          .tx-ADMITTED,.tx-TRADE{border-left-color:#22c55e;background:rgba(34,197,94,0.08);}
+          .tx-BLOCKED{border-left-color:#ef4444;background:rgba(239,68,68,0.08);}
+          .tx-RATCHET{border-left-color:#f59e0b;background:rgba(245,158,11,0.08);}
+          .tx-SHOCKWAVE,.tx-SEC{border-left-color:#38bdf8;background:rgba(56,189,248,0.08);}
+          .tx-head{font-size:11px;color:#94a3b8;margin-bottom:3px;}
+          .tx-cat{font-weight:700;color:#e2e8f0;padding:1px 6px;border-radius:4px;background:#1e293b;}
+          .tx-sum{color:#f8fafc;font-weight:600;line-height:1.4;}
+          .tx-det{color:#94a3b8;font-size:11px;margin-top:3px;line-height:1.35;}
+        </style></head><body>
+          <h1>🧠 BULLY_SCAN 7.0 — Live Decision-Making Process &amp; Session Transcript</h1>
+          <div id="popout-tx-meta">Connecting to live engine stream…</div>
+          <div id="popout-tx-log"></div>
+        </body></html>`);
+        doc.close();
+        syncPopoutTranscriptWindow(currentSnap?.decision_stream);
+      };
+    }
+
+    if ($('btn-download-stream')) {
+      $('btn-download-stream').onclick = () => {
+        const ds = currentSnap?.decision_stream;
+        const md = buildDecisionTranscriptMarkdown(ds);
+        const sess = ds?.session_date_et || selectedDate || 'session';
+        const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `DECISION_TRANSCRIPT_${sess}.md`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      };
+    }
+
     if ($('btn-copy-stream')) {
       $('btn-copy-stream').onclick = async () => {
-        const entries = Array.isArray(currentSnap?.decision_stream?.entries) ? currentSnap.decision_stream.entries : [];
-        const txt = entries.map(e => `[${e.ts_et || ''}] [${e.category || ''}] ${e.summary || ''}`).join('\n');
+        const md = buildDecisionTranscriptMarkdown(currentSnap?.decision_stream);
         try {
-          await navigator.clipboard.writeText(txt || 'No events');
+          await navigator.clipboard.writeText(md || 'No events');
           $('btn-copy-stream').textContent = '✓ Copied';
-          setTimeout(() => { $('btn-copy-stream').textContent = '📋 Copy Stream'; }, 1400);
+          setTimeout(() => { $('btn-copy-stream').textContent = '📋 Copy'; }, 1400);
         } catch (_) {}
       };
     }
