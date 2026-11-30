@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796043410.5937917,
-  "generated_at_iso": "2026-11-30T12:56:50.593792+00:00",
-  "generated_at_et": "2026-11-30 07:56:50 ET",
+  "generated_at": 1796043482.6943505,
+  "generated_at_iso": "2026-11-30T12:58:02.694350+00:00",
+  "generated_at_et": "2026-11-30 07:58:02 ET",
   "today_date": "2026-11-30",
   "default_active_date": "2026-11-27",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796043406.916742,
-    "observed_at_et": "2026-11-30 07:56:46 ET",
-    "reconciliation_at": 1796043403.2486491,
-    "reconciliation_at_et": "2026-11-30 07:56:43 ET",
-    "heartbeat_age_seconds": 4.1,
-    "reconciliation_age_seconds": 7.8,
+    "observed_at": 1796043481.4840999,
+    "observed_at_et": "2026-11-30 07:58:01 ET",
+    "reconciliation_at": 1796043478.2305293,
+    "reconciliation_at_et": "2026-11-30 07:57:58 ET",
+    "heartbeat_age_seconds": 1.6,
+    "reconciliation_age_seconds": 4.9,
     "session_window": "PRE_MARKET_SURVEILLANCE",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 49,
       "EXIT": 55,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 32181
+      "RECONCILE": 32186
     },
     "latest_reconcile": {
-      "id": "reconcile-1796043403-6e3dcb",
-      "timestamp_sec": 1796043403,
-      "time_et": "2026-11-30 07:56:43 ET",
+      "id": "reconcile-1796043478-05a40c",
+      "timestamp_sec": 1796043478,
+      "time_et": "2026-11-30 07:57:58 ET",
       "free_cash": 76832.64,
       "position_value": 0.0,
       "total_equity": 76832.64,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-11-30T12:56:18.867899+00:00",
-    "timestamp_et": "2026-11-30 07:56:18 ET",
-    "observed_at": 1796043378.867899,
+    "timestamp_utc": "2026-11-30T12:57:30.576763+00:00",
+    "timestamp_et": "2026-11-30 07:57:30 ET",
+    "observed_at": 1796043450.576763,
     "gate_phase": "PRE_MARKET_SURVEILLANCE",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -681,29 +681,29 @@
     "admitted_count": 2,
     "admitted_candidates": [
       {
+        "lead": "STX",
+        "symbol": "WDC",
+        "lead_chg_pct": 8.75,
+        "down_chg_pct": 0.0,
+        "score": 93.5,
+        "reasons": [
+          "Lead STX +8.8% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
+          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.62)",
+          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)"
+        ]
+      },
+      {
         "lead": "COHR",
         "symbol": "LITE",
-        "lead_chg_pct": 5.38,
+        "lead_chg_pct": 5.36,
         "down_chg_pct": 0.0,
-        "score": 91.5,
+        "score": 85.5,
         "reasons": [
           "Lead COHR +5.4% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
           "SW_STALE_MULTIDAY_CATALYST_IGNORED(age=34.9h,rule=OVERNIGHT_GT_18H)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=11.75)"
-        ]
-      },
-      {
-        "lead": "STX",
-        "symbol": "WDC",
-        "lead_chg_pct": 8.64,
-        "down_chg_pct": 0.0,
-        "score": 87.5,
-        "reasons": [
-          "Lead STX +8.6% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
-          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)",
-          "RC_FEUNOU_OKOU_2018_RSJ20_ALIGNED(+2.5,rsj=+0.048)"
+          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)"
         ]
       }
     ],
@@ -711,31 +711,20 @@
       {
         "lead": "TSM",
         "symbol": "AMAT",
-        "lead_chg_pct": 3.61,
+        "lead_chg_pct": 3.6,
         "down_chg_pct": 0.0,
-        "score": 81.0,
+        "score": 84.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "STAGED_REVIEW"
         ]
       },
       {
-        "lead": "AVGO",
-        "symbol": "AMZN",
-        "lead_chg_pct": 3.03,
+        "lead": "TSM",
+        "symbol": "LRCX",
+        "lead_chg_pct": 3.6,
         "down_chg_pct": 0.0,
-        "score": 79.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "STAGED_REVIEW"
-        ]
-      },
-      {
-        "lead": "AVGO",
-        "symbol": "ANET",
-        "lead_chg_pct": 3.03,
-        "down_chg_pct": 0.0,
-        "score": 75.5,
+        "score": 78.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "STAGED_REVIEW"
@@ -746,7 +735,18 @@
         "symbol": "AVGO",
         "lead_chg_pct": 3.29,
         "down_chg_pct": 0.0,
-        "score": 75.0,
+        "score": 78.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "STAGED_REVIEW"
+        ]
+      },
+      {
+        "lead": "AVGO",
+        "symbol": "AMZN",
+        "lead_chg_pct": 2.96,
+        "down_chg_pct": 0.0,
+        "score": 77.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "STAGED_REVIEW"
@@ -754,10 +754,10 @@
       },
       {
         "lead": "TSM",
-        "symbol": "ASML",
-        "lead_chg_pct": 3.61,
+        "symbol": "KLAC",
+        "lead_chg_pct": 3.6,
         "down_chg_pct": 0.0,
-        "score": 75.0,
+        "score": 76.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "STAGED_REVIEW"
@@ -766,9 +766,31 @@
       {
         "lead": "AVGO",
         "symbol": "GOOGL",
-        "lead_chg_pct": 3.03,
+        "lead_chg_pct": 2.96,
         "down_chg_pct": 0.0,
-        "score": 75.0,
+        "score": 76.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "STAGED_REVIEW"
+        ]
+      },
+      {
+        "lead": "AVGO",
+        "symbol": "ANET",
+        "lead_chg_pct": 2.96,
+        "down_chg_pct": 0.0,
+        "score": 70.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "STAGED_REVIEW"
+        ]
+      },
+      {
+        "lead": "TSM",
+        "symbol": "ASML",
+        "lead_chg_pct": 3.6,
+        "down_chg_pct": 0.0,
+        "score": 70.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "STAGED_REVIEW"
@@ -777,12 +799,23 @@
       {
         "lead": "MU",
         "symbol": "ONTO",
-        "lead_chg_pct": 5.15,
+        "lead_chg_pct": 5.08,
         "down_chg_pct": 0.0,
         "score": 70.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "STAGED_REVIEW"
+        ]
+      },
+      {
+        "lead": "MU",
+        "symbol": "CAMT",
+        "lead_chg_pct": 5.08,
+        "down_chg_pct": 0.0,
+        "score": 67.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
         ]
       },
       {
@@ -797,9 +830,9 @@
         ]
       },
       {
-        "lead": "TSM",
-        "symbol": "KLAC",
-        "lead_chg_pct": 3.61,
+        "lead": "PANW",
+        "symbol": "FTNT",
+        "lead_chg_pct": 2.12,
         "down_chg_pct": 0.0,
         "score": 65.5,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -810,7 +843,7 @@
       {
         "lead": "VRT",
         "symbol": "MOD",
-        "lead_chg_pct": 3.76,
+        "lead_chg_pct": 3.79,
         "down_chg_pct": 0.0,
         "score": 60.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -821,7 +854,7 @@
       {
         "lead": "COHR",
         "symbol": "FN",
-        "lead_chg_pct": 5.38,
+        "lead_chg_pct": 5.36,
         "down_chg_pct": 0.0,
         "score": 60.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -834,50 +867,16 @@
         "symbol": "EME",
         "lead_chg_pct": 3.66,
         "down_chg_pct": 0.0,
-        "score": 59.0,
+        "score": 56.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_930_INTRADAY_OPEN"
         ]
-      },
-      {
-        "lead": "PANW",
-        "symbol": "FTNT",
-        "lead_chg_pct": 2.12,
-        "down_chg_pct": 0.0,
-        "score": 55.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "GEV",
-        "symbol": "POWL",
-        "lead_chg_pct": 2.68,
-        "down_chg_pct": 0.0,
-        "score": 55.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "MRK",
-        "symbol": "BMY",
-        "lead_chg_pct": -2.53,
-        "down_chg_pct": 0.0,
-        "score": 55.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
       }
     ],
     "blocker_counts": {
-      "UNQUALIFIED": 22,
-      "STAGED_REVIEW": 10,
+      "UNQUALIFIED": 18,
+      "STAGED_REVIEW": 14,
       "BELOW_930_INTRADAY_OPEN": 2,
       "BELOW_INTRADAY_VWAP": 1
     },
@@ -922,7 +921,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-11-30 07:56:10 ET",
+    "updated_at_et": "2026-11-30 07:57:46 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -952,13 +951,13 @@
     },
     "summary": {
       "total_items": 348,
-      "new_ingested_this_call": 11,
-      "recycled_suppressed_this_call": 40,
-      "rejected_pit_this_call": 19,
+      "new_ingested_this_call": 26,
+      "recycled_suppressed_this_call": 43,
+      "rejected_pit_this_call": 1,
       "confirmed_catalysts": 12,
       "hard_vetoed": 36,
-      "recycled_suppressed_total": 319539,
-      "rejected_pit_total": 6651
+      "recycled_suppressed_total": 319747,
+      "rejected_pit_total": 6672
     },
     "items": [
       {
@@ -2149,16 +2148,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-11-30 07:56:52 ET",
-    "total_events": 50,
+    "updated_at_et": "2026-11-30 07:58:04 ET",
+    "total_events": 52,
     "counts_by_category": {
       "SEC": 28,
-      "BLOCKED": 17,
-      "ADMITTED": 5
+      "BLOCKED": 18,
+      "ADMITTED": 6
     },
     "entries": [
       {
-        "id": "sec-250-1796036613",
+        "id": "sec-252-1796036613",
         "ts_et": "2026-11-30 06:03:33 ET",
         "ts_utc": "2026-11-30T11:03:33Z",
         "category": "SEC",
@@ -2169,7 +2168,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/0001193125-26-480744-index.htm"
       },
       {
-        "id": "sec-249-1796036633",
+        "id": "sec-251-1796036633",
         "ts_et": "2026-11-30 06:03:53 ET",
         "ts_utc": "2026-11-30T11:03:53Z",
         "category": "SEC",
@@ -2180,7 +2179,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.01,2.03,5.03,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/0001213900-26-124626-index.htm"
       },
       {
-        "id": "sec-248-1796036716",
+        "id": "sec-250-1796036716",
         "ts_et": "2026-11-30 06:05:16 ET",
         "ts_utc": "2026-11-30T11:05:16Z",
         "category": "SEC",
@@ -2191,7 +2190,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2010788/000149315226054531/0001493152-26-054531-index.htm"
       },
       {
-        "id": "sec-247-1796036743",
+        "id": "sec-249-1796036743",
         "ts_et": "2026-11-30 06:05:43 ET",
         "ts_utc": "2026-11-30T11:05:43Z",
         "category": "SEC",
@@ -2202,7 +2201,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/51434/000162828026076117/0001628280-26-076117-index.htm"
       },
       {
-        "id": "sec-246-1796036778",
+        "id": "sec-248-1796036778",
         "ts_et": "2026-11-30 06:06:18 ET",
         "ts_utc": "2026-11-30T11:06:18Z",
         "category": "SEC",
@@ -2213,7 +2212,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1137774/000119312526480753/0001193125-26-480753-index.htm"
       },
       {
-        "id": "sec-216-1796038207",
+        "id": "sec-218-1796038207",
         "ts_et": "2026-11-30 06:30:07 ET",
         "ts_utc": "2026-11-30T11:30:07Z",
         "category": "SEC",
@@ -2224,7 +2223,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/923796/000119312526480809/0001193125-26-480809-index.htm"
       },
       {
-        "id": "sec-197-1796038469",
+        "id": "sec-199-1796038469",
         "ts_et": "2026-11-30 06:34:29 ET",
         "ts_utc": "2026-11-30T11:34:29Z",
         "category": "SEC",
@@ -2235,7 +2234,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1564708/000156470826000271/0001564708-26-000271-index.htm"
       },
       {
-        "id": "sec-185-1796038969",
+        "id": "sec-187-1796038969",
         "ts_et": "2026-11-30 06:42:49 ET",
         "ts_utc": "2026-11-30T11:42:49Z",
         "category": "SEC",
@@ -2246,7 +2245,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/0001816590-26-000085-index.htm"
       },
       {
-        "id": "sec-182-1796039214",
+        "id": "sec-184-1796039214",
         "ts_et": "2026-11-30 06:46:54 ET",
         "ts_utc": "2026-11-30T11:46:54Z",
         "category": "SEC",
@@ -2257,7 +2256,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2067129/000162828026076119/0001628280-26-076119-index.htm"
       },
       {
-        "id": "sec-177-1796039554",
+        "id": "sec-179-1796039554",
         "ts_et": "2026-11-30 06:52:34 ET",
         "ts_utc": "2026-11-30T11:52:34Z",
         "category": "SEC",
@@ -2268,7 +2267,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1126956/000119312526480825/0001193125-26-480825-index.htm"
       },
       {
-        "id": "sec-172-1796039797",
+        "id": "sec-174-1796039797",
         "ts_et": "2026-11-30 06:56:37 ET",
         "ts_utc": "2026-11-30T11:56:37Z",
         "category": "SEC",
@@ -2279,7 +2278,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1318484/000110465926132604/0001104659-26-132604-index.htm"
       },
       {
-        "id": "sec-164-1796040009",
+        "id": "sec-166-1796040009",
         "ts_et": "2026-11-30 07:00:09 ET",
         "ts_utc": "2026-11-30T12:00:09Z",
         "category": "SEC",
@@ -2290,7 +2289,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1504678/000143774926038404/0001437749-26-038404-index.htm"
       },
       {
-        "id": "sec-163-1796040019",
+        "id": "sec-165-1796040019",
         "ts_et": "2026-11-30 07:00:19 ET",
         "ts_utc": "2026-11-30T12:00:19Z",
         "category": "SEC",
@@ -2301,7 +2300,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1783328/000119312526480835/0001193125-26-480835-index.htm"
       },
       {
-        "id": "sec-162-1796040043",
+        "id": "sec-164-1796040043",
         "ts_et": "2026-11-30 07:00:43 ET",
         "ts_utc": "2026-11-30T12:00:43Z",
         "category": "SEC",
@@ -2312,7 +2311,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1774170/000149315226054572/0001493152-26-054572-index.htm"
       },
       {
-        "id": "sec-154-1796040140",
+        "id": "sec-156-1796040140",
         "ts_et": "2026-11-30 07:02:20 ET",
         "ts_utc": "2026-11-30T12:02:20Z",
         "category": "SEC",
@@ -2323,7 +2322,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm"
       },
       {
-        "id": "sec-148-1796040306",
+        "id": "sec-150-1796040306",
         "ts_et": "2026-11-30 07:05:06 ET",
         "ts_utc": "2026-11-30T12:05:06Z",
         "category": "SEC",
@@ -2334,7 +2333,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/0001193125-26-480842-index.htm"
       },
       {
-        "id": "sec-146-1796040580",
+        "id": "sec-148-1796040580",
         "ts_et": "2026-11-30 07:09:40 ET",
         "ts_utc": "2026-11-30T12:09:40Z",
         "category": "SEC",
@@ -2345,7 +2344,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm"
       },
       {
-        "id": "sec-145-1796040591",
+        "id": "sec-147-1796040591",
         "ts_et": "2026-11-30 07:09:51 ET",
         "ts_utc": "2026-11-30T12:09:51Z",
         "category": "SEC",
@@ -2356,7 +2355,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,2.01,2.02,3.01,3.02,3.03] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED,DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] \u00b7 https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm"
       },
       {
-        "id": "sec-144-1796040599",
+        "id": "sec-146-1796040599",
         "ts_et": "2026-11-30 07:09:59 ET",
         "ts_utc": "2026-11-30T12:09:59Z",
         "category": "SEC",
@@ -2367,7 +2366,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/0001104659-26-132606-index.htm"
       },
       {
-        "id": "sec-133-1796041390",
+        "id": "sec-135-1796041390",
         "ts_et": "2026-11-30 07:23:10 ET",
         "ts_utc": "2026-11-30T12:23:10Z",
         "category": "SEC",
@@ -2378,7 +2377,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/0001104659-26-132610-index.htm"
       },
       {
-        "id": "cat-132-1796041562",
+        "id": "cat-134-1796041562",
         "ts_et": "2026-11-30 07:26:02 ET",
         "ts_utc": "2026-11-30T12:26:02Z",
         "category": "BLOCKED",
@@ -2389,7 +2388,7 @@
         "detail": "source=YAHOO_FINANCE_RSS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "sec-130-1796041666",
+        "id": "sec-132-1796041666",
         "ts_et": "2026-11-30 07:27:46 ET",
         "ts_utc": "2026-11-30T12:27:46Z",
         "category": "SEC",
@@ -2400,7 +2399,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/78890/000114036126045956/0001140361-26-045956-index.htm"
       },
       {
-        "id": "cat-126-1796041802",
+        "id": "cat-128-1796041802",
         "ts_et": "2026-11-30 07:30:02 ET",
         "ts_utc": "2026-11-30T12:30:02Z",
         "category": "BLOCKED",
@@ -2411,7 +2410,7 @@
         "detail": "source=YAHOO_FINANCE_RSS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "sec-124-1796041823",
+        "id": "sec-126-1796041823",
         "ts_et": "2026-11-30 07:30:23 ET",
         "ts_utc": "2026-11-30T12:30:23Z",
         "category": "SEC",
@@ -2422,7 +2421,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm"
       },
       {
-        "id": "cat-123-1796041862",
+        "id": "cat-125-1796041862",
         "ts_et": "2026-11-30 07:31:02 ET",
         "ts_utc": "2026-11-30T12:31:02Z",
         "category": "BLOCKED",
@@ -2433,7 +2432,7 @@
         "detail": "source=YAHOO_FINANCE_RSS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-110-1796041888",
+        "id": "cat-112-1796041888",
         "ts_et": "2026-11-30 07:31:28 ET",
         "ts_utc": "2026-11-30T12:31:28Z",
         "category": "BLOCKED",
@@ -2444,7 +2443,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "sec-99-1796041902",
+        "id": "sec-101-1796041902",
         "ts_et": "2026-11-30 07:31:42 ET",
         "ts_utc": "2026-11-30T12:31:42Z",
         "category": "SEC",
@@ -2455,7 +2454,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1674930/000119312526480871/0001193125-26-480871-index.htm"
       },
       {
-        "id": "cat-66-1796041927",
+        "id": "cat-68-1796041927",
         "ts_et": "2026-11-30 07:32:07 ET",
         "ts_utc": "2026-11-30T12:32:07Z",
         "category": "BLOCKED",
@@ -2466,7 +2465,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-38-1796041957",
+        "id": "cat-40-1796041957",
         "ts_et": "2026-11-30 07:32:37 ET",
         "ts_utc": "2026-11-30T12:32:37Z",
         "category": "BLOCKED",
@@ -2477,7 +2476,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-20-1796042001",
+        "id": "cat-22-1796042001",
         "ts_et": "2026-11-30 07:33:21 ET",
         "ts_utc": "2026-11-30T12:33:21Z",
         "category": "BLOCKED",
@@ -2488,7 +2487,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "sec-9-1796042373",
+        "id": "sec-11-1796042373",
         "ts_et": "2026-11-30 07:39:33 ET",
         "ts_utc": "2026-11-30T12:39:33Z",
         "category": "SEC",
@@ -2499,7 +2498,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 flags=[DILUTION_S-1_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/1850351/000119312526480878/0001193125-26-480878-index.htm"
       },
       {
-        "id": "sec-8-1796042404",
+        "id": "sec-10-1796042404",
         "ts_et": "2026-11-30 07:40:04 ET",
         "ts_utc": "2026-11-30T12:40:04Z",
         "category": "SEC",
@@ -2510,7 +2509,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1770561/000110465926132615/0001104659-26-132615-index.htm"
       },
       {
-        "id": "sec-7-1796042418",
+        "id": "sec-9-1796042418",
         "ts_et": "2026-11-30 07:40:18 ET",
         "ts_utc": "2026-11-30T12:40:18Z",
         "category": "SEC",
@@ -2521,7 +2520,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[3.01,5.02,9.01] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] \u00b7 https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/0001185185-26-005675-index.htm"
       },
       {
-        "id": "sec-6-1796042430",
+        "id": "sec-8-1796042430",
         "ts_et": "2026-11-30 07:40:30 ET",
         "ts_utc": "2026-11-30T12:40:30Z",
         "category": "SEC",
@@ -2777,6 +2776,36 @@
         ],
         "summary": "BLOCKED gate summary: 22 UNQUALIFIED, 10 STAGED_REVIEW, 2 BELOW_930_INTRADAY_OPEN, 1 BELOW_INTRADAY_VWAP",
         "detail": "Examples: TSM->AMAT (sc=81.0, STAGED_REVIEW); AVGO->AMZN (sc=79.0, STAGED_REVIEW); AVGO->ANET (sc=75.5, STAGED_REVIEW); ARM->AVGO (sc=75.0, STAGED_REVIEW); TSM->ASML (sc=75.0, STAGED_REVIEW)"
+      },
+      {
+        "id": "fr-adm-10-1796043450",
+        "ts_et": "2026-11-30 07:57:30 ET",
+        "ts_utc": "2026-11-30T12:57:30Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "LITE",
+          "WDC"
+        ],
+        "summary": "ADMITTED 2 candidate(s): WDC, LITE",
+        "detail": "WDC (lead STX) score=93.5 [ADMITTED] | LITE (lead COHR) score=85.5 [ADMITTED] \u00b7 phase=PRE_MARKET_SURVEILLANCE"
+      },
+      {
+        "id": "fr-blk-10-1796043450",
+        "ts_et": "2026-11-30 07:57:30 ET",
+        "ts_utc": "2026-11-30T12:57:30Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "AMZN",
+          "ANET",
+          "ASML",
+          "AVGO",
+          "GOOGL",
+          "KLAC",
+          "LRCX"
+        ],
+        "summary": "BLOCKED gate summary: 18 UNQUALIFIED, 14 STAGED_REVIEW, 2 BELOW_930_INTRADAY_OPEN, 1 BELOW_INTRADAY_VWAP",
+        "detail": "Examples: TSM->AMAT (sc=84.0, STAGED_REVIEW); TSM->LRCX (sc=78.5, STAGED_REVIEW); ARM->AVGO (sc=78.0, STAGED_REVIEW); AVGO->AMZN (sc=77.0, STAGED_REVIEW); TSM->KLAC (sc=76.5, STAGED_REVIEW)"
       }
     ]
   },
@@ -2821,8 +2850,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T12:56:51.301993+00:00",
-      "observed_at_et": "2026-11-30 07:56:51 ET",
+      "observed_at": "2026-11-30T12:58:03.391704+00:00",
+      "observed_at_et": "2026-11-30 07:58:03 ET",
       "fill_count": 0,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -2838,8 +2867,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T12:56:51.515373+00:00",
-      "observed_at_et": "2026-11-30 07:56:51 ET",
+      "observed_at": "2026-11-30T12:58:03.602392+00:00",
+      "observed_at_et": "2026-11-30 07:58:03 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -2900,8 +2929,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T12:56:51.794144+00:00",
-      "observed_at_et": "2026-11-30 07:56:51 ET",
+      "observed_at": "2026-11-30T12:58:03.881967+00:00",
+      "observed_at_et": "2026-11-30 07:58:03 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -3956,8 +3985,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T12:56:52.011705+00:00",
-      "observed_at_et": "2026-11-30 07:56:52 ET",
+      "observed_at": "2026-11-30T12:58:04.095382+00:00",
+      "observed_at_et": "2026-11-30 07:58:04 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
@@ -4301,8 +4330,8 @@
       "date": "2026-11-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T12:56:52.221670+00:00",
-      "observed_at_et": "2026-11-30 07:56:52 ET",
+      "observed_at": "2026-11-30T12:58:04.308105+00:00",
+      "observed_at_et": "2026-11-30 07:58:04 ET",
       "fill_count": 9,
       "realized_gross": "-166.94",
       "realized_net": null,
@@ -4506,8 +4535,8 @@
       "date": "2026-11-20",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T12:56:52.501433+00:00",
-      "observed_at_et": "2026-11-30 07:56:52 ET",
+      "observed_at": "2026-11-30T12:58:04.586268+00:00",
+      "observed_at_et": "2026-11-30 07:58:04 ET",
       "fill_count": 54,
       "realized_gross": "-10448.34",
       "realized_net": null,
