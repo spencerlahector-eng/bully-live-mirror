@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796047495.4757054,
-  "generated_at_iso": "2026-11-30T14:04:55.475705+00:00",
-  "generated_at_et": "2026-11-30 09:04:55 ET",
+  "generated_at": 1796047568.7241385,
+  "generated_at_iso": "2026-11-30T14:06:08.724138+00:00",
+  "generated_at_et": "2026-11-30 09:06:08 ET",
   "today_date": "2026-11-30",
   "default_active_date": "2026-11-27",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796047489.9279182,
-    "observed_at_et": "2026-11-30 09:04:49 ET",
-    "reconciliation_at": 1796047486.090225,
-    "reconciliation_at_et": "2026-11-30 09:04:46 ET",
-    "heartbeat_age_seconds": 6.0,
-    "reconciliation_age_seconds": 9.8,
+    "observed_at": 1796047561.5634801,
+    "observed_at_et": "2026-11-30 09:06:01 ET",
+    "reconciliation_at": 1796047558.7290404,
+    "reconciliation_at_et": "2026-11-30 09:05:58 ET",
+    "heartbeat_age_seconds": 7.6,
+    "reconciliation_age_seconds": 10.4,
     "session_window": "PRE_MARKET_SURVEILLANCE",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 49,
       "EXIT": 55,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 32471
+      "RECONCILE": 32476
     },
     "latest_reconcile": {
-      "id": "reconcile-1796047486-52359c",
-      "timestamp_sec": 1796047486,
-      "time_et": "2026-11-30 09:04:46 ET",
+      "id": "reconcile-1796047558-1b5fa3",
+      "timestamp_sec": 1796047558,
+      "time_et": "2026-11-30 09:05:58 ET",
       "free_cash": 76832.64,
       "position_value": 0.0,
       "total_equity": 76832.64,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-11-30T14:03:48.815293+00:00",
-    "timestamp_et": "2026-11-30 09:03:48 ET",
-    "observed_at": 1796047428.815293,
+    "timestamp_utc": "2026-11-30T14:05:00.255141+00:00",
+    "timestamp_et": "2026-11-30 09:05:00 ET",
+    "observed_at": 1796047500.255141,
     "gate_phase": "PRE_MARKET_SURVEILLANCE",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -678,35 +678,40 @@
       "last_equity": 76832.64
     },
     "position_projections": [],
-    "admitted_count": 0,
-    "admitted_candidates": [],
-    "blocked_candidates_sample": [
+    "admitted_count": 2,
+    "admitted_candidates": [
       {
         "lead": "STX",
         "symbol": "WDC",
-        "lead_chg_pct": 6.74,
+        "lead_chg_pct": 6.61,
         "down_chg_pct": 0.0,
-        "score": 81.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "STAGED_REVIEW"
+        "score": 91.5,
+        "reasons": [
+          "Lead STX +6.6% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
+          "CATALYST_CONFIRMED(ALPACA_NEWS)",
+          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)"
         ]
       },
       {
         "lead": "AVGO",
         "symbol": "AMZN",
-        "lead_chg_pct": 2.1,
+        "lead_chg_pct": 2.01,
         "down_chg_pct": 0.0,
-        "score": 80.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "STAGED_REVIEW"
+        "score": 86.0,
+        "reasons": [
+          "Lead AVGO +2.0% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "CATALYST_CONFIRMED(ALPACA_NEWS,TIER_1_WIRE)",
+          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.96)",
+          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=49%)"
         ]
-      },
+      }
+    ],
+    "blocked_candidates_sample": [
       {
         "lead": "AVGO",
         "symbol": "GOOGL",
-        "lead_chg_pct": 2.1,
+        "lead_chg_pct": 2.01,
         "down_chg_pct": 0.0,
         "score": 79.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -716,19 +721,8 @@
       },
       {
         "lead": "TSM",
-        "symbol": "LRCX",
-        "lead_chg_pct": 2.84,
-        "down_chg_pct": 0.0,
-        "score": 75.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "STAGED_REVIEW"
-        ]
-      },
-      {
-        "lead": "TSM",
-        "symbol": "AMAT",
-        "lead_chg_pct": 2.84,
+        "symbol": "ASML",
+        "lead_chg_pct": 2.91,
         "down_chg_pct": 0.0,
         "score": 74.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -738,10 +732,21 @@
       },
       {
         "lead": "TSM",
-        "symbol": "ASML",
-        "lead_chg_pct": 2.84,
+        "symbol": "LRCX",
+        "lead_chg_pct": 2.91,
         "down_chg_pct": 0.0,
-        "score": 68.0,
+        "score": 73.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "STAGED_REVIEW"
+        ]
+      },
+      {
+        "lead": "TSM",
+        "symbol": "AMAT",
+        "lead_chg_pct": 2.91,
+        "down_chg_pct": 0.0,
+        "score": 69.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
@@ -750,7 +755,7 @@
       {
         "lead": "TSM",
         "symbol": "KLAC",
-        "lead_chg_pct": 2.84,
+        "lead_chg_pct": 2.91,
         "down_chg_pct": 0.0,
         "score": 61.5,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -761,7 +766,7 @@
       {
         "lead": "MU",
         "symbol": "CAMT",
-        "lead_chg_pct": 3.34,
+        "lead_chg_pct": 3.41,
         "down_chg_pct": 0.0,
         "score": 61.5,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -772,7 +777,7 @@
       {
         "lead": "MU",
         "symbol": "ONTO",
-        "lead_chg_pct": 3.34,
+        "lead_chg_pct": 3.41,
         "down_chg_pct": 0.0,
         "score": 49.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -783,7 +788,7 @@
       {
         "lead": "TSM",
         "symbol": "ACLS",
-        "lead_chg_pct": 2.84,
+        "lead_chg_pct": 2.91,
         "down_chg_pct": 0.0,
         "score": 47.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -794,7 +799,7 @@
       {
         "lead": "COHR",
         "symbol": "FN",
-        "lead_chg_pct": 2.69,
+        "lead_chg_pct": 2.86,
         "down_chg_pct": 0.0,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -816,7 +821,18 @@
       {
         "lead": "ARM",
         "symbol": "AVGO",
-        "lead_chg_pct": 2.19,
+        "lead_chg_pct": 2.39,
+        "down_chg_pct": 0.0,
+        "score": 33.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "NVDA",
+        "symbol": "COHR",
+        "lead_chg_pct": -2.39,
         "down_chg_pct": 0.0,
         "score": 33.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -827,7 +843,7 @@
       {
         "lead": "NVDA",
         "symbol": "LITE",
-        "lead_chg_pct": -2.4,
+        "lead_chg_pct": -2.39,
         "down_chg_pct": 0.0,
         "score": 23.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -837,10 +853,21 @@
       },
       {
         "lead": "NVDA",
-        "symbol": "COHR",
-        "lead_chg_pct": -2.4,
+        "symbol": "ANET",
+        "lead_chg_pct": -2.39,
         "down_chg_pct": 0.0,
         "score": 23.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "UNG",
+        "symbol": "EQT",
+        "lead_chg_pct": -3.66,
+        "down_chg_pct": 0.0,
+        "score": 20.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
@@ -848,8 +875,8 @@
       }
     ],
     "blocker_counts": {
-      "UNQUALIFIED": 23,
-      "STAGED_REVIEW": 4,
+      "UNQUALIFIED": 22,
+      "STAGED_REVIEW": 3,
       "BELOW_930_INTRADAY_OPEN": 1
     },
     "app_health": {
@@ -893,7 +920,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-11-30 09:04:20 ET",
+    "updated_at_et": "2026-11-30 09:05:56 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -907,8 +934,8 @@
       },
       "benzinga": {
         "count": 120,
-        "last_received_utc": "2026-11-30T14:04:08.081178+00:00",
-        "last_published_utc": "2026-11-30T14:03:55+00:00"
+        "last_received_utc": "2026-11-30T14:04:58.747645+00:00",
+        "last_published_utc": "2026-11-30T14:04:38+00:00"
       },
       "shockwave_watch": {
         "count": 0,
@@ -923,15 +950,190 @@
     },
     "summary": {
       "total_items": 348,
-      "new_ingested_this_call": 11,
-      "recycled_suppressed_this_call": 43,
-      "rejected_pit_this_call": 18,
-      "confirmed_catalysts": 15,
+      "new_ingested_this_call": 21,
+      "recycled_suppressed_this_call": 51,
+      "rejected_pit_this_call": 0,
+      "confirmed_catalysts": 14,
       "hard_vetoed": 36,
-      "recycled_suppressed_total": 334413,
-      "rejected_pit_total": 7670
+      "recycled_suppressed_total": 334817,
+      "rejected_pit_total": 7688
     },
     "items": [
+      {
+        "id": "ext-benzinga-6a4138e6ca",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "CAPR",
+        "headline": "Oppenheimer Downgrades Capricor Therapeutics to Perform",
+        "url": "https://www.marketscreener.com/news/oppenheimer-downgrades-capricor-therapeutics-to-perform-from-outperform-removes-54-pt-ce7851dedf8cfe2c",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-11-30T14:04:38+00:00",
+        "received_at_utc": "2026-11-30T14:04:58.747645+00:00",
+        "fingerprint": "62fcf4a22001faa7",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 4.5515,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-7a6ab461a1",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "MTT",
+        "headline": "Magna Terra Minerals Completes Geophysical and Geochemical Surveys at Prospect Or's Dream Project",
+        "url": "https://www.newsfilecorp.com/release/326336/Magna-Terra-Completes-Airborne-Geophysical-and-Soil-Geochemical-Surveys-at-the-Prospect-Ors-Dream-Epithermal-Gold-Project-New-Brunswick",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-11-30T14:04:30+00:00",
+        "received_at_utc": "2026-11-30T14:04:58.747645+00:00",
+        "fingerprint": "767a05881e29612d",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": null,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-c02e723e56",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "ROS",
+        "headline": "Trading Halt Imposed on Roscan Gold Corporation",
+        "url": "https://www.newswire.ca/fr/news-releases/suspension-de-la-negociation-par-l-organisme-canadien-de-reglementation-des-investissements-ros-815666748.html",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-11-30T14:04:16+00:00",
+        "received_at_utc": "2026-11-30T14:04:58.747645+00:00",
+        "fingerprint": "fd2ba751ffd7db10",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": null,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-bf2b3dc366",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "SOAR",
+        "headline": "SOAR AI Announces Expected Regaining of NYSE American Listing Compliance",
+        "url": "https://www.moomoo.com/stock/SOAR-US?chain_id=Name1K9-3FXPhg.1kv7r80&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fhans%2Fstock%2F300614-SZ%2Fannouncement%22%7D",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-11-30T14:04:07+00:00",
+        "received_at_utc": "2026-11-30T14:04:58.747645+00:00",
+        "fingerprint": "fb5c3da1bba45d63",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 14.991,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-b43192819b",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "OWLT",
+        "headline": "Cannell Capital Releases Letter to Owlet Board Regarding Executive Compensation",
+        "url": "https://www.newsfilecorp.com/release/326318/Cannell-Capital-to-Owlet-Board-of-Directors-If-You-Dont-Like-the-Taste-of-That-Which-You-Bake-What-Are-You-Eating-Now",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-11-30T14:04:05+00:00",
+        "received_at_utc": "2026-11-30T14:04:58.747645+00:00",
+        "fingerprint": "53dc16a2486237ad",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4133,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-8fc7c775cf",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "BUDA",
+        "headline": "Buda Juice Reports Quarterly Financial Results",
+        "url": "https://www.moomoo.com/stock/BUDA-US?chain_id=Name1K9-3FXPhg.1lfn680&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FADBE-US%22%7D",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-11-30T14:04:03+00:00",
+        "received_at_utc": "2026-11-30T14:04:58.747645+00:00",
+        "fingerprint": "f2c72af268afb890",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 18.2297,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-fdde282013",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "CEC",
+        "headline": "CanAsia Energy Enters Definitive Petroleum Concession for Thailand Onshore Block L8/66",
+        "url": "https://www.newswire.ca/news-releases/canasia-announces-signing-of-petroleum-concession-and-joint-operating-agreement-for-onshore-exploration-block-l8-66-in-thailand-872003158.html",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-11-30T14:04:01+00:00",
+        "received_at_utc": "2026-11-30T14:04:58.747645+00:00",
+        "fingerprint": "07393c66aecb16d0",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": null,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
       {
         "id": "ext-benzinga-3770856863",
         "channel": "benzinga",
@@ -1001,183 +1203,6 @@
         "is_hard_veto": false,
         "hard_veto_flags": [],
         "ibkr_fee_rate_pct": 0.26,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-a72bb94677",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "PDYN",
-        "headline": "Palladyne AI Corp. Files Form 8-K Regarding Other Events and Regulation FD Disclosure",
-        "url": "https://www.quantisnow.com/sec-api/full-text-search",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-11-30T14:03:52+00:00",
-        "received_at_utc": "2026-11-30T14:04:08.081178+00:00",
-        "fingerprint": "df778a0881a55bc2",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 7.0572,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-bf7ebfc83e",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "PDYN",
-        "headline": "Analysts Update Price Targets for Palladyne AI",
-        "url": "https://www.moomoo.com/stock/PDYN-US?chain_id=Name1K9-3FXPhg.1lgnqcg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FROK-US%22%7D",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-11-30T14:03:52+00:00",
-        "received_at_utc": "2026-11-30T14:04:08.081178+00:00",
-        "fingerprint": "910e57c1ff72bcff",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 7.0572,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-35ee1456c0",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "BUX",
-        "headline": "BioMark Diagnostics Expands Quebec Laboratory with New Digital PCR Technology",
-        "url": "https://www.newsfilecorp.com/release/326263/From-Early-Detection-to-Targeted-Care-BioMarks-Quebec-Laboratory-Expands-MultiOmic-Capabilities-to-Transform-Lung-Cancer-Management",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-11-30T14:03:52+00:00",
-        "received_at_utc": "2026-11-30T14:04:08.081178+00:00",
-        "fingerprint": "37843c0d46efba54",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": null,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-a3d5103321",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "VCG",
-        "headline": "Visionary Copper and Gold Mines Inc. Announces $1.0 Million Private Placement",
-        "url": "https://www.newsfilecorp.com/release/326386/Visionary-Copper-and-Gold-Mines-Inc.-Announces-1.0-Million-Private-Placement-Financing",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-11-30T14:03:42+00:00",
-        "received_at_utc": "2026-11-30T14:04:08.081178+00:00",
-        "fingerprint": "581145e3881cdfc1",
-        "form_hint": "OTHER",
-        "clarity_tier": "HARD_VETO",
-        "catalyst_score": 0.0,
-        "action": "HARD_VETO_BLOCK_LONG",
-        "confirmed_catalyst": false,
-        "is_hard_veto": true,
-        "hard_veto_flags": [
-          "DILUTION_EQUITY_OR_CONVERT_OFFERING"
-        ],
-        "ibkr_fee_rate_pct": null,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-0416d727d2",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "TIGR",
-        "headline": "Tiger Gold Reports Assay Results from Tesorito Gold Deposit",
-        "url": "https://www.newsfilecorp.com/release/326304/Tiger-Gold-Intersects-304-m-0.5-gt-Au-from-Surface-at-Tesorito-as-HigherThanModelled-Grades-Extend-NorthNortheast",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-11-30T14:03:40+00:00",
-        "received_at_utc": "2026-11-30T14:04:08.081178+00:00",
-        "fingerprint": "8e82cc9ee653ff2f",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.5475,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-87bc63b927",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "GLAD",
-        "headline": "Gladiator Metals Announces Further High-Grade Drilling Results at Whitehorse Copper Project",
-        "url": "https://www.newsfilecorp.com/release/326358/Gladiator-Intersects-7.85-m-2.53-Cu-3.26-gt-Au-at-Cub-East-and-Extends-Mineralized-Footprint-by-over-500-Metres-of-Strike-Potential",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-11-30T14:03:40+00:00",
-        "received_at_utc": "2026-11-30T14:04:08.081178+00:00",
-        "fingerprint": "f459293b8a08f144",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 1.7226,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-5841beb173",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "VITA",
-        "headline": "Vitalist Announces Change of Auditor",
-        "url": "https://www.streetinsider.com/Globe+Newswire?before_id=26577049",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-11-30T14:03:40+00:00",
-        "received_at_utc": "2026-11-30T14:04:08.081178+00:00",
-        "fingerprint": "daac974b97917f50",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": null,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -2107,26 +2132,15 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-11-30 09:04:57 ET",
-    "total_events": 120,
+    "updated_at_et": "2026-11-30 09:06:10 ET",
+    "total_events": 121,
     "counts_by_category": {
       "SEC": 51,
-      "BLOCKED": 45,
-      "ADMITTED": 22,
-      "SHOCKWAVE": 2
+      "BLOCKED": 46,
+      "ADMITTED": 23,
+      "SHOCKWAVE": 1
     },
     "entries": [
-      {
-        "id": "sec-300-1796036613",
-        "ts_et": "2026-11-30 06:03:33 ET",
-        "ts_utc": "2026-11-30T11:03:33Z",
-        "category": "SEC",
-        "symbols": [
-          "DBVT"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] DBVT (score=15.0): 8-K - DBV Technologies S.A. (0001613780) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/0001193125-26-480744-index.htm"
-      },
       {
         "id": "sec-299-1796036633",
         "ts_et": "2026-11-30 06:03:53 ET",
@@ -2326,7 +2340,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/0001104659-26-132606-index.htm"
       },
       {
-        "id": "sec-275-1796041390",
+        "id": "sec-277-1796041390",
         "ts_et": "2026-11-30 07:23:10 ET",
         "ts_utc": "2026-11-30T12:23:10Z",
         "category": "SEC",
@@ -2337,7 +2351,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/0001104659-26-132610-index.htm"
       },
       {
-        "id": "cat-274-1796041562",
+        "id": "cat-276-1796041562",
         "ts_et": "2026-11-30 07:26:02 ET",
         "ts_utc": "2026-11-30T12:26:02Z",
         "category": "BLOCKED",
@@ -2348,7 +2362,7 @@
         "detail": "source=YAHOO_FINANCE_RSS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "sec-272-1796041666",
+        "id": "sec-274-1796041666",
         "ts_et": "2026-11-30 07:27:46 ET",
         "ts_utc": "2026-11-30T12:27:46Z",
         "category": "SEC",
@@ -2359,7 +2373,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/78890/000114036126045956/0001140361-26-045956-index.htm"
       },
       {
-        "id": "cat-268-1796041802",
+        "id": "cat-270-1796041802",
         "ts_et": "2026-11-30 07:30:02 ET",
         "ts_utc": "2026-11-30T12:30:02Z",
         "category": "BLOCKED",
@@ -2370,7 +2384,7 @@
         "detail": "source=YAHOO_FINANCE_RSS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "sec-266-1796041823",
+        "id": "sec-268-1796041823",
         "ts_et": "2026-11-30 07:30:23 ET",
         "ts_utc": "2026-11-30T12:30:23Z",
         "category": "SEC",
@@ -2381,7 +2395,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm"
       },
       {
-        "id": "cat-265-1796041862",
+        "id": "cat-267-1796041862",
         "ts_et": "2026-11-30 07:31:02 ET",
         "ts_utc": "2026-11-30T12:31:02Z",
         "category": "BLOCKED",
@@ -2392,7 +2406,7 @@
         "detail": "source=YAHOO_FINANCE_RSS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "sec-263-1796041902",
+        "id": "sec-265-1796041902",
         "ts_et": "2026-11-30 07:31:42 ET",
         "ts_utc": "2026-11-30T12:31:42Z",
         "category": "SEC",
@@ -2403,7 +2417,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1674930/000119312526480871/0001193125-26-480871-index.htm"
       },
       {
-        "id": "sec-253-1796042373",
+        "id": "sec-255-1796042373",
         "ts_et": "2026-11-30 07:39:33 ET",
         "ts_utc": "2026-11-30T12:39:33Z",
         "category": "SEC",
@@ -2414,7 +2428,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 flags=[DILUTION_S-1_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/1850351/000119312526480878/0001193125-26-480878-index.htm"
       },
       {
-        "id": "sec-252-1796042404",
+        "id": "sec-254-1796042404",
         "ts_et": "2026-11-30 07:40:04 ET",
         "ts_utc": "2026-11-30T12:40:04Z",
         "category": "SEC",
@@ -2425,7 +2439,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1770561/000110465926132615/0001104659-26-132615-index.htm"
       },
       {
-        "id": "sec-251-1796042418",
+        "id": "sec-253-1796042418",
         "ts_et": "2026-11-30 07:40:18 ET",
         "ts_utc": "2026-11-30T12:40:18Z",
         "category": "SEC",
@@ -2436,7 +2450,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[3.01,5.02,9.01] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] \u00b7 https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/0001185185-26-005675-index.htm"
       },
       {
-        "id": "sec-250-1796042430",
+        "id": "sec-252-1796042430",
         "ts_et": "2026-11-30 07:40:30 ET",
         "ts_utc": "2026-11-30T12:40:30Z",
         "category": "SEC",
@@ -2447,7 +2461,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02] \u00b7 https://www.sec.gov/Archives/edgar/data/1740797/000174079726000030/0001740797-26-000030-index.htm"
       },
       {
-        "id": "sec-235-1796043145",
+        "id": "sec-237-1796043145",
         "ts_et": "2026-11-30 07:52:25 ET",
         "ts_utc": "2026-11-30T12:52:25Z",
         "category": "SEC",
@@ -2458,7 +2472,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1796209/000119312526480932/0001193125-26-480932-index.htm"
       },
       {
-        "id": "sec-223-1796043579",
+        "id": "sec-225-1796043579",
         "ts_et": "2026-11-30 07:59:39 ET",
         "ts_utc": "2026-11-30T12:59:39Z",
         "category": "SEC",
@@ -2469,7 +2483,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/0001628280-26-076123-index.htm"
       },
       {
-        "id": "sec-217-1796043611",
+        "id": "sec-219-1796043611",
         "ts_et": "2026-11-30 08:00:11 ET",
         "ts_utc": "2026-11-30T13:00:11Z",
         "category": "SEC",
@@ -2480,7 +2494,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1621672/000143774926038406/0001437749-26-038406-index.htm"
       },
       {
-        "id": "sec-216-1796043614",
+        "id": "sec-218-1796043614",
         "ts_et": "2026-11-30 08:00:14 ET",
         "ts_utc": "2026-11-30T13:00:14Z",
         "category": "SEC",
@@ -2491,7 +2505,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940-index.htm"
       },
       {
-        "id": "sec-215-1796043635",
+        "id": "sec-217-1796043635",
         "ts_et": "2026-11-30 08:00:35 ET",
         "ts_utc": "2026-11-30T13:00:35Z",
         "category": "SEC",
@@ -2502,7 +2516,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2022416/000117891326005426/0001178913-26-005426-index.htm"
       },
       {
-        "id": "sec-214-1796043678",
+        "id": "sec-216-1796043678",
         "ts_et": "2026-11-30 08:01:18 ET",
         "ts_utc": "2026-11-30T13:01:18Z",
         "category": "SEC",
@@ -2513,7 +2527,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[3.01,8.01,9.01] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] \u00b7 https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/0001628280-26-076124-index.htm"
       },
       {
-        "id": "sec-213-1796043716",
+        "id": "sec-215-1796043716",
         "ts_et": "2026-11-30 08:01:56 ET",
         "ts_utc": "2026-11-30T13:01:56Z",
         "category": "SEC",
@@ -2524,7 +2538,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1595248/000143774926038407/0001437749-26-038407-index.htm"
       },
       {
-        "id": "sec-208-1796043939",
+        "id": "sec-210-1796043939",
         "ts_et": "2026-11-30 08:05:39 ET",
         "ts_utc": "2026-11-30T13:05:39Z",
         "category": "SEC",
@@ -2535,7 +2549,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.01,2.03,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1507605/000095014226003169/0000950142-26-003169-index.htm"
       },
       {
-        "id": "sec-207-1796043998",
+        "id": "sec-209-1796043998",
         "ts_et": "2026-11-30 08:06:38 ET",
         "ts_utc": "2026-11-30T13:06:38Z",
         "category": "SEC",
@@ -2546,7 +2560,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1773383/000177338326000072/0001773383-26-000072-index.htm"
       },
       {
-        "id": "sec-202-1796044037",
+        "id": "sec-204-1796044037",
         "ts_et": "2026-11-30 08:07:17 ET",
         "ts_utc": "2026-11-30T13:07:17Z",
         "category": "SEC",
@@ -2557,7 +2571,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1805526/000180552626000186/0001805526-26-000186-index.htm"
       },
       {
-        "id": "sec-193-1796044243",
+        "id": "sec-195-1796044243",
         "ts_et": "2026-11-30 08:10:43 ET",
         "ts_utc": "2026-11-30T13:10:43Z",
         "category": "SEC",
@@ -2568,7 +2582,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[2.01,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1899883/000114036126045960/0001140361-26-045960-index.htm"
       },
       {
-        "id": "sec-192-1796044253",
+        "id": "sec-194-1796044253",
         "ts_et": "2026-11-30 08:10:53 ET",
         "ts_utc": "2026-11-30T13:10:53Z",
         "category": "SEC",
@@ -2579,7 +2593,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/0001213900-26-124694-index.htm"
       },
       {
-        "id": "sec-187-1796044530",
+        "id": "sec-189-1796044530",
         "ts_et": "2026-11-30 08:15:30 ET",
         "ts_utc": "2026-11-30T13:15:30Z",
         "category": "SEC",
@@ -2590,7 +2604,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1818274/000149315226054586/0001493152-26-054586-index.htm"
       },
       {
-        "id": "sec-183-1796044714",
+        "id": "sec-185-1796044714",
         "ts_et": "2026-11-30 08:18:34 ET",
         "ts_utc": "2026-11-30T13:18:34Z",
         "category": "SEC",
@@ -2677,7 +2691,7 @@
         "detail": "Examples: TSM->ASML (sc=78.0, STAGED_REVIEW); TSM->AMAT (sc=73.0, STAGED_REVIEW); TSM->LRCX (sc=72.5, STAGED_REVIEW); AVGO->AMZN (sc=72.0, STAGED_REVIEW); FIX->EME (sc=69.0, BELOW_930_INTRADAY_OPEN)"
       },
       {
-        "id": "sec-174-1796045112",
+        "id": "sec-176-1796045112",
         "ts_et": "2026-11-30 08:25:12 ET",
         "ts_utc": "2026-11-30T13:25:12Z",
         "category": "SEC",
@@ -2782,7 +2796,7 @@
         "detail": "Examples: TSM->LRCX (sc=78.5, STAGED_REVIEW); TSM->ASML (sc=75.0, STAGED_REVIEW); TSM->AMAT (sc=70.0, STAGED_REVIEW); FIX->EME (sc=69.0, BELOW_930_INTRADAY_OPEN); AVGO->AMZN (sc=68.0, UNQUALIFIED)"
       },
       {
-        "id": "sec-167-1796045413",
+        "id": "sec-169-1796045413",
         "ts_et": "2026-11-30 08:30:13 ET",
         "ts_utc": "2026-11-30T13:30:13Z",
         "category": "SEC",
@@ -2793,7 +2807,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1829794/000168316826009174/0001683168-26-009174-index.htm"
       },
       {
-        "id": "sec-166-1796045414",
+        "id": "sec-168-1796045414",
         "ts_et": "2026-11-30 08:30:14 ET",
         "ts_utc": "2026-11-30T13:30:14Z",
         "category": "SEC",
@@ -2804,7 +2818,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/798941/000119312526480961/0001193125-26-480961-index.htm"
       },
       {
-        "id": "sec-165-1796045426",
+        "id": "sec-167-1796045426",
         "ts_et": "2026-11-30 08:30:26 ET",
         "ts_utc": "2026-11-30T13:30:26Z",
         "category": "SEC",
@@ -2815,7 +2829,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1282631/000110465926132631/0001104659-26-132631-index.htm"
       },
       {
-        "id": "sec-164-1796045432",
+        "id": "sec-166-1796045432",
         "ts_et": "2026-11-30 08:30:32 ET",
         "ts_utc": "2026-11-30T13:30:32Z",
         "category": "SEC",
@@ -2856,7 +2870,7 @@
         "detail": "Examples: AVGO->GOOGL (sc=82.0, STAGED_REVIEW); TSM->ASML (sc=79.0, STAGED_REVIEW); AVGO->AMZN (sc=77.0, STAGED_REVIEW); TSM->AMAT (sc=74.0, STAGED_REVIEW); MU->ONTO (sc=67.0, UNQUALIFIED)"
       },
       {
-        "id": "sec-163-1796045506",
+        "id": "sec-165-1796045506",
         "ts_et": "2026-11-30 08:31:46 ET",
         "ts_utc": "2026-11-30T13:31:46Z",
         "category": "SEC",
@@ -3114,7 +3128,7 @@
         "detail": "Examples: TSM->KLAC (sc=82.5, STAGED_REVIEW); TSM->LRCX (sc=81.5, STAGED_REVIEW); TSM->AMAT (sc=70.0, STAGED_REVIEW); TSM->ASML (sc=69.0, UNQUALIFIED); FIX->EME (sc=64.0, BELOW_930_INTRADAY_OPEN)"
       },
       {
-        "id": "sec-142-1796046231",
+        "id": "sec-144-1796046231",
         "ts_et": "2026-11-30 08:43:51 ET",
         "ts_utc": "2026-11-30T13:43:51Z",
         "category": "SEC",
@@ -3154,7 +3168,7 @@
         "detail": "Examples: AVGO->AMZN (sc=83.0, STAGED_REVIEW); MU->ONTO (sc=79.0, STAGED_REVIEW); AVGO->GOOGL (sc=76.0, BELOW_930_INTRADAY_OPEN); TSM->ASML (sc=72.0, STAGED_REVIEW); TSM->KLAC (sc=71.5, STAGED_REVIEW)"
       },
       {
-        "id": "sec-137-1796046334",
+        "id": "sec-139-1796046334",
         "ts_et": "2026-11-30 08:45:34 ET",
         "ts_utc": "2026-11-30T13:45:34Z",
         "category": "SEC",
@@ -3284,7 +3298,7 @@
         "detail": "Examples: AVGO->GOOGL (sc=79.0, STAGED_REVIEW); TSM->KLAC (sc=76.5, STAGED_REVIEW); TSM->ASML (sc=74.0, STAGED_REVIEW); TSM->AMAT (sc=74.0, STAGED_REVIEW); AVGO->AMZN (sc=71.0, STAGED_REVIEW)"
       },
       {
-        "id": "sec-131-1796046607",
+        "id": "sec-133-1796046607",
         "ts_et": "2026-11-30 08:50:07 ET",
         "ts_utc": "2026-11-30T13:50:07Z",
         "category": "SEC",
@@ -3523,17 +3537,6 @@
         "detail": "Examples: TSM->AMAT (sc=83.0, STAGED_REVIEW); TSM->LRCX (sc=78.5, STAGED_REVIEW); AVGO->AMZN (sc=77.0, STAGED_REVIEW); TSM->ASML (sc=74.0, STAGED_REVIEW); AVGO->GOOGL (sc=73.0, BELOW_930_INTRADAY_OPEN)"
       },
       {
-        "id": "cat-114-1796047348",
-        "ts_et": "2026-11-30 09:02:28 ET",
-        "ts_utc": "2026-11-30T14:02:28Z",
-        "category": "SHOCKWAVE",
-        "symbols": [
-          "OGN"
-        ],
-        "summary": "CATALYST [BENZINGA] OGN: Falco Resources Ltd. Extends Maturity of Loan with Orogen Royalties Inc.",
-        "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
-      },
-      {
         "id": "fr-adm-32-1796047355",
         "ts_et": "2026-11-30 09:02:35 ET",
         "ts_utc": "2026-11-30T14:02:35Z",
@@ -3563,7 +3566,7 @@
         "detail": "Examples: TSM->LRCX (sc=81.5, STAGED_REVIEW); AVGO->AMZN (sc=77.0, STAGED_REVIEW); AVGO->GOOGL (sc=73.0, BELOW_930_INTRADAY_OPEN); TSM->AMAT (sc=69.0, UNQUALIFIED); TSM->ASML (sc=68.0, UNQUALIFIED)"
       },
       {
-        "id": "cat-95-1796047363",
+        "id": "cat-102-1796047363",
         "ts_et": "2026-11-30 09:02:43 ET",
         "ts_utc": "2026-11-30T14:02:43Z",
         "category": "SHOCKWAVE",
@@ -3574,7 +3577,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-50-1796047392",
+        "id": "cat-57-1796047392",
         "ts_et": "2026-11-30 09:03:12 ET",
         "ts_utc": "2026-11-30T14:03:12Z",
         "category": "BLOCKED",
@@ -3585,7 +3588,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-43-1796047395",
+        "id": "cat-50-1796047395",
         "ts_et": "2026-11-30 09:03:15 ET",
         "ts_utc": "2026-11-30T14:03:15Z",
         "category": "BLOCKED",
@@ -3596,7 +3599,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-38-1796047396",
+        "id": "cat-45-1796047396",
         "ts_et": "2026-11-30 09:03:16 ET",
         "ts_utc": "2026-11-30T14:03:16Z",
         "category": "BLOCKED",
@@ -3607,7 +3610,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-32-1796047399",
+        "id": "cat-39-1796047399",
         "ts_et": "2026-11-30 09:03:19 ET",
         "ts_utc": "2026-11-30T14:03:19Z",
         "category": "BLOCKED",
@@ -3618,7 +3621,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-27-1796047401",
+        "id": "cat-34-1796047401",
         "ts_et": "2026-11-30 09:03:21 ET",
         "ts_utc": "2026-11-30T14:03:21Z",
         "category": "BLOCKED",
@@ -3629,7 +3632,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-19-1796047408",
+        "id": "cat-26-1796047408",
         "ts_et": "2026-11-30 09:03:28 ET",
         "ts_utc": "2026-11-30T14:03:28Z",
         "category": "BLOCKED",
@@ -3640,7 +3643,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-15-1796047410",
+        "id": "cat-22-1796047410",
         "ts_et": "2026-11-30 09:03:30 ET",
         "ts_utc": "2026-11-30T14:03:30Z",
         "category": "BLOCKED",
@@ -3651,7 +3654,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-6-1796047422",
+        "id": "cat-13-1796047422",
         "ts_et": "2026-11-30 09:03:42 ET",
         "ts_utc": "2026-11-30T14:03:42Z",
         "category": "BLOCKED",
@@ -3678,6 +3681,36 @@
         ],
         "summary": "BLOCKED gate summary: 23 UNQUALIFIED, 4 STAGED_REVIEW, 1 BELOW_930_INTRADAY_OPEN",
         "detail": "Examples: STX->WDC (sc=81.5, STAGED_REVIEW); AVGO->AMZN (sc=80.0, STAGED_REVIEW); AVGO->GOOGL (sc=79.0, BELOW_930_INTRADAY_OPEN); TSM->LRCX (sc=75.5, STAGED_REVIEW); TSM->AMAT (sc=74.0, STAGED_REVIEW)"
+      },
+      {
+        "id": "fr-adm-34-1796047500",
+        "ts_et": "2026-11-30 09:05:00 ET",
+        "ts_utc": "2026-11-30T14:05:00Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "AMZN",
+          "WDC"
+        ],
+        "summary": "ADMITTED 2 candidate(s): WDC, AMZN",
+        "detail": "WDC (lead STX) score=91.5 [ADMITTED] | AMZN (lead AVGO) score=86.0 [ADMITTED] \u00b7 phase=PRE_MARKET_SURVEILLANCE"
+      },
+      {
+        "id": "fr-blk-34-1796047500",
+        "ts_et": "2026-11-30 09:05:00 ET",
+        "ts_utc": "2026-11-30T14:05:00Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "ACLS",
+          "AMAT",
+          "ASML",
+          "CAMT",
+          "GOOGL",
+          "KLAC",
+          "LRCX",
+          "ONTO"
+        ],
+        "summary": "BLOCKED gate summary: 22 UNQUALIFIED, 3 STAGED_REVIEW, 1 BELOW_930_INTRADAY_OPEN",
+        "detail": "Examples: AVGO->GOOGL (sc=79.0, BELOW_930_INTRADAY_OPEN); TSM->ASML (sc=74.0, STAGED_REVIEW); TSM->LRCX (sc=73.5, STAGED_REVIEW); TSM->AMAT (sc=69.0, UNQUALIFIED); TSM->KLAC (sc=61.5, UNQUALIFIED)"
       }
     ]
   },
@@ -3722,8 +3755,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T14:04:56.157802+00:00",
-      "observed_at_et": "2026-11-30 09:04:56 ET",
+      "observed_at": "2026-11-30T14:06:09.401804+00:00",
+      "observed_at_et": "2026-11-30 09:06:09 ET",
       "fill_count": 0,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -3739,8 +3772,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T14:04:56.368476+00:00",
-      "observed_at_et": "2026-11-30 09:04:56 ET",
+      "observed_at": "2026-11-30T14:06:09.610400+00:00",
+      "observed_at_et": "2026-11-30 09:06:09 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -3801,8 +3834,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T14:04:56.639551+00:00",
-      "observed_at_et": "2026-11-30 09:04:56 ET",
+      "observed_at": "2026-11-30T14:06:09.887519+00:00",
+      "observed_at_et": "2026-11-30 09:06:09 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -4857,8 +4890,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T14:04:56.846695+00:00",
-      "observed_at_et": "2026-11-30 09:04:56 ET",
+      "observed_at": "2026-11-30T14:06:10.096571+00:00",
+      "observed_at_et": "2026-11-30 09:06:10 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
@@ -5202,8 +5235,8 @@
       "date": "2026-11-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T14:04:57.060019+00:00",
-      "observed_at_et": "2026-11-30 09:04:57 ET",
+      "observed_at": "2026-11-30T14:06:10.302429+00:00",
+      "observed_at_et": "2026-11-30 09:06:10 ET",
       "fill_count": 9,
       "realized_gross": "-166.94",
       "realized_net": null,
@@ -5407,8 +5440,8 @@
       "date": "2026-11-20",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T14:04:57.334892+00:00",
-      "observed_at_et": "2026-11-30 09:04:57 ET",
+      "observed_at": "2026-11-30T14:06:10.579307+00:00",
+      "observed_at_et": "2026-11-30 09:06:10 ET",
       "fill_count": 54,
       "realized_gross": "-10448.34",
       "realized_net": null,
