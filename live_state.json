@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796054068.5383866,
-  "generated_at_iso": "2026-11-30T15:54:28.538387+00:00",
-  "generated_at_et": "2026-11-30 10:54:28 ET",
+  "generated_at": 1796054114.9404871,
+  "generated_at_iso": "2026-11-30T15:55:14.940487+00:00",
+  "generated_at_et": "2026-11-30 10:55:14 ET",
   "today_date": "2026-11-30",
   "default_active_date": "2026-11-30",
   "available_dates": [
@@ -21,15 +21,15 @@
     "currency": "USD",
     "cash": 76434.53,
     "buying_power": 305738.12,
-    "equity": 76861.53,
+    "equity": 76873.53,
     "last_equity": 76832.64,
     "baseline_equity": 97541.35,
-    "daily_change_usd": 28.89,
-    "daily_change_pct": 0.04,
-    "vs_baseline_usd": -20679.82,
-    "vs_baseline_pct": -21.2,
-    "deployed_capital": 427.0,
-    "open_unrealized_pnl": -38.0,
+    "daily_change_usd": 40.89,
+    "daily_change_pct": 0.05,
+    "vs_baseline_usd": -20667.82,
+    "vs_baseline_pct": -21.19,
+    "deployed_capital": 439.0,
+    "open_unrealized_pnl": -26.0,
     "open_positions_count": 2,
     "cumulative_realized_gross": "-10505.95",
     "total_confirmed_fills": 146
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796054066.0071406,
-    "observed_at_et": "2026-11-30 10:54:26 ET",
-    "reconciliation_at": 1796054063.7873876,
-    "reconciliation_at_et": "2026-11-30 10:54:23 ET",
-    "heartbeat_age_seconds": 2.9,
-    "reconciliation_age_seconds": 5.2,
+    "observed_at": 1796054109.7138107,
+    "observed_at_et": "2026-11-30 10:55:09 ET",
+    "reconciliation_at": 1796054107.5064497,
+    "reconciliation_at_et": "2026-11-30 10:55:07 ET",
+    "heartbeat_age_seconds": 5.7,
+    "reconciliation_age_seconds": 7.9,
     "session_window": "REGULAR_SESSION_OPEN",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,15 +59,15 @@
       "CASH_PROTECT": 49,
       "EXIT": 56,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 33246
+      "RECONCILE": 33251
     },
     "latest_reconcile": {
-      "id": "reconcile-1796054063-f44a7e",
-      "timestamp_sec": 1796054063,
-      "time_et": "2026-11-30 10:54:23 ET",
+      "id": "reconcile-1796054107-345454",
+      "timestamp_sec": 1796054107,
+      "time_et": "2026-11-30 10:55:07 ET",
       "free_cash": 76434.53,
-      "position_value": 427.0,
-      "total_equity": 76861.53,
+      "position_value": 439.0,
+      "total_equity": 76873.53,
       "rationale": "Automated market surveillance ledger reconciliation"
     },
     "lifecycle_log": [
@@ -665,15 +665,15 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-11-30T15:53:46.839682+00:00",
-    "timestamp_et": "2026-11-30 10:53:46 ET",
-    "observed_at": 1796054026.839682,
+    "timestamp_utc": "2026-11-30T15:54:53.155773+00:00",
+    "timestamp_et": "2026-11-30 10:54:53 ET",
+    "observed_at": 1796054093.155773,
     "gate_phase": "RTH_ACTIVE_ENTRY_AND_RATCHET",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
     "account": {
       "status": "ACTIVE",
-      "equity": 76855.53,
+      "equity": 76872.53,
       "cash": 76434.53,
       "last_equity": 76832.64
     },
@@ -682,60 +682,47 @@
         "symbol": "SPCX261218C00150000",
         "qty": 1,
         "entry_price": 2.28,
-        "current_price": 2.26,
-        "pl_usd": -2.0,
-        "pl_pct": -0.88,
+        "current_price": 2.38,
+        "pl_usd": 10.0,
+        "pl_pct": 4.39,
         "intraday_stop_px": 1.87,
-        "eod_1550_decision": "CUT_RED_OR_FLAT_OPTION_EOD",
+        "eod_1550_decision": "BANK_100PCT_MODEST_OPT_GAIN",
         "eod_sell_qty": 1,
         "eod_retain_qty": 0,
         "runner_target_pct": 8.0,
         "runner_target_px": 2.4624,
-        "dist_to_runner_pct": 8.88,
-        "dist_to_runner_px": 0.2,
-        "rationale": "Option gain -0.88% <= 0%: eliminate overnight theta & gap risk."
+        "dist_to_runner_pct": 3.61,
+        "dist_to_runner_px": 0.08,
+        "rationale": "Option +4.39% below +8.0% overnight cushion threshold: bank 100% profit today."
       },
       {
         "symbol": "AMZN261218C00277500",
         "qty": 1,
         "entry_price": 2.37,
-        "current_price": 1.95,
-        "pl_usd": -42.0,
-        "pl_pct": -17.72,
+        "current_price": 2.0,
+        "pl_usd": -37.0,
+        "pl_pct": -15.61,
         "intraday_stop_px": 1.94,
         "eod_1550_decision": "CUT_RED_OR_FLAT_OPTION_EOD",
         "eod_sell_qty": 1,
         "eod_retain_qty": 0,
         "runner_target_pct": 8.0,
         "runner_target_px": 2.5596,
-        "dist_to_runner_pct": 25.72,
-        "dist_to_runner_px": 0.61,
-        "rationale": "Option gain -17.72% <= 0%: eliminate overnight theta & gap risk."
+        "dist_to_runner_pct": 23.61,
+        "dist_to_runner_px": 0.56,
+        "rationale": "Option gain -15.61% <= 0%: eliminate overnight theta & gap risk."
       }
     ],
-    "admitted_count": 4,
+    "admitted_count": 7,
     "admitted_candidates": [
       {
-        "lead": "MU",
-        "symbol": "ONTO",
-        "lead_chg_pct": 5.82,
+        "lead": "AVGO",
+        "symbol": "GOOGL",
+        "lead_chg_pct": 3.85,
         "down_chg_pct": 0.0,
-        "score": 100.0,
+        "score": 99.0,
         "reasons": [
-          "Lead MU +5.8% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
-          "MACRO_REGIME(ACTIVE_3)",
-          "CATALYST_CONFIRMED(TIER_1_WIRE)"
-        ]
-      },
-      {
-        "lead": "AMAT",
-        "symbol": "KLAC",
-        "lead_chg_pct": 4.31,
-        "down_chg_pct": 0.0,
-        "score": 93.5,
-        "reasons": [
-          "Lead AMAT +4.3% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "Lead AVGO +3.9% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "MODERATE_LEAD_SHOCK (>= 3.0%)",
           "MACRO_REGIME(ACTIVE_3)",
           "CATALYST_CONFIRMED(TIER_1_WIRE)"
@@ -743,12 +730,38 @@
       },
       {
         "lead": "TSM",
+        "symbol": "KLAC",
+        "lead_chg_pct": 3.93,
+        "down_chg_pct": 0.0,
+        "score": 97.5,
+        "reasons": [
+          "Lead TSM +3.9% (|chg|>=1.5%, dir=LONG, sign=+1)",
+          "MODERATE_LEAD_SHOCK (>= 3.0%)",
+          "MACRO_REGIME(ACTIVE_3)",
+          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.60)"
+        ]
+      },
+      {
+        "lead": "MU",
+        "symbol": "ONTO",
+        "lead_chg_pct": 6.15,
+        "down_chg_pct": 0.0,
+        "score": 95.0,
+        "reasons": [
+          "Lead MU +6.2% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
+          "MACRO_REGIME(ACTIVE_3)",
+          "CATALYST_CONFIRMED(TIER_1_WIRE)"
+        ]
+      },
+      {
+        "lead": "KLAC",
         "symbol": "AMAT",
-        "lead_chg_pct": 3.79,
+        "lead_chg_pct": 4.27,
         "down_chg_pct": 0.0,
         "score": 91.0,
         "reasons": [
-          "Lead TSM +3.8% (|chg|>=2.5%, dir=LONG, sign=+1)",
+          "Lead KLAC +4.3% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "MODERATE_LEAD_SHOCK (>= 3.0%)",
           "MACRO_REGIME(ACTIVE_3)",
           "CATALYST_CONFIRMED(TIER_1_WIRE)"
@@ -757,9 +770,35 @@
       {
         "lead": "WMT",
         "symbol": "COST",
-        "lead_chg_pct": -3.11,
+        "lead_chg_pct": -3.1,
         "down_chg_pct": 0.0,
         "score": 88.5,
+        "reasons": [
+          "Lead WMT -3.1% (|chg|>=2.0%, dir=SHORT, sign=+1)",
+          "MODERATE_LEAD_SHOCK (>= 3.0%)",
+          "MACRO_REGIME(ACTIVE_3)",
+          "CATALYST_CONFIRMED(TIER_1_WIRE)"
+        ]
+      },
+      {
+        "lead": "MU",
+        "symbol": "CAMT",
+        "lead_chg_pct": 6.15,
+        "down_chg_pct": 0.0,
+        "score": 85.5,
+        "reasons": [
+          "Lead MU +6.2% (|chg|>=2.5%, dir=LONG, sign=+1)",
+          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
+          "MACRO_REGIME(ACTIVE_3)",
+          "CATALYST_CONFIRMED(TIER_1_WIRE)"
+        ]
+      },
+      {
+        "lead": "WMT",
+        "symbol": "DG",
+        "lead_chg_pct": -3.1,
+        "down_chg_pct": 0.0,
+        "score": 85.0,
         "reasons": [
           "Lead WMT -3.1% (|chg|>=2.0%, dir=SHORT, sign=+1)",
           "MODERATE_LEAD_SHOCK (>= 3.0%)",
@@ -770,15 +809,37 @@
     ],
     "blocked_candidates_sample": [
       {
+        "lead": "AVGO",
+        "symbol": "AMZN",
+        "lead_chg_pct": 3.85,
+        "down_chg_pct": 0.0,
+        "score": 100.0,
+        "stage": "EXECUTION_GATE_BLOCKED",
+        "blockers": [
+          "ROOT_ALREADY_HELD"
+        ]
+      },
+      {
         "lead": "LULU",
         "symbol": "NKE",
-        "lead_chg_pct": -3.75,
+        "lead_chg_pct": -3.68,
         "down_chg_pct": 0.0,
         "score": 83.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_930_INTRADAY_OPEN",
           "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "TSM",
+        "symbol": "LRCX",
+        "lead_chg_pct": 3.93,
+        "down_chg_pct": 0.0,
+        "score": 82.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "STAGED_REVIEW"
         ]
       },
       {
@@ -806,20 +867,9 @@
         ]
       },
       {
-        "lead": "MU",
-        "symbol": "CAMT",
-        "lead_chg_pct": 5.82,
-        "down_chg_pct": 0.0,
-        "score": 76.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "STAGED_REVIEW"
-        ]
-      },
-      {
         "lead": "LEN",
         "symbol": "TOL",
-        "lead_chg_pct": -3.09,
+        "lead_chg_pct": -3.14,
         "down_chg_pct": 0.0,
         "score": 73.5,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -831,7 +881,7 @@
       {
         "lead": "CRWD",
         "symbol": "PANW",
-        "lead_chg_pct": 7.26,
+        "lead_chg_pct": 7.61,
         "down_chg_pct": 0.0,
         "score": 64.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -842,7 +892,7 @@
       {
         "lead": "PANW",
         "symbol": "CRWD",
-        "lead_chg_pct": 10.16,
+        "lead_chg_pct": 10.34,
         "down_chg_pct": 0.0,
         "score": 64.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -853,7 +903,7 @@
       {
         "lead": "PANW",
         "symbol": "FTNT",
-        "lead_chg_pct": 10.16,
+        "lead_chg_pct": 10.34,
         "down_chg_pct": 0.0,
         "score": 64.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -864,7 +914,7 @@
       {
         "lead": "STX",
         "symbol": "WDC",
-        "lead_chg_pct": 9.92,
+        "lead_chg_pct": 10.15,
         "down_chg_pct": 0.0,
         "score": 63.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -875,7 +925,7 @@
       {
         "lead": "PANW",
         "symbol": "ZS",
-        "lead_chg_pct": 10.16,
+        "lead_chg_pct": 10.34,
         "down_chg_pct": 0.0,
         "score": 62.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -884,9 +934,20 @@
         ]
       },
       {
+        "lead": "COHR",
+        "symbol": "LITE",
+        "lead_chg_pct": 7.46,
+        "down_chg_pct": 0.0,
+        "score": 58.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
         "lead": "WDC",
         "symbol": "STX",
-        "lead_chg_pct": 9.21,
+        "lead_chg_pct": 9.33,
         "down_chg_pct": 0.0,
         "score": 58.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -895,31 +956,9 @@
         ]
       },
       {
-        "lead": "AVGO",
-        "symbol": "GOOGL",
-        "lead_chg_pct": 3.67,
-        "down_chg_pct": 0.0,
-        "score": 57.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "AVGO",
-        "symbol": "AMZN",
-        "lead_chg_pct": 3.67,
-        "down_chg_pct": 0.0,
-        "score": 57.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
         "lead": "MP",
         "symbol": "CRML",
-        "lead_chg_pct": 3.27,
+        "lead_chg_pct": 3.29,
         "down_chg_pct": 0.0,
         "score": 53.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -929,9 +968,9 @@
         ]
       },
       {
-        "lead": "TSM",
-        "symbol": "LRCX",
-        "lead_chg_pct": 3.79,
+        "lead": "COHR",
+        "symbol": "FN",
+        "lead_chg_pct": 7.46,
         "down_chg_pct": 0.0,
         "score": 53.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -941,10 +980,11 @@
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 25,
-      "BELOW_930_INTRADAY_OPEN": 23,
+      "BELOW_INTRADAY_VWAP": 24,
+      "BELOW_930_INTRADAY_OPEN": 22,
       "UNQUALIFIED": 20,
-      "STAGED_REVIEW": 2
+      "ROOT_ALREADY_HELD": 2,
+      "STAGED_REVIEW": 1
     },
     "app_health": {
       "backend_50425": {
@@ -987,12 +1027,12 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-11-30 10:54:16 ET",
+    "updated_at_et": "2026-11-30 10:55:10 ET",
     "channels": {
       "yahoo": {
         "count": 130,
-        "last_received_utc": "2026-11-30T15:49:12.167263+00:00",
-        "last_published_utc": "2026-11-30T15:44:36+00:00"
+        "last_received_utc": "2026-11-30T15:54:57.250043+00:00",
+        "last_published_utc": "2026-11-30T15:45:42+00:00"
       },
       "chatgpt": {
         "count": 18,
@@ -1018,12 +1058,12 @@
     "summary": {
       "total_items": 348,
       "new_ingested_this_call": 7,
-      "recycled_suppressed_this_call": 58,
+      "recycled_suppressed_this_call": 59,
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 16,
       "hard_vetoed": 25,
-      "recycled_suppressed_total": 389054,
-      "rejected_pit_total": 9114
+      "recycled_suppressed_total": 389593,
+      "rejected_pit_total": 9126
     },
     "items": [
       {
@@ -2203,62 +2243,15 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-11-30 10:54:30 ET",
-    "total_events": 207,
+    "updated_at_et": "2026-11-30 10:55:16 ET",
+    "total_events": 210,
     "counts_by_category": {
       "SEC": 64,
-      "ADMITTED": 59,
-      "BLOCKED": 79,
-      "RATCHET": 5
+      "ADMITTED": 60,
+      "BLOCKED": 80,
+      "RATCHET": 6
     },
     "entries": [
-      {
-        "id": "fr-blk-12-1796049171",
-        "ts_et": "2026-11-30 09:32:51 ET",
-        "ts_utc": "2026-11-30T14:32:51Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "ASML",
-          "FTNT",
-          "GOOGL",
-          "ONTO",
-          "STX",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 16 0930_0945_OPENING_SHIELD, 16 UNQUALIFIED, 7 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 4 STAGED_REVIEW",
-        "detail": "Examples: TSM->ASML (sc=100.0, 0930_0945_OPENING_SHIELD); TSM->AMAT (sc=100.0, 0930_0945_OPENING_SHIELD); MU->ONTO (sc=100.0, 0930_0945_OPENING_SHIELD); AVGO->ANET (sc=100.0, 0930_0945_OPENING_SHIELD); PANW->FTNT (sc=100.0, 0930_0945_OPENING_SHIELD)"
-      },
-      {
-        "id": "cat-140-1796049190",
-        "ts_et": "2026-11-30 09:33:10 ET",
-        "ts_utc": "2026-11-30T14:33:10Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "LFTO"
-        ],
-        "summary": "HARD_VETO [BENZINGA] LFTO: Liftoff Announces 7 Million Share Secondary Offering and $20 Million Share Repurchase",
-        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
-      },
-      {
-        "id": "fr-blk-13-1796049238",
-        "ts_et": "2026-11-30 09:33:58 ET",
-        "ts_utc": "2026-11-30T14:33:58Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "AMZN",
-          "ANET",
-          "ASML",
-          "FTNT",
-          "GOOGL",
-          "KLAC",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 18 0930_0945_OPENING_SHIELD, 13 BELOW_930_INTRADAY_OPEN, 13 UNQUALIFIED, 11 BELOW_INTRADAY_VWAP, 3 STAGED_REVIEW",
-        "detail": "Examples: TSM->ASML (sc=100.0, 0930_0945_OPENING_SHIELD); TSM->AMAT (sc=100.0, 0930_0945_OPENING_SHIELD); AVGO->ANET (sc=100.0, 0930_0945_OPENING_SHIELD); PANW->FTNT (sc=100.0, 0930_0945_OPENING_SHIELD); STX->WDC (sc=100.0, 0930_0945_OPENING_SHIELD)"
-      },
       {
         "id": "fr-blk-14-1796049302",
         "ts_et": "2026-11-30 09:35:02 ET",
@@ -2386,7 +2379,7 @@
         "detail": "Examples: PANW->CRWD (sc=100.0, 0930_0945_OPENING_SHIELD); PANW->ZS (sc=100.0, 0930_0945_OPENING_SHIELD); STX->WDC (sc=100.0, 0930_0945_OPENING_SHIELD); WDC->STX (sc=100.0, 0930_0945_OPENING_SHIELD); AVGO->GOOGL (sc=100.0, 0930_0945_OPENING_SHIELD)"
       },
       {
-        "id": "sec-117-1796049804",
+        "id": "sec-119-1796049804",
         "ts_et": "2026-11-30 09:43:24 ET",
         "ts_utc": "2026-11-30T14:43:24Z",
         "category": "SEC",
@@ -2939,7 +2932,7 @@
         "detail": "Examples: AVGO->GOOGL (sc=100.0, ROOT_ALREADY_HELD); CAT->URI (sc=82.0, STAGED_REVIEW); TSM->ACLS (sc=80.0, STAGED_REVIEW); PANW->CRWD (sc=64.0, BELOW_INTRADAY_VWAP); PANW->FTNT (sc=64.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-80-1796050952",
+        "id": "sec-82-1796050952",
         "ts_et": "2026-11-30 10:02:32 ET",
         "ts_utc": "2026-11-30T15:02:32Z",
         "category": "SEC",
@@ -4303,6 +4296,52 @@
         ],
         "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 23 BELOW_930_INTRADAY_OPEN, 20 UNQUALIFIED, 2 STAGED_REVIEW",
         "detail": "Examples: LULU->NKE (sc=83.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NKE->TJX (sc=82.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TJX->ROST (sc=78.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MU->CAMT (sc=76.5, STAGED_REVIEW); LEN->TOL (sc=73.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
+      },
+      {
+        "id": "fr-adm-76-1796054093",
+        "ts_et": "2026-11-30 10:54:53 ET",
+        "ts_utc": "2026-11-30T15:54:53Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "AMAT",
+          "CAMT",
+          "COST",
+          "DG",
+          "GOOGL",
+          "KLAC",
+          "ONTO"
+        ],
+        "summary": "ADMITTED 7 candidate(s): GOOGL, KLAC, ONTO, AMAT, COST, CAMT",
+        "detail": "GOOGL (lead AVGO) score=99.0 [ADMITTED] | KLAC (lead TSM) score=97.5 [ADMITTED] | ONTO (lead MU) score=95.0 [ADMITTED] | AMAT (lead KLAC) score=91.0 [ADMITTED] | COST (lead WMT) score=88.5 [ADMITTED] | CAMT (lead MU) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
+      },
+      {
+        "id": "fr-blk-76-1796054093",
+        "ts_et": "2026-11-30 10:54:53 ET",
+        "ts_utc": "2026-11-30T15:54:53Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMZN",
+          "CRWD",
+          "LRCX",
+          "NKE",
+          "PANW",
+          "ROST",
+          "TJX",
+          "TOL"
+        ],
+        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 22 BELOW_930_INTRADAY_OPEN, 20 UNQUALIFIED, 2 ROOT_ALREADY_HELD, 1 STAGED_REVIEW",
+        "detail": "Examples: AVGO->AMZN (sc=100.0, ROOT_ALREADY_HELD); LULU->NKE (sc=83.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=82.5, STAGED_REVIEW); NKE->TJX (sc=82.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TJX->ROST (sc=78.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
+      },
+      {
+        "id": "fr-rat-76-1796054093",
+        "ts_et": "2026-11-30 10:54:53 ET",
+        "ts_utc": "2026-11-30T15:54:53Z",
+        "category": "RATCHET",
+        "symbols": [
+          "SPCX261218C00150000"
+        ],
+        "summary": "RATCHET / EXIT state update for 1 position(s): SPCX261218C00150000",
+        "detail": "SPCX261218C00150000 (+4.39%, stop=$1.87) -> BANK_100PCT_MODEST_OPT_GAIN: Option +4.39% below +8.0% overnight cushion threshold: bank 100% profit today."
       }
     ]
   },
@@ -4348,13 +4387,13 @@
       "asset_class": "us_option",
       "qty": 1.0,
       "avg_entry_price": 2.28,
-      "current_price": 2.29,
-      "market_value": 229.0,
-      "unrealized_pl": 1.0,
-      "unrealized_plpc": 0.00439,
-      "unrealized_plpc_pct": 0.44,
-      "ratchet_tier": "Tier 0 \u00b7 Initial Stop (-3.0%)",
-      "stop_floor": 2.21,
+      "current_price": 2.39,
+      "market_value": 239.0,
+      "unrealized_pl": 11.0,
+      "unrealized_plpc": 0.04825,
+      "unrealized_plpc_pct": 4.83,
+      "ratchet_tier": "Tier 1 \u00b7 Breakeven Lock (+0.2% floor)",
+      "stop_floor": 2.31,
       "eod_exit_decision": "BANK_100PCT_INTRADAY_PROFIT",
       "eod_sell_qty": 1,
       "eod_retain_qty": 0,
@@ -4366,11 +4405,11 @@
       "asset_class": "us_option",
       "qty": 1.0,
       "avg_entry_price": 2.37,
-      "current_price": 1.98,
-      "market_value": 198.0,
-      "unrealized_pl": -39.0,
-      "unrealized_plpc": -0.16456,
-      "unrealized_plpc_pct": -16.46,
+      "current_price": 2.0,
+      "market_value": 200.0,
+      "unrealized_pl": -37.0,
+      "unrealized_plpc": -0.15612,
+      "unrealized_plpc_pct": -15.61,
       "ratchet_tier": "Tier 0 \u00b7 Initial Stop (-3.0%)",
       "stop_floor": 2.3,
       "eod_exit_decision": "FORCE_CLEAN_SLATE_EOD_FLATTEN",
@@ -4384,8 +4423,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T15:54:29.225002+00:00",
-      "observed_at_et": "2026-11-30 10:54:29 ET",
+      "observed_at": "2026-11-30T15:55:15.756278+00:00",
+      "observed_at_et": "2026-11-30 10:55:15 ET",
       "fill_count": 4,
       "realized_gross": "67.00",
       "realized_net": null,
@@ -4504,8 +4543,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T15:54:29.432064+00:00",
-      "observed_at_et": "2026-11-30 10:54:29 ET",
+      "observed_at": "2026-11-30T15:55:15.968404+00:00",
+      "observed_at_et": "2026-11-30 10:55:15 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4566,8 +4605,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T15:54:29.710401+00:00",
-      "observed_at_et": "2026-11-30 10:54:29 ET",
+      "observed_at": "2026-11-30T15:55:16.254154+00:00",
+      "observed_at_et": "2026-11-30 10:55:16 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5622,8 +5661,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T15:54:29.920329+00:00",
-      "observed_at_et": "2026-11-30 10:54:29 ET",
+      "observed_at": "2026-11-30T15:55:16.472476+00:00",
+      "observed_at_et": "2026-11-30 10:55:16 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
@@ -5967,8 +6006,8 @@
       "date": "2026-11-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T15:54:30.131363+00:00",
-      "observed_at_et": "2026-11-30 10:54:30 ET",
+      "observed_at": "2026-11-30T15:55:16.689625+00:00",
+      "observed_at_et": "2026-11-30 10:55:16 ET",
       "fill_count": 9,
       "realized_gross": "-166.94",
       "realized_net": null,
@@ -6172,8 +6211,8 @@
       "date": "2026-11-20",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T15:54:30.405498+00:00",
-      "observed_at_et": "2026-11-30 10:54:30 ET",
+      "observed_at": "2026-11-30T15:55:16.974258+00:00",
+      "observed_at_et": "2026-11-30 10:55:16 ET",
       "fill_count": 54,
       "realized_gross": "-10448.34",
       "realized_net": null,
