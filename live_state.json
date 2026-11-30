@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796036694.5273225,
-  "generated_at_iso": "2026-11-30T11:04:54.527323+00:00",
-  "generated_at_et": "2026-11-30 06:04:54 ET",
+  "generated_at": 1796036780.4786322,
+  "generated_at_iso": "2026-11-30T11:06:20.478632+00:00",
+  "generated_at_et": "2026-11-30 06:06:20 ET",
   "today_date": "2026-11-30",
   "default_active_date": "2026-11-27",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796036684.3315244,
-    "observed_at_et": "2026-11-30 06:04:44 ET",
-    "reconciliation_at": 1796036681.0650697,
-    "reconciliation_at_et": "2026-11-30 06:04:41 ET",
-    "heartbeat_age_seconds": 10.6,
-    "reconciliation_age_seconds": 13.9,
+    "observed_at": 1796036780.0077116,
+    "observed_at_et": "2026-11-30 06:06:20 ET",
+    "reconciliation_at": 1796036775.3416662,
+    "reconciliation_at_et": "2026-11-30 06:06:15 ET",
+    "heartbeat_age_seconds": 0.9,
+    "reconciliation_age_seconds": 5.5,
     "session_window": "PRE_MARKET_SURVEILLANCE",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 49,
       "EXIT": 55,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 31726
+      "RECONCILE": 31734
     },
     "latest_reconcile": {
-      "id": "reconcile-1796036681-f4db5b",
-      "timestamp_sec": 1796036681,
-      "time_et": "2026-11-30 06:04:41 ET",
+      "id": "reconcile-1796036780-eb894d",
+      "timestamp_sec": 1796036780,
+      "time_et": "2026-11-30 06:06:20 ET",
       "free_cash": 76832.64,
       "position_value": 0.0,
       "total_equity": 76832.64,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-11-30T11:03:46.535777+00:00",
-    "timestamp_et": "2026-11-30 06:03:46 ET",
-    "observed_at": 1796036626.535777,
+    "timestamp_utc": "2026-11-30T11:04:58.950449+00:00",
+    "timestamp_et": "2026-11-30 06:04:58 ET",
+    "observed_at": 1796036698.950449,
     "gate_phase": "PRE_MARKET_SURVEILLANCE",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -678,12 +678,12 @@
       "last_equity": 76832.64
     },
     "position_projections": [],
-    "admitted_count": 3,
+    "admitted_count": 2,
     "admitted_candidates": [
       {
         "lead": "STX",
         "symbol": "WDC",
-        "lead_chg_pct": 5.4,
+        "lead_chg_pct": 5.42,
         "down_chg_pct": 0.0,
         "score": 93.5,
         "reasons": [
@@ -703,39 +703,37 @@
           "Lead COHR +6.0% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
           "SW_STALE_MULTIDAY_CATALYST_IGNORED(age=33.0h,rule=OVERNIGHT_GT_18H)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=1.85)"
-        ]
-      },
-      {
-        "lead": "AVGO",
-        "symbol": "AMZN",
-        "lead_chg_pct": 3.15,
-        "down_chg_pct": 0.0,
-        "score": 85.0,
-        "reasons": [
-          "Lead AVGO +3.1% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "SW_STALE_MULTIDAY_CATALYST_IGNORED(age=45.0h,rule=OVERNIGHT_GT_18H)",
           "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=1.00)"
         ]
       }
     ],
     "blocked_candidates_sample": [
       {
-        "lead": "ARM",
-        "symbol": "AVGO",
-        "lead_chg_pct": 3.38,
+        "lead": "AVGO",
+        "symbol": "AMZN",
+        "lead_chg_pct": 3.05,
         "down_chg_pct": 0.0,
-        "score": 81.0,
+        "score": 79.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "STAGED_REVIEW"
         ]
       },
       {
-        "lead": "TSM",
-        "symbol": "AMAT",
-        "lead_chg_pct": 3.82,
+        "lead": "ARM",
+        "symbol": "AVGO",
+        "lead_chg_pct": 3.55,
+        "down_chg_pct": 0.0,
+        "score": 75.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "STAGED_REVIEW"
+        ]
+      },
+      {
+        "lead": "AVGO",
+        "symbol": "GOOGL",
+        "lead_chg_pct": 3.05,
         "down_chg_pct": 0.0,
         "score": 75.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -748,7 +746,7 @@
         "symbol": "ASML",
         "lead_chg_pct": 3.82,
         "down_chg_pct": 0.0,
-        "score": 70.0,
+        "score": 73.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "STAGED_REVIEW"
@@ -766,33 +764,22 @@
         ]
       },
       {
-        "lead": "AVGO",
-        "symbol": "GOOGL",
-        "lead_chg_pct": 3.15,
+        "lead": "ORCL",
+        "symbol": "IBM",
+        "lead_chg_pct": 2.08,
         "down_chg_pct": 0.0,
-        "score": 70.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "STAGED_REVIEW"
-        ]
-      },
-      {
-        "lead": "TSM",
-        "symbol": "KLAC",
-        "lead_chg_pct": 3.82,
-        "down_chg_pct": 0.0,
-        "score": 65.5,
+        "score": 67.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
         ]
       },
       {
-        "lead": "PANW",
-        "symbol": "CRWD",
-        "lead_chg_pct": 3.09,
+        "lead": "TSM",
+        "symbol": "AMAT",
+        "lead_chg_pct": 3.82,
         "down_chg_pct": 0.0,
-        "score": 65.5,
+        "score": 65.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
@@ -811,6 +798,17 @@
       },
       {
         "lead": "TSM",
+        "symbol": "KLAC",
+        "lead_chg_pct": 3.82,
+        "down_chg_pct": 0.0,
+        "score": 62.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "TSM",
         "symbol": "LRCX",
         "lead_chg_pct": 3.82,
         "down_chg_pct": 0.0,
@@ -822,8 +820,8 @@
       },
       {
         "lead": "PANW",
-        "symbol": "FTNT",
-        "lead_chg_pct": 3.09,
+        "symbol": "CRWD",
+        "lead_chg_pct": 2.93,
         "down_chg_pct": 0.0,
         "score": 60.5,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -832,9 +830,20 @@
         ]
       },
       {
+        "lead": "ZS",
+        "symbol": "FTNT",
+        "lead_chg_pct": 2.15,
+        "down_chg_pct": 0.0,
+        "score": 59.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
         "lead": "MU",
         "symbol": "ONTO",
-        "lead_chg_pct": 5.54,
+        "lead_chg_pct": 5.32,
         "down_chg_pct": 0.0,
         "score": 58.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -843,33 +852,11 @@
         ]
       },
       {
-        "lead": "ORCL",
-        "symbol": "IBM",
-        "lead_chg_pct": 2.16,
-        "down_chg_pct": 0.0,
-        "score": 57.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
         "lead": "AVGO",
         "symbol": "ANET",
-        "lead_chg_pct": 3.15,
+        "lead_chg_pct": 3.05,
         "down_chg_pct": 0.0,
         "score": 55.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "MPC",
-        "symbol": "PSX",
-        "lead_chg_pct": 2.47,
-        "down_chg_pct": 0.0,
-        "score": 46.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
@@ -888,9 +875,10 @@
       }
     ],
     "blocker_counts": {
-      "UNQUALIFIED": 24,
-      "STAGED_REVIEW": 8,
-      "BELOW_930_INTRADAY_OPEN": 1
+      "UNQUALIFIED": 27,
+      "STAGED_REVIEW": 7,
+      "BELOW_930_INTRADAY_OPEN": 1,
+      "BELOW_INTRADAY_VWAP": 1
     },
     "app_health": {
       "backend_50425": {
@@ -933,7 +921,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-11-30 06:04:48 ET",
+    "updated_at_et": "2026-11-30 06:06:16 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -957,21 +945,80 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-11-30T11:04:18.774579+00:00",
-        "last_published_utc": "2026-11-30T11:03:53+00:00"
+        "last_received_utc": "2026-11-30T11:06:16.468746+00:00",
+        "last_published_utc": "2026-11-30T11:05:43+00:00"
       }
     },
     "summary": {
       "total_items": 348,
-      "new_ingested_this_call": 34,
-      "recycled_suppressed_this_call": 35,
-      "rejected_pit_this_call": 1,
-      "confirmed_catalysts": 10,
+      "new_ingested_this_call": 1,
+      "recycled_suppressed_this_call": 0,
+      "rejected_pit_this_call": 0,
+      "confirmed_catalysts": 11,
       "hard_vetoed": 37,
-      "recycled_suppressed_total": 308408,
-      "rejected_pit_total": 4726
+      "recycled_suppressed_total": 308481,
+      "rejected_pit_total": 4746
     },
     "items": [
+      {
+        "id": "ext-sec_edgar-a7a2b6e170",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "IP",
+        "headline": "8-K - INTERNATIONAL PAPER CO /NEW/ (0000051434) (Filer)",
+        "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026076117/0001628280-26-076117-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-11-30T11:05:43+00:00",
+        "received_at_utc": "2026-11-30T11:06:16.468746+00:00",
+        "fingerprint": "1785da5c92c9d921",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_1_BINDING",
+        "catalyst_score": 65.0,
+        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
+        "confirmed_catalyst": true,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4291,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "1.01",
+          "2.03",
+          "9.01"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-a338c97772",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "EXOZ",
+        "headline": "8-K - EXOZYMES INC. (0002010788) (Filer)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2010788/000149315226054531/0001493152-26-054531-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-11-30T11:05:16+00:00",
+        "received_at_utc": "2026-11-30T11:05:56.675176+00:00",
+        "fingerprint": "81d785e945775444",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": null,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "8.01",
+          "9.01"
+        ]
+      },
       {
         "id": "ext-sec_edgar-e8c4322ce2",
         "channel": "sec_edgar",
@@ -1712,69 +1759,6 @@
         ]
       },
       {
-        "id": "ext-sec_edgar-e2f36f5000",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "CHGA",
-        "headline": "8-K - Change Agents Corporation. (0001630212) (Filer)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026124589/0001213900-26-124589-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-11-27T21:30:20+00:00",
-        "received_at_utc": "2026-11-27T21:31:03.420468+00:00",
-        "fingerprint": "9bbcc23e996c8cad",
-        "form_hint": "8-K",
-        "clarity_tier": "HARD_VETO",
-        "catalyst_score": 0.0,
-        "action": "HARD_VETO_BLOCK_LONG",
-        "confirmed_catalyst": false,
-        "is_hard_veto": true,
-        "hard_veto_flags": [
-          "DILUTION_ITEM_302_UNREGISTERED"
-        ],
-        "ibkr_fee_rate_pct": 33.6553,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "1.01",
-          "2.03",
-          "3.02",
-          "5.03",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-dc2f9010a6",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "ASCBF",
-        "headline": "8-K - ASPAC II Acquisition Corp. (0001876716) (Filer)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026124588/0001213900-26-124588-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-11-27T21:30:14+00:00",
-        "received_at_utc": "2026-11-27T21:30:54.216330+00:00",
-        "fingerprint": "0a37f9888a64c5ac",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 1.464,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "1.01",
-          "9.01"
-        ]
-      },
-      {
         "id": "ext-chatgpt-0f0faec941",
         "channel": "chatgpt",
         "source": "CHATGPT_SCHEDULED_TASK",
@@ -2169,13 +2153,13 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-11-30 06:04:56 ET",
-    "total_events": 87,
+    "updated_at_et": "2026-11-30 06:06:22 ET",
+    "total_events": 91,
     "counts_by_category": {
-      "BLOCKED": 71,
+      "BLOCKED": 72,
       "HEARTBEAT": 5,
-      "ADMITTED": 9,
-      "SEC": 2
+      "ADMITTED": 10,
+      "SEC": 4
     },
     "entries": [
       {
@@ -2674,7 +2658,7 @@
         "detail": "Examples: TSM->ASML (sc=75.0, STAGED_REVIEW); ARM->AVGO (sc=68.0, UNQUALIFIED); TSM->AMAT (sc=68.0, UNQUALIFIED); STX->WDC (sc=67.5, UNQUALIFIED); TSM->LRCX (sc=65.5, UNQUALIFIED)"
       },
       {
-        "id": "cat-44-1796033042",
+        "id": "cat-46-1796033042",
         "ts_et": "2026-11-30 05:04:02 ET",
         "ts_utc": "2026-11-30T10:04:02Z",
         "category": "BLOCKED",
@@ -3567,7 +3551,7 @@
         "detail": "Examples: ARM->AVGO (sc=81.0, STAGED_REVIEW); COHR->LITE (sc=78.5, STAGED_REVIEW); AVGO->GOOGL (sc=75.0, STAGED_REVIEW); TSM->ASML (sc=70.0, STAGED_REVIEW); COHR->FN (sc=70.0, STAGED_REVIEW)"
       },
       {
-        "id": "sec-1-1796036613",
+        "id": "sec-3-1796036613",
         "ts_et": "2026-11-30 06:03:33 ET",
         "ts_utc": "2026-11-30T11:03:33Z",
         "category": "SEC",
@@ -3609,7 +3593,7 @@
         "detail": "Examples: ARM->AVGO (sc=81.0, STAGED_REVIEW); TSM->AMAT (sc=75.0, STAGED_REVIEW); TSM->ASML (sc=70.0, STAGED_REVIEW); COHR->FN (sc=70.0, STAGED_REVIEW); AVGO->GOOGL (sc=70.0, STAGED_REVIEW)"
       },
       {
-        "id": "sec-0-1796036633",
+        "id": "sec-2-1796036633",
         "ts_et": "2026-11-30 06:03:53 ET",
         "ts_utc": "2026-11-30T11:03:53Z",
         "category": "SEC",
@@ -3618,6 +3602,58 @@
         ],
         "summary": "SEC 8-K [CONFIRMED_CATALYST] CIRC (score=65.0): 8-K - CIRCLE8 GROUP INC (0001605888) (Filer)",
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.01,2.03,5.03,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/0001213900-26-124626-index.htm"
+      },
+      {
+        "id": "fr-adm-75-1796036698",
+        "ts_et": "2026-11-30 06:04:58 ET",
+        "ts_utc": "2026-11-30T11:04:58Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "LITE",
+          "WDC"
+        ],
+        "summary": "ADMITTED 2 candidate(s): WDC, LITE",
+        "detail": "WDC (lead STX) score=93.5 [ADMITTED] | LITE (lead COHR) score=88.5 [ADMITTED] \u00b7 phase=PRE_MARKET_SURVEILLANCE"
+      },
+      {
+        "id": "fr-blk-75-1796036698",
+        "ts_et": "2026-11-30 06:04:58 ET",
+        "ts_utc": "2026-11-30T11:04:58Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "AMZN",
+          "ASML",
+          "AVGO",
+          "FN",
+          "GOOGL",
+          "IBM",
+          "MOD"
+        ],
+        "summary": "BLOCKED gate summary: 27 UNQUALIFIED, 7 STAGED_REVIEW, 1 BELOW_930_INTRADAY_OPEN, 1 BELOW_INTRADAY_VWAP",
+        "detail": "Examples: AVGO->AMZN (sc=79.0, STAGED_REVIEW); ARM->AVGO (sc=75.0, STAGED_REVIEW); AVGO->GOOGL (sc=75.0, STAGED_REVIEW); TSM->ASML (sc=73.0, STAGED_REVIEW); COHR->FN (sc=70.0, STAGED_REVIEW)"
+      },
+      {
+        "id": "sec-1-1796036716",
+        "ts_et": "2026-11-30 06:05:16 ET",
+        "ts_utc": "2026-11-30T11:05:16Z",
+        "category": "SEC",
+        "symbols": [
+          "EXOZ"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] EXOZ (score=15.0): 8-K - EXOZYMES INC. (0002010788) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2010788/000149315226054531/0001493152-26-054531-index.htm"
+      },
+      {
+        "id": "sec-0-1796036743",
+        "ts_et": "2026-11-30 06:05:43 ET",
+        "ts_utc": "2026-11-30T11:05:43Z",
+        "category": "SEC",
+        "symbols": [
+          "IP"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] IP (score=65.0): 8-K - INTERNATIONAL PAPER CO /NEW/ (0000051434) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/51434/000162828026076117/0001628280-26-076117-index.htm"
       }
     ]
   },
@@ -3662,8 +3698,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T11:04:55.202332+00:00",
-      "observed_at_et": "2026-11-30 06:04:55 ET",
+      "observed_at": "2026-11-30T11:06:21.199779+00:00",
+      "observed_at_et": "2026-11-30 06:06:21 ET",
       "fill_count": 0,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -3679,8 +3715,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T11:04:55.407719+00:00",
-      "observed_at_et": "2026-11-30 06:04:55 ET",
+      "observed_at": "2026-11-30T11:06:21.411784+00:00",
+      "observed_at_et": "2026-11-30 06:06:21 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -3741,8 +3777,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T11:04:55.681377+00:00",
-      "observed_at_et": "2026-11-30 06:04:55 ET",
+      "observed_at": "2026-11-30T11:06:21.689690+00:00",
+      "observed_at_et": "2026-11-30 06:06:21 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -4797,8 +4833,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T11:04:55.891392+00:00",
-      "observed_at_et": "2026-11-30 06:04:55 ET",
+      "observed_at": "2026-11-30T11:06:21.895752+00:00",
+      "observed_at_et": "2026-11-30 06:06:21 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
@@ -5142,8 +5178,8 @@
       "date": "2026-11-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T11:04:56.097722+00:00",
-      "observed_at_et": "2026-11-30 06:04:56 ET",
+      "observed_at": "2026-11-30T11:06:22.102406+00:00",
+      "observed_at_et": "2026-11-30 06:06:22 ET",
       "fill_count": 9,
       "realized_gross": "-166.94",
       "realized_net": null,
@@ -5347,8 +5383,8 @@
       "date": "2026-11-20",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-11-30T11:04:56.374708+00:00",
-      "observed_at_et": "2026-11-30 06:04:56 ET",
+      "observed_at": "2026-11-30T11:06:22.376445+00:00",
+      "observed_at_et": "2026-11-30 06:06:22 ET",
       "fill_count": 54,
       "realized_gross": "-10448.34",
       "realized_net": null,
