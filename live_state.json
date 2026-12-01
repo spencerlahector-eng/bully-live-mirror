@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796166833.7437456,
-  "generated_at_iso": "2026-12-01T23:13:53.743746+00:00",
-  "generated_at_et": "2026-12-01 18:13:53 ET",
+  "generated_at": 1796166878.7093058,
+  "generated_at_iso": "2026-12-01T23:14:38.709306+00:00",
+  "generated_at_et": "2026-12-01 18:14:38 ET",
   "today_date": "2026-12-01",
   "default_active_date": "2026-12-01",
   "available_dates": [
@@ -37,16 +37,16 @@
   "runtime": {
     "execution_owner": "render",
     "status": "available",
-    "state": "RENDER_PRIMARY_EXECUTION",
-    "enabled": false,
+    "state": "RECONCILED",
+    "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
-    "policy_sha256": null,
-    "observed_at": 1796166834.6097264,
-    "observed_at_et": "2026-12-01 18:13:54 ET",
-    "reconciliation_at": null,
-    "reconciliation_at_et": null,
-    "heartbeat_age_seconds": null,
-    "reconciliation_age_seconds": null,
+    "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
+    "observed_at": 1796166876.6347497,
+    "observed_at_et": "2026-12-01 18:14:36 ET",
+    "reconciliation_at": 1796166876.6343868,
+    "reconciliation_at_et": "2026-12-01 18:14:36 ET",
+    "heartbeat_age_seconds": 2.5,
+    "reconciliation_age_seconds": 2.5,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -662,7 +662,252 @@
     "live_candidates": [],
     "admitted_count": 0
   },
-  "flight_recorder": null,
+  "flight_recorder": {
+    "schema": "bully.flight-recorder.v1",
+    "trading_enabled": false,
+    "timestamp_utc": "2026-12-01T23:14:06.787201+00:00",
+    "timestamp_et": "2026-12-01 18:14:06 ET",
+    "observed_at": 1796166846.787201,
+    "gate_phase": "POST_CLOSE_AUDIT",
+    "late_entry_cutoff_active": false,
+    "policy_id": "bs7-educated-exit-v3",
+    "account": {
+      "status": "ACTIVE",
+      "equity": 76529.17,
+      "cash": 76529.17,
+      "last_equity": 76864.06
+    },
+    "position_projections": [],
+    "admitted_count": 3,
+    "admitted_candidates": [
+      {
+        "lead": "ELV",
+        "symbol": "CI",
+        "lead_chg_pct": -3.52,
+        "down_chg_pct": 0.0,
+        "score": 91.5,
+        "reasons": [
+          "Lead ELV -3.5% (|chg|>=2.0%, dir=SHORT, sign=+1)",
+          "MODERATE_LEAD_SHOCK (>= 3.0%)",
+          "CATALYST_CONFIRMED(TIER_1_WIRE)",
+          "RC_FEUNOU_OKOU_2018_RSJ20_ALIGNED(+2.5,rsj=-0.079)"
+        ]
+      },
+      {
+        "lead": "NKE",
+        "symbol": "DECK",
+        "lead_chg_pct": -2.4,
+        "down_chg_pct": 0.0,
+        "score": 85.0,
+        "reasons": [
+          "Lead NKE -2.4% (|chg|>=2.0%, dir=SHORT, sign=+1)",
+          "DOWNSTREAM_BREAKDOWN_CONFIRMED(-1.94%)",
+          "Mechanism: Global athletic footwear & specialty running retail shelf-sp..."
+        ]
+      },
+      {
+        "lead": "DHI",
+        "symbol": "LEN",
+        "lead_chg_pct": -2.35,
+        "down_chg_pct": 0.0,
+        "score": 85.0,
+        "reasons": [
+          "Lead DHI -2.4% (|chg|>=2.0%, dir=SHORT, sign=+1)",
+          "DOWNSTREAM_BREAKDOWN_CONFIRMED(-1.93%)",
+          "Mechanism: US national homebuilder reciprocal peer sympathy..."
+        ]
+      }
+    ],
+    "blocked_candidates_sample": [
+      {
+        "lead": "ABBV",
+        "symbol": "BMY",
+        "lead_chg_pct": -2.01,
+        "down_chg_pct": 0.0,
+        "score": 79.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN"
+        ]
+      },
+      {
+        "lead": "NKE",
+        "symbol": "TJX",
+        "lead_chg_pct": -2.4,
+        "down_chg_pct": 0.0,
+        "score": 75.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "ISRG",
+        "symbol": "BSX",
+        "lead_chg_pct": -2.53,
+        "down_chg_pct": 0.0,
+        "score": 72.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "DHI",
+        "symbol": "PHM",
+        "lead_chg_pct": -2.35,
+        "down_chg_pct": 0.0,
+        "score": 66.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "DHI",
+        "symbol": "TOL",
+        "lead_chg_pct": -2.35,
+        "down_chg_pct": 0.0,
+        "score": 56.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "USO",
+        "symbol": "AAL",
+        "lead_chg_pct": 4.24,
+        "down_chg_pct": 0.0,
+        "score": 50.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN"
+        ]
+      },
+      {
+        "lead": "CEG",
+        "symbol": "CCJ",
+        "lead_chg_pct": 5.34,
+        "down_chg_pct": 0.0,
+        "score": 50.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "MSFT",
+        "symbol": "NOW",
+        "lead_chg_pct": -2.32,
+        "down_chg_pct": 0.0,
+        "score": 49.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "TSM",
+        "symbol": "ASML",
+        "lead_chg_pct": 2.39,
+        "down_chg_pct": 0.0,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN"
+        ]
+      },
+      {
+        "lead": "ABBV",
+        "symbol": "JNJ",
+        "lead_chg_pct": -2.01,
+        "down_chg_pct": 0.0,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "DHI",
+        "symbol": "BLD",
+        "lead_chg_pct": -2.35,
+        "down_chg_pct": 0.0,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN"
+        ]
+      },
+      {
+        "lead": "LULU",
+        "symbol": "NKE",
+        "lead_chg_pct": 2.37,
+        "down_chg_pct": 0.0,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "AMAT",
+        "symbol": "KLAC",
+        "lead_chg_pct": 3.13,
+        "down_chg_pct": 0.0,
+        "score": 40.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "CAT",
+        "symbol": "URI",
+        "lead_chg_pct": 2.75,
+        "down_chg_pct": 0.0,
+        "score": 40.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "VLO",
+        "symbol": "MPC",
+        "lead_chg_pct": 3.33,
+        "down_chg_pct": 0.0,
+        "score": 40.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      }
+    ],
+    "blocker_counts": {
+      "BELOW_930_INTRADAY_OPEN": 20,
+      "BELOW_INTRADAY_VWAP": 20,
+      "UNQUALIFIED": 8
+    },
+    "app_health": {
+      "backend_50425": {
+        "ok": false,
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "gateway_50426": {
+        "ok": false,
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    }
+  },
   "mobile_overrides": {
     "schema": "bully.mobile-overrides.v1",
     "trading_enabled": false,
@@ -693,7 +938,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-01 18:13:55 ET",
+    "updated_at_et": "2026-12-01 18:14:01 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -723,13 +968,13 @@
     },
     "summary": {
       "total_items": 350,
-      "new_ingested_this_call": 0,
-      "recycled_suppressed_this_call": 36,
-      "rejected_pit_this_call": 0,
+      "new_ingested_this_call": 28,
+      "recycled_suppressed_this_call": 39,
+      "rejected_pit_this_call": 3,
       "confirmed_catalysts": 19,
-      "hard_vetoed": 23,
-      "recycled_suppressed_total": 932166,
-      "rejected_pit_total": 14828
+      "hard_vetoed": 24,
+      "recycled_suppressed_total": 932415,
+      "rejected_pit_total": 14831
     },
     "items": [
       {
@@ -1041,8 +1286,8 @@
           "3.01",
           "9.01"
         ],
-        "body_text": "Filed:  2026-12-01  AccNo:  0001213900-26-125564  Size:  271 KB\n Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "075dc66f6d286e9104c1cc6f038e96b1a46435806573fa5f41ade9ffa84cfa2f"
+        "body_text": "Form 8-K \u00b7 Items: Item 3.01, Item 9.01 \u00b7 Veto flags: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT",
+        "evidence_sha256": "129e4f6ab87acd770820476c179c77417384818388667d99dbf545db6488b73e"
       },
       {
         "id": "ext-sec_edgar-9edb61a769",
@@ -1194,8 +1439,8 @@
           "5.01",
           "5.02"
         ],
-        "body_text": "Filed:  2026-12-01  AccNo:  0001140361-26-046401  Size:  543 KB\n Item 1.01: Entry into a Material Definitive Agreement\n Item 1.02: Termination of a Material Definitive Agreement\n Item 2.01: Completion of Acquisition or Disposition of Assets\n Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\n Item 3.03: Material Modifications to Rights of Security Holders\n Item 5.01: Changes in Control of Registrant\n Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangement",
-        "evidence_sha256": "f10dac29e992deede4e91344bd5d2f2ff9a696ba5f5ae76650311e0376a40bdc"
+        "body_text": "Form 8-K \u00b7 Items: Item 1.01, Item 1.02, Item 2.01, Item 3.01, Item 3.03, Item 5.01, Item 5.02 \u00b7 Veto flags: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT, ITEM_102_AGREEMENT_TERMINATED",
+        "evidence_sha256": "c17d3a5c0f07ed2985c2e93c7882b855ca824284b7a373f17851c9ff6b98fecf"
       },
       {
         "id": "ext-sec_edgar-e7dea5c571",
@@ -1231,8 +1476,8 @@
           "7.01",
           "9.01"
         ],
-        "body_text": "Filed:  2026-12-01  AccNo:  0001104659-26-133435  Size:  533 KB\n Item 1.01: Entry into a Material Definitive Agreement\n Item 2.01: Completion of Acquisition or Disposition of Assets\n Item 3.02: Unregistered Sales of Equity Securities\n Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers\n Item 7.01: Regulation FD Disclosure\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "dfcba5609b7065e863b1133e601b7d6196188881a8a527cd9edb94258a882723"
+        "body_text": "Form 8-K \u00b7 Items: Item 1.01, Item 2.01, Item 3.02, Item 5.02, Item 7.01, Item 9.01 \u00b7 Veto flags: DILUTION_ITEM_302_UNREGISTERED",
+        "evidence_sha256": "40fe0d9c22d49b0d8cffcfadc69a7985653445f74793dc4ed4e9d05ee678d901"
       },
       {
         "id": "ext-sec_edgar-c0c4cc9abc",
@@ -1380,8 +1625,8 @@
           "7.01",
           "9.01"
         ],
-        "body_text": "Filed:  2026-12-01  AccNo:  0001104659-26-133426  Size:  217 KB\n Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\n Item 7.01: Regulation FD Disclosure\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "df21b81f488512dc57b5cfc6077385fb98affda9cb915c216c8c791004910ef2"
+        "body_text": "Form 8-K \u00b7 Items: Item 3.01, Item 7.01, Item 9.01 \u00b7 Veto flags: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT",
+        "evidence_sha256": "d9a00bb2dc9b8bf670a802184e2561c6b1e05af8f1367d43ac9dd9193eb4a492"
       },
       {
         "id": "ext-sec_edgar-a060e44ad0",
@@ -1412,8 +1657,8 @@
         "items_detected": [
           "3.01"
         ],
-        "body_text": "Filed:  2026-12-01  AccNo:  0001437749-26-038587  Size:  158 KB\n Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-        "evidence_sha256": "1ea0cc4688aaaa8687b622686bd4a39620923bf053ba24fead4836399307ba5e"
+        "body_text": "Form 8-K \u00b7 Items: Item 3.01 \u00b7 Veto flags: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT",
+        "evidence_sha256": "560b8345d90e8f99a463e29ace50a5dea5392296ba2aca55fc7fa1c1f711c728"
       },
       {
         "id": "ext-sec_edgar-6197cef7c2",
@@ -1516,12 +1761,14 @@
         "received_at_utc": "2026-12-01T22:06:13.289935+00:00",
         "fingerprint": "9fcbd797f53658e4",
         "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
+        "clarity_tier": "HARD_VETO",
+        "catalyst_score": 0.0,
+        "action": "HARD_VETO_BLOCK_LONG",
         "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
+        "is_hard_veto": true,
+        "hard_veto_flags": [
+          "DILUTION_424B5_OFFERING"
+        ],
         "ibkr_fee_rate_pct": 39.2663,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
@@ -1531,7 +1778,9 @@
         "items_detected": [
           "8.01",
           "9.01"
-        ]
+        ],
+        "body_text": "Form 8-K \u00b7 Items: Item 8.01, Item 9.01 \u00b7 Veto flags: DILUTION_424B5_OFFERING",
+        "evidence_sha256": "57fd34e4b3744505bed47a5efb7947e3abc715b34ad4ed20649b60b181960675"
       },
       {
         "id": "ext-chatgpt-7ee5b6519e",
@@ -1926,12 +2175,13 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-01 18:13:56 ET",
-    "total_events": 89,
+    "updated_at_et": "2026-12-01 18:14:40 ET",
+    "total_events": 91,
     "counts_by_category": {
       "SEC": 80,
       "SHOCKWAVE": 7,
-      "BLOCKED": 2
+      "BLOCKED": 3,
+      "ADMITTED": 1
     },
     "entries": [
       {
@@ -2679,8 +2929,8 @@
         "symbols": [
           "LUCY"
         ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] LUCY (score=15.0): 8-K - Innovative Eyewear Inc (0001808377) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/0001829126-26-013006-index.htm"
+        "summary": "SEC 8-K [HARD_VETO: DILUTION_424B5_OFFERING] LUCY (score=0.0): 8-K - Innovative Eyewear Inc (0001808377) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[8.01,9.01] \u00b7 flags=[DILUTION_424B5_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/0001829126-26-013006-index.htm"
       },
       {
         "id": "sec-173-1796162832",
@@ -2912,6 +3162,37 @@
         ],
         "summary": "HARD_VETO [BENZINGA] HELP: Helus Pharma Announces Proposed Public Offering of Common Shares and Pre-Funded Warrants",
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "fr-adm-0-1796166846",
+        "ts_et": "2026-12-01 18:14:06 ET",
+        "ts_utc": "2026-12-01T23:14:06Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "CI",
+          "DECK",
+          "LEN"
+        ],
+        "summary": "ADMITTED 3 candidate(s): CI, DECK, LEN",
+        "detail": "CI (lead ELV) score=91.5 [ADMITTED] | DECK (lead NKE) score=85.0 [ADMITTED] | LEN (lead DHI) score=85.0 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
+      },
+      {
+        "id": "fr-blk-0-1796166846",
+        "ts_et": "2026-12-01 18:14:06 ET",
+        "ts_utc": "2026-12-01T23:14:06Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AAL",
+          "BMY",
+          "BSX",
+          "CCJ",
+          "NOW",
+          "PHM",
+          "TJX",
+          "TOL"
+        ],
+        "summary": "BLOCKED gate summary: 20 BELOW_930_INTRADAY_OPEN, 20 BELOW_INTRADAY_VWAP, 8 UNQUALIFIED",
+        "detail": "Examples: ABBV->BMY (sc=79.0, BELOW_930_INTRADAY_OPEN); NKE->TJX (sc=75.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ISRG->BSX (sc=72.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); DHI->PHM (sc=66.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); DHI->TOL (sc=56.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -2956,8 +3237,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-01T23:13:55.368589+00:00",
-      "observed_at_et": "2026-12-01 18:13:55 ET",
+      "observed_at": "2026-12-01T23:14:39.390521+00:00",
+      "observed_at_et": "2026-12-01 18:14:39 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -3246,8 +3527,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-01T23:13:55.567581+00:00",
-      "observed_at_et": "2026-12-01 18:13:55 ET",
+      "observed_at": "2026-12-01T23:14:39.597789+00:00",
+      "observed_at_et": "2026-12-01 18:14:39 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -3480,8 +3761,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-01T23:13:55.784102+00:00",
-      "observed_at_et": "2026-12-01 18:13:55 ET",
+      "observed_at": "2026-12-01T23:14:39.800846+00:00",
+      "observed_at_et": "2026-12-01 18:14:39 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -3542,8 +3823,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-01T23:13:56.049486+00:00",
-      "observed_at_et": "2026-12-01 18:13:56 ET",
+      "observed_at": "2026-12-01T23:14:40.068755+00:00",
+      "observed_at_et": "2026-12-01 18:14:40 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -4598,8 +4879,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-01T23:13:56.251796+00:00",
-      "observed_at_et": "2026-12-01 18:13:56 ET",
+      "observed_at": "2026-12-01T23:14:40.267785+00:00",
+      "observed_at_et": "2026-12-01 18:14:40 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
@@ -4943,8 +5224,8 @@
       "date": "2026-11-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-01T23:13:56.456327+00:00",
-      "observed_at_et": "2026-12-01 18:13:56 ET",
+      "observed_at": "2026-12-01T23:14:40.466126+00:00",
+      "observed_at_et": "2026-12-01 18:14:40 ET",
       "fill_count": 9,
       "realized_gross": "-166.94",
       "realized_net": null,
