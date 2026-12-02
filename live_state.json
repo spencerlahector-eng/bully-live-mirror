@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796170043.1465175,
-  "generated_at_iso": "2026-12-02T00:07:23.146518+00:00",
-  "generated_at_et": "2026-12-01 19:07:23 ET",
+  "generated_at": 1796170122.8050635,
+  "generated_at_iso": "2026-12-02T00:08:42.805063+00:00",
+  "generated_at_et": "2026-12-01 19:08:42 ET",
   "today_date": "2026-12-01",
   "default_active_date": "2026-12-01",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796170029.755729,
-    "observed_at_et": "2026-12-01 19:07:09 ET",
-    "reconciliation_at": 1796170029.7553456,
-    "reconciliation_at_et": "2026-12-01 19:07:09 ET",
-    "heartbeat_age_seconds": 13.8,
-    "reconciliation_age_seconds": 13.8,
+    "observed_at": 1796170112.2333655,
+    "observed_at_et": "2026-12-01 19:08:32 ET",
+    "reconciliation_at": 1796170112.2330427,
+    "reconciliation_at_et": "2026-12-01 19:08:32 ET",
+    "heartbeat_age_seconds": 11.0,
+    "reconciliation_age_seconds": 11.0,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T00:06:51.369245+00:00",
-    "timestamp_et": "2026-12-01 19:06:51 ET",
-    "observed_at": 1796170011.369245,
+    "timestamp_utc": "2026-12-02T00:08:11.074704+00:00",
+    "timestamp_et": "2026-12-01 19:08:11 ET",
+    "observed_at": 1796170091.074704,
     "gate_phase": "POST_CLOSE_AUDIT",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -787,7 +787,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-01 19:06:42 ET",
+    "updated_at_et": "2026-12-01 19:08:15 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -817,13 +817,13 @@
     },
     "summary": {
       "total_items": 350,
-      "new_ingested_this_call": 27,
-      "recycled_suppressed_this_call": 39,
-      "rejected_pit_this_call": 3,
+      "new_ingested_this_call": 26,
+      "recycled_suppressed_this_call": 43,
+      "rejected_pit_this_call": 0,
       "confirmed_catalysts": 20,
       "hard_vetoed": 22,
-      "recycled_suppressed_total": 945343,
-      "rejected_pit_total": 14957
+      "recycled_suppressed_total": 945720,
+      "rejected_pit_total": 14960
     },
     "items": [
       {
@@ -2044,27 +2044,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-01 19:07:24 ET",
-    "total_events": 139,
+    "updated_at_et": "2026-12-01 19:08:44 ET",
+    "total_events": 140,
     "counts_by_category": {
       "SEC": 80,
       "SHOCKWAVE": 8,
       "ADMITTED": 8,
       "BLOCKED": 29,
-      "HEARTBEAT": 14
+      "HEARTBEAT": 15
     },
     "entries": [
-      {
-        "id": "sec-296-1796160288",
-        "ts_et": "2026-12-01 16:24:48 ET",
-        "ts_utc": "2026-12-01T21:24:48Z",
-        "category": "SEC",
-        "symbols": [
-          "VGAS"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] VGAS (score=15.0): 8-K - Verde Clean Fuels, Inc. (0001841425) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1841425/000162828026076490/0001628280-26-076490-index.htm"
-      },
       {
         "id": "sec-295-1796160309",
         "ts_et": "2026-12-01 16:25:09 ET",
@@ -3558,6 +3547,15 @@
         "symbols": [],
         "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 0 admitted \u00b7 10 blocked",
         "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
+      },
+      {
+        "id": "fr-hb-43-1796170091",
+        "ts_et": "2026-12-01 19:08:11 ET",
+        "ts_utc": "2026-12-02T00:08:11Z",
+        "category": "HEARTBEAT",
+        "symbols": [],
+        "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 0 admitted \u00b7 10 blocked",
+        "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
       }
     ]
   },
@@ -3602,8 +3600,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:07:23.830468+00:00",
-      "observed_at_et": "2026-12-01 19:07:23 ET",
+      "observed_at": "2026-12-02T00:08:43.487184+00:00",
+      "observed_at_et": "2026-12-01 19:08:43 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -3892,8 +3890,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:07:24.031854+00:00",
-      "observed_at_et": "2026-12-01 19:07:24 ET",
+      "observed_at": "2026-12-02T00:08:43.688901+00:00",
+      "observed_at_et": "2026-12-01 19:08:43 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4126,8 +4124,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:07:24.246971+00:00",
-      "observed_at_et": "2026-12-01 19:07:24 ET",
+      "observed_at": "2026-12-02T00:08:43.891265+00:00",
+      "observed_at_et": "2026-12-01 19:08:43 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4188,8 +4186,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:07:24.519241+00:00",
-      "observed_at_et": "2026-12-01 19:07:24 ET",
+      "observed_at": "2026-12-02T00:08:44.154771+00:00",
+      "observed_at_et": "2026-12-01 19:08:44 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5244,8 +5242,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:07:24.721530+00:00",
-      "observed_at_et": "2026-12-01 19:07:24 ET",
+      "observed_at": "2026-12-02T00:08:44.354340+00:00",
+      "observed_at_et": "2026-12-01 19:08:44 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
@@ -5589,8 +5587,8 @@
       "date": "2026-11-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:07:24.939017+00:00",
-      "observed_at_et": "2026-12-01 19:07:24 ET",
+      "observed_at": "2026-12-02T00:08:44.554894+00:00",
+      "observed_at_et": "2026-12-01 19:08:44 ET",
       "fill_count": 9,
       "realized_gross": "-166.94",
       "realized_net": null,
