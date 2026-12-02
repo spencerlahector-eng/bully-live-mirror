@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796238172.9338539,
-  "generated_at_iso": "2026-12-02T19:02:52.933854+00:00",
-  "generated_at_et": "2026-12-02 14:02:52 ET",
+  "generated_at": 1796238218.8672807,
+  "generated_at_iso": "2026-12-02T19:03:38.867281+00:00",
+  "generated_at_et": "2026-12-02 14:03:38 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796238172.0545692,
-    "observed_at_et": "2026-12-02 14:02:52 ET",
-    "reconciliation_at": 1796238169.633271,
-    "reconciliation_at_et": "2026-12-02 14:02:49 ET",
-    "heartbeat_age_seconds": 1.3,
-    "reconciliation_age_seconds": 3.7,
+    "observed_at": 1796238218.1745737,
+    "observed_at_et": "2026-12-02 14:03:38 ET",
+    "reconciliation_at": 1796238216.32111,
+    "reconciliation_at_et": "2026-12-02 14:03:36 ET",
+    "heartbeat_age_seconds": 1.1,
+    "reconciliation_age_seconds": 2.9,
     "session_window": "REGULAR_SESSION_OPEN",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 56,
       "EXIT": 59,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 45063
+      "RECONCILE": 45072
     },
     "latest_reconcile": {
-      "id": "reconcile-1796238169-dcf571",
-      "timestamp_sec": 1796238169,
-      "time_et": "2026-12-02 14:02:49 ET",
+      "id": "reconcile-1796238216-b0de5c",
+      "timestamp_sec": 1796238216,
+      "time_et": "2026-12-02 14:03:36 ET",
       "free_cash": 75466.14,
       "position_value": 1017.0,
       "total_equity": 76483.14,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T19:01:15.226830+00:00",
-    "timestamp_et": "2026-12-02 14:01:15 ET",
-    "observed_at": 1796238075.22683,
+    "timestamp_utc": "2026-12-02T19:03:17.066694+00:00",
+    "timestamp_et": "2026-12-02 14:03:17 ET",
+    "observed_at": 1796238197.066694,
     "gate_phase": "RTH_ACTIVE_ENTRY_AND_RATCHET",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -696,51 +696,25 @@
         "rationale": "Option gain -4.24% <= 0%: eliminate overnight theta & gap risk."
       }
     ],
-    "admitted_count": 4,
+    "admitted_count": 2,
     "admitted_candidates": [
       {
         "lead": "HUM",
         "symbol": "ELV",
-        "lead_chg_pct": 5.43,
+        "lead_chg_pct": 5.55,
         "down_chg_pct": 0.0,
         "score": 100.0,
         "reasons": [
-          "Lead HUM +5.4% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "Lead HUM +5.5% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
-          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)",
-          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=49%)"
-        ]
-      },
-      {
-        "lead": "PWR",
-        "symbol": "EME",
-        "lead_chg_pct": 4.33,
-        "down_chg_pct": 0.0,
-        "score": 94.0,
-        "reasons": [
-          "Lead PWR +4.3% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.68)",
-          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=46%)"
-        ]
-      },
-      {
-        "lead": "LLY",
-        "symbol": "DXCM",
-        "lead_chg_pct": 2.14,
-        "down_chg_pct": 0.0,
-        "score": 87.0,
-        "reasons": [
-          "Lead LLY +2.1% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "SW_STALE_MULTIDAY_CATALYST_IGNORED(age=3.0h,rule=INTRADAY_GT_2H)",
-          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=59%)",
-          "V7_POSITIVE_QUOTE_IMBALANCE(+3.0)"
+          "CATALYST_CONFIRMED(TIER_1_WIRE)",
+          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)"
         ]
       },
       {
         "lead": "TMO",
         "symbol": "DHR",
-        "lead_chg_pct": 3.87,
+        "lead_chg_pct": 3.93,
         "down_chg_pct": 0.0,
         "score": 85.5,
         "reasons": [
@@ -753,14 +727,47 @@
     ],
     "blocked_candidates_sample": [
       {
+        "lead": "LLY",
+        "symbol": "DXCM",
+        "lead_chg_pct": 2.2,
+        "down_chg_pct": 0.0,
+        "score": 84.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "STAGED_REVIEW"
+        ]
+      },
+      {
+        "lead": "LLY",
+        "symbol": "NVO",
+        "lead_chg_pct": 2.2,
+        "down_chg_pct": 0.0,
+        "score": 82.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
         "lead": "MP",
         "symbol": "CRML",
-        "lead_chg_pct": 4.03,
+        "lead_chg_pct": 4.23,
         "down_chg_pct": 0.0,
         "score": 54.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "CEG",
+        "symbol": "CCJ",
+        "lead_chg_pct": 3.2,
+        "down_chg_pct": 0.0,
+        "score": 54.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
         ]
       },
       {
@@ -775,22 +782,11 @@
         ]
       },
       {
-        "lead": "CEG",
-        "symbol": "CCJ",
-        "lead_chg_pct": 2.89,
+        "lead": "AMGN",
+        "symbol": "REGN",
+        "lead_chg_pct": 3.19,
         "down_chg_pct": 0.0,
         "score": 49.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "LLY",
-        "symbol": "NVO",
-        "lead_chg_pct": 2.14,
-        "down_chg_pct": 0.0,
-        "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_INTRADAY_VWAP"
@@ -799,7 +795,7 @@
       {
         "lead": "TMO",
         "symbol": "A",
-        "lead_chg_pct": 3.87,
+        "lead_chg_pct": 3.93,
         "down_chg_pct": 0.0,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -810,7 +806,7 @@
       {
         "lead": "IBM",
         "symbol": "NOW",
-        "lead_chg_pct": 2.4,
+        "lead_chg_pct": 2.26,
         "down_chg_pct": 0.0,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -820,20 +816,9 @@
         ]
       },
       {
-        "lead": "AMGN",
-        "symbol": "REGN",
-        "lead_chg_pct": 3.19,
-        "down_chg_pct": 0.0,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "VST",
-        "symbol": "CEG",
-        "lead_chg_pct": 2.7,
+        "lead": "REGN",
+        "symbol": "VRTX",
+        "lead_chg_pct": 2.24,
         "down_chg_pct": 0.0,
         "score": 44.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -842,21 +827,53 @@
         ]
       },
       {
-        "lead": "LLY",
+        "lead": "REGN",
         "symbol": "WST",
-        "lead_chg_pct": 2.14,
+        "lead_chg_pct": 2.24,
+        "down_chg_pct": 0.0,
+        "score": 44.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "VST",
+        "symbol": "CEG",
+        "lead_chg_pct": 2.79,
+        "down_chg_pct": 0.0,
+        "score": 44.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "UNH",
+        "symbol": "HUM",
+        "lead_chg_pct": 2.78,
+        "down_chg_pct": 0.0,
+        "score": 44.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "PWR",
+        "symbol": "EME",
+        "lead_chg_pct": 4.27,
         "down_chg_pct": 0.0,
         "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
+          "UNQUALIFIED"
         ]
       },
       {
         "lead": "DHR",
         "symbol": "TMO",
-        "lead_chg_pct": 2.15,
+        "lead_chg_pct": 2.18,
         "down_chg_pct": 0.0,
         "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -867,40 +884,19 @@
       {
         "lead": "UNH",
         "symbol": "CI",
-        "lead_chg_pct": 2.8,
+        "lead_chg_pct": 2.78,
         "down_chg_pct": 0.0,
         "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "UNH",
-        "symbol": "HUM",
-        "lead_chg_pct": 2.8,
-        "down_chg_pct": 0.0,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "LLY",
-        "symbol": "MCK",
-        "lead_chg_pct": 2.14,
-        "down_chg_pct": 0.0,
-        "score": 35.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
           "BELOW_INTRADAY_VWAP"
         ]
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 8,
-      "UNQUALIFIED": 8,
+      "BELOW_INTRADAY_VWAP": 10,
+      "UNQUALIFIED": 9,
       "BELOW_930_INTRADAY_OPEN": 2,
       "STAGED_REVIEW": 1
     },
@@ -945,7 +941,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 14:02:49 ET",
+    "updated_at_et": "2026-12-02 14:03:40 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -959,8 +955,8 @@
       },
       "benzinga": {
         "count": 120,
-        "last_received_utc": "2026-12-02T19:02:07.135536+00:00",
-        "last_published_utc": "2026-12-02T19:01:59+00:00"
+        "last_received_utc": "2026-12-02T19:02:59.032753+00:00",
+        "last_published_utc": "2026-12-02T19:02:58+00:00"
       },
       "shockwave_watch": {
         "count": 0,
@@ -975,28 +971,28 @@
     },
     "summary": {
       "total_items": 350,
-      "new_ingested_this_call": 0,
-      "recycled_suppressed_this_call": 3,
+      "new_ingested_this_call": 18,
+      "recycled_suppressed_this_call": 40,
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 20,
-      "hard_vetoed": 29,
-      "recycled_suppressed_total": 1225262,
-      "rejected_pit_total": 17607
+      "hard_vetoed": 30,
+      "recycled_suppressed_total": 1225707,
+      "rejected_pit_total": 17616
     },
     "items": [
       {
-        "id": "ext-benzinga-8c79c66993",
+        "id": "ext-benzinga-230c80abd9",
         "channel": "benzinga",
         "source": "ALPACA_FISCAL.AI",
-        "symbol": "SSRM",
-        "headline": "Proxy Advisory Firms Recommend Roxmore Shareholders Vote for SSR Mining Acquisition",
-        "body_text": "Independent proxy advisory firms ISS and Glass Lewis have recommended that Roxmore Resources shareholders vote in favor of the previously announced acquisition by SSR Mining Inc.",
-        "evidence_sha256": "ec5789c98018aff9574548cee2178504689f197176bec2c0f0ca30c862e3e5e3",
-        "url": "https://www.newsfilecorp.com/release/326805/Independent-Proxy-Advisory-Firms-ISS-and-Glass-Lewis-Recommend-Roxmore-Resources-Securityholders-Vote-FOR-the-Arrangement-Resolution",
+        "symbol": "ATRC",
+        "headline": "AtriCure Insider Sells Shares Worth $329,928",
+        "body_text": "An AtriCure insider sold company shares valued at $329,928, according to a recent SEC filing.",
+        "evidence_sha256": "1e7a84f9477da4a61005042650c0665d53688c54cb827af1d65961a75d88bfdc",
+        "url": "https://www.marketscreener.com/news/atricure-insider-sold-shares-worth-329-928-according-to-a-recent-sec-filing-ce7851dcdf8bf723",
         "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:59+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "66335397a379eded",
+        "published_at_utc": "2026-12-02T19:02:58+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "56d5e53b4f9d749a",
         "form_hint": "OTHER",
         "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
         "catalyst_score": 15.0,
@@ -1004,7 +1000,7 @@
         "confirmed_catalyst": false,
         "is_hard_veto": false,
         "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4135,
+        "ibkr_fee_rate_pct": 0.2902,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -1012,180 +1008,18 @@
         "promotion_allowed": false
       },
       {
-        "id": "ext-benzinga-c50d271e70",
+        "id": "ext-benzinga-2f399acc35",
         "channel": "benzinga",
         "source": "ALPACA_FISCAL.AI",
-        "symbol": "MSGK",
-        "headline": "MSG Knickerbockers Corp. Announces Partnership with Burlington Stores",
-        "body_text": "MSG Knickerbockers Corp. has entered into a multi-year partnership naming Burlington Stores an Official Partner of the New York Knicks.",
-        "evidence_sha256": "d461ea123f11ac1ceb774788dfbdb5bc25f5c1fef4c5da55d320435023c6768d",
-        "url": "https://www.barchart.com/press-releases/9100273/burlington-named-official-partner-of-the-new-york-knicks",
+        "symbol": "EGP",
+        "headline": "Wells Fargo Maintains Overweight Rating on EastGroup Properties",
+        "body_text": "Wells Fargo has reaffirmed its \"overweight\" rating for EastGroup Properties, Inc.",
+        "evidence_sha256": "c9b4f296b4486b8c0fae6b1d9783a4c0b06c3d7872c69fb459c36d46f87d7539",
+        "url": "https://www.moomoo.com/hant/news/post/1006433296",
         "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:59+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "6bcd696dba97561f",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4135,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-d8cbc55e3d",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "OTEX",
-        "headline": "OpenText Recognized as a Leader in The Forrester Wave\u2122: Infrastructure Automation Platforms, Q4 2026",
-        "body_text": "OpenText has been named a Leader in the Q4 2026 Forrester Wave report for Infrastructure Automation Platforms.",
-        "evidence_sha256": "d11cdc13d7b74ed807d898ef994f70e9848303e5f65e11c40332542d1db9e7a1",
-        "url": "https://www.newswiretoday.com/news/187336/OpenText-Named-A-Leader-in-Infrastructure-Automation/",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:58+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "47ab2ca551ecf3fd",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4329,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-1b5e87e6a6",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "MDA",
-        "headline": "SpaceX Scheduled to Launch MDA Space's CHORUS Mission",
-        "body_text": "SpaceX is targeting December 4, 2026, for the launch of the MDA Space CHORUS mission from Cape Canaveral Space Force Station.",
-        "evidence_sha256": "b11a5b89f1d34c500f0d8f19373f7fbfb285decb1a497bef994785994ecbf338",
-        "url": "https://www.barchart.com/story/news/9103813/dear-spacex-stock-fans-mark-your-calendars-for-december-4",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:58+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "5236158105f0dcaa",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4257,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-5f31d56199",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "CZR",
-        "headline": "Caesars Entertainment and AGS Launch Bao Bao Express Jade",
-        "body_text": "Caesars Entertainment and AGS have announced the exclusive launch of the omnichannel slot title 'Bao Bao Express Jade' across Caesars' online and retail properties in New Jersey.",
-        "evidence_sha256": "896680bbf61fa39dfd392425046c6d1ab7753124fe1ce56b63f489a3b450d9c0",
-        "url": "https://g3newswire.com/caesars-and-ags-expand-omnichannel-partnership-with-launch-of-bao-bao-express-jade/",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:57+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "a90f159051a88850",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4122,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-8a6bb650c4",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "LPX",
-        "headline": "LP Building Solutions Earns 2026 Product Innovation Awards",
-        "body_text": "LP Building Solutions has been recognized in the 2026 Product Innovation Awards for its contributions to exterior design options for builders and homeowners.",
-        "evidence_sha256": "b0932724ea2f2045bea677fdcbf7032595b21335cbfa2816de7e3db60c6c261a",
-        "url": "https://www.businesswire.com/newsroom/industry/construction-property/residential-real-estate",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:57+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "4ad1865553610dbe",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.2522,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-b4cf4dd295",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "CAVA",
-        "headline": "CAVA Group, Inc. Opens First Restaurant Location in Nevada",
-        "body_text": "CAVA Group, Inc. has officially entered the Nevada market with the opening of a new restaurant in Las Vegas.",
-        "evidence_sha256": "e85acf455d0b61317e60e51242fedc043a1eb31c9928cff8cc6a6103e80975d4",
-        "url": "https://www.barchart.com/press-releases/9100159/all-bets-on-bold-flavor-cava-makes-its-las-vegas-debut",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:56+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "f2ada13a3d48e4d7",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4135,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-5877d3cd3a",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "GTLB",
-        "headline": "GitLab Foundation Launches Career Navigation Collaborative",
-        "body_text": "The GitLab Foundation has partnered with the Schultz Family Foundation, the Gates Foundation, and Next Ladder Ventures to establish the Career Navigation Collaborative.",
-        "evidence_sha256": "0f46e7eee39ee748462e65502f1e441ec664cefb2345d12900b7e9a224552cf5",
-        "url": "https://www.prnewswire.com/news-releases/new-funder-collaborative-launches-to-build-evidence-on-ai-enabled-career-navigation-302955726.html",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:55+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "6c407099d90ab242",
+        "published_at_utc": "2026-12-02T19:02:53+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "cf801e34a308eae6",
         "form_hint": "OTHER",
         "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
         "catalyst_score": 15.0,
@@ -1201,18 +1035,18 @@
         "promotion_allowed": false
       },
       {
-        "id": "ext-benzinga-605bd79ea9",
+        "id": "ext-benzinga-1e5d205dc0",
         "channel": "benzinga",
         "source": "ALPACA_FISCAL.AI",
-        "symbol": "DE",
-        "headline": "Deere & Company Increases Quarterly Dividend",
-        "body_text": "The Board of Directors of Deere & Company has declared a quarterly dividend of $1.70 per share, marking an 8-cent increase over the previous rate.",
-        "evidence_sha256": "4c8719ce66e31c81b3ace0680f5b40bb57dde6aacd5559404c77d56d66438967",
-        "url": "https://www.newswire.ca/news-releases/deere-amp-company-announces-quarterly-dividend-811507434.html",
+        "symbol": "TFC",
+        "headline": "Truist Adjusts Price Target on FTI Consulting to $190 From $180",
+        "body_text": "Truist has updated its price target for FTI Consulting, raising it to $190 from $180 while maintaining a Hold rating.",
+        "evidence_sha256": "86072bcacf5eea4ece1beee1a883bb61b49b25dda51c63723e8caa41828cd816",
+        "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-fti-consulting-to-190-from-180-maintains-hold-rating-ce7851dcdd88f621",
         "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:54+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "36ef1c589bbad828",
+        "published_at_utc": "2026-12-02T19:02:51+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "b4d713aad0135824",
         "form_hint": "OTHER",
         "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
         "catalyst_score": 15.0,
@@ -1220,7 +1054,7 @@
         "confirmed_catalyst": false,
         "is_hard_veto": false,
         "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.3459,
+        "ibkr_fee_rate_pct": 0.3007,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -1228,18 +1062,18 @@
         "promotion_allowed": false
       },
       {
-        "id": "ext-benzinga-058cdc3712",
+        "id": "ext-benzinga-1078db66aa",
         "channel": "benzinga",
         "source": "ALPACA_FISCAL.AI",
-        "symbol": "KTOS",
-        "headline": "Rangeview, Inc. Announces $43 Million Series A Funding and Existing Partnership with Kratos Defense",
-        "body_text": "Advanced investment casting company Rangeview, Inc. raised $43 million in a Series A round and highlighted its ongoing collaboration with Kratos Defense.",
-        "evidence_sha256": "ad3ce139974d484d47d04464f1aa77c9f45df9bdf86ff903fd8126f12bb3bfab",
-        "url": "https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html",
+        "symbol": "TFC",
+        "headline": "Truist Adjusts Price Target on GitLab to $60 From $48",
+        "body_text": "Truist has increased its price target for GitLab to $60 from $48, while keeping a Hold rating on the shares.",
+        "evidence_sha256": "8c1f683917446f0157e3d03ff2dbf991dc243b53a2887522407bf8d5ddea7952",
+        "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-gitlab-to-60-from-48-maintains-hold-rating-ce7851dcda8af720",
         "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T19:01:54+00:00",
-        "received_at_utc": "2026-12-02T19:02:07.135536+00:00",
-        "fingerprint": "76dc25d365424474",
+        "published_at_utc": "2026-12-02T19:02:51+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "4fe08efd159440ff",
         "form_hint": "OTHER",
         "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
         "catalyst_score": 15.0,
@@ -1247,7 +1081,169 @@
         "confirmed_catalyst": false,
         "is_hard_veto": false,
         "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.264,
+        "ibkr_fee_rate_pct": 0.3007,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-9259101293",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "TFC",
+        "headline": "Truist Securities Adjusts Price Target on National Health Investors to $70 From $80",
+        "body_text": "Truist Securities has lowered its price target for National Health Investors to $70 from $80, while maintaining a Buy rating.",
+        "evidence_sha256": "377580cbecd9f5ddcffd9af47075fb1edb078ab90128b9faf45cb93ee1baaeaa",
+        "url": "https://www.marketscreener.com/news/truist-securities-adjusts-price-target-on-national-health-investors-to-70-from-80-keeps-buy-ratin-ce7851dcdf8df123",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T19:02:51+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "d797fe7abdf81a81",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.3007,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-6b314f346d",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "TW",
+        "headline": "Tradeweb Markets Exploring Increased Involvement in Perpetual Futures",
+        "body_text": "Tradeweb Markets is evaluating strategies to expand its presence and involvement in the perpetual futures market in the near term.",
+        "evidence_sha256": "eeefddb3412bf25c14eaf3a10cdecd900bbe2241d31c6614199b41d6ff479dd8",
+        "url": "https://www.marketscreener.com/news/tradeweb-markets-exploring-ways-to-be-more-involved-with-perpetual-futures-in-near-term-ce7851dcde8cf222",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T19:02:48+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "df1e16b14c6670c3",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4081,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-527b9f4daf",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "KHC",
+        "headline": "Kraft Heinz CEO Discusses Industry Challenges and Regulatory Outlook",
+        "body_text": "CEO Steve Cahillane addressed the current difficulties facing the food industry and the potential for new regulatory definitions regarding ultra-processed foods.",
+        "evidence_sha256": "f2de0a865f40c747baeaa51ebff9b91db38dc35b51313285b166ff230463079d",
+        "url": "https://www.moomoo.com/hans/news/post/1006452301/global-equities-roundup-market-talk",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T19:02:44+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "c0fa045f8b6f6c84",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4081,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-f5c1889257",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "SHOO",
+        "headline": "Needham Maintains Buy Rating on Steven Madden, Ltd.",
+        "body_text": "Needham has reaffirmed its 'Buy' rating on Steven Madden, Ltd. and established a price target of $42 for the company's stock.",
+        "evidence_sha256": "1cd901671111c0aa4a70265569f4b891b8a48f4ef5c1f0e229001d6d19b9aa09",
+        "url": "https://www.moomoo.com/ja/news/post/1006426435",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T19:02:40+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "30aeb738ff3a9383",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.2503,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-39ad8145e2",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "CASY",
+        "headline": "Stifel Adjusts Casey's General Stores Price Target to $790 From $800",
+        "body_text": "Stifel has revised its price target for Casey's General Stores, Inc. to $790, down from the previous target of $800.",
+        "evidence_sha256": "e1f5d42511f6fb5f56b9f1257a96a5d242171f14ffad3bda7204b3772e0106ce",
+        "url": "https://www.marketscreener.com/news/stifel-adjusts-casey-s-general-stores-price-target-to-790-from-800-ce7851dcde8bf72d",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T19:02:40+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "507baf20e95ee94a",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.25,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-b0f6196b47",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "BOX",
+        "headline": "Analysts Adjust Price Targets for Box, Inc. Following Recent Developments",
+        "body_text": "Financial institutions including Morgan Stanley and BofA Securities updated their price targets for Box, Inc. on December 2, 2026.",
+        "evidence_sha256": "e6096dbfe790c701b3e1e37141e7cfb56c45ca597ca60599ddda2b621c05788a",
+        "url": "https://www.marketscreener.com/news/box-becoming-a-strategic-choice-in-agentic-ai-workflows-morgan-stanley-says-ce7851dcdf80f524",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T19:02:36+00:00",
+        "received_at_utc": "2026-12-02T19:02:59.032753+00:00",
+        "fingerprint": "98da773d3a8911d8",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.25,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -1516,8 +1512,8 @@
         "source": "SEC_EDGAR_LIVE_ATOM",
         "symbol": "AES",
         "headline": "8-K - AES CORP (0000874761) (Filer)",
-        "body_text": "Form 8-K \u00b7 Items: Item 7.01 \u00b7 Veto flags: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT, MA_BUYOUT_CAP_D006",
-        "evidence_sha256": "15d650e8890ec7d314e2168cc890f04b0d89c532ce47b19312eed981fcd7d91b",
+        "body_text": "Form 8-K \u00b7 Items: Item 7.01 \u00b7 Veto flags: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT",
+        "evidence_sha256": "39283e98cfe68280f03729a408bc539f2bc49b3336889e6b98d5da68b8c11b79",
         "url": "https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/0001140361-26-046489-index.htm",
         "publisher": "SEC EDGAR",
         "published_at_utc": "2026-12-02T15:53:25+00:00",
@@ -2223,65 +2219,17 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 14:02:54 ET",
-    "total_events": 639,
+    "updated_at_et": "2026-12-02 14:03:40 ET",
+    "total_events": 642,
     "counts_by_category": {
-      "BLOCKED": 342,
+      "BLOCKED": 344,
       "SEC": 55,
       "HEARTBEAT": 38,
-      "ADMITTED": 181,
+      "ADMITTED": 182,
       "RATCHET": 15,
       "SHOCKWAVE": 8
     },
     "entries": [
-      {
-        "id": "fr-blk-318-1796233567",
-        "ts_et": "2026-12-02 12:46:07 ET",
-        "ts_utc": "2026-12-02T17:46:07Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CEG",
-          "CRML",
-          "DHR",
-          "ELV",
-          "NVO",
-          "VRTX"
-        ],
-        "summary": "BLOCKED gate summary: 9 UNQUALIFIED, 7 BELOW_INTRADAY_VWAP, 2 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=94.0, ROOT_ALREADY_HELD); TMO->DHR (sc=79.5, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=45.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-319-1796233637",
-        "ts_et": "2026-12-02 12:47:17 ET",
-        "ts_utc": "2026-12-02T17:47:17Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "A",
-          "REGN"
-        ],
-        "summary": "ADMITTED 2 candidate(s): A, REGN",
-        "detail": "A (lead TMO) score=98.0 [ADMITTED] | REGN (lead AMGN) score=90.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-319-1796233637",
-        "ts_et": "2026-12-02 12:47:17 ET",
-        "ts_utc": "2026-12-02T17:47:17Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CEG",
-          "CRML",
-          "DHR",
-          "DXCM",
-          "NVO",
-          "VRTX"
-        ],
-        "summary": "BLOCKED gate summary: 9 UNQUALIFIED, 6 BELOW_INTRADAY_VWAP, 2 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=91.0, ROOT_ALREADY_HELD); TMO->DHR (sc=82.5, BELOW_INTRADAY_VWAP); LLY->DXCM (sc=81.0, STAGED_REVIEW); MP->CRML (sc=50.0, UNQUALIFIED); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
       {
         "id": "fr-adm-320-1796233702",
         "ts_et": "2026-12-02 12:48:22 ET",
@@ -2343,7 +2291,7 @@
         "detail": "Examples: LLY->NVO (sc=91.0, ROOT_ALREADY_HELD); TMO->DHR (sc=79.5, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=45.0, UNQUALIFIED)"
       },
       {
-        "id": "cat-152-1796233794",
+        "id": "cat-177-1796233794",
         "ts_et": "2026-12-02 12:49:54 ET",
         "ts_utc": "2026-12-02T17:49:54Z",
         "category": "SHOCKWAVE",
@@ -2491,7 +2439,7 @@
         "detail": "A (lead TMO) score=95.0 [ADMITTED] | DXCM (lead LLY) score=90.0 [ADMITTED] | BMY (lead AMGN) score=90.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
       },
       {
-        "id": "cat-145-1796234151",
+        "id": "cat-170-1796234151",
         "ts_et": "2026-12-02 12:55:51 ET",
         "ts_utc": "2026-12-02T17:55:51Z",
         "category": "SHOCKWAVE",
@@ -2609,7 +2557,7 @@
         "detail": "Examples: LLY->NVO (sc=91.0, ROOT_ALREADY_HELD); AMGN->REGN (sc=84.5, STAGED_REVIEW); TMO->DHR (sc=79.5, STAGED_REVIEW); PWR->EME (sc=79.0, STAGED_REVIEW); MP->CRML (sc=54.0, UNQUALIFIED)"
       },
       {
-        "id": "cat-120-1796234522",
+        "id": "cat-159-1796234522",
         "ts_et": "2026-12-02 13:02:02 ET",
         "ts_utc": "2026-12-02T18:02:02Z",
         "category": "SHOCKWAVE",
@@ -2715,7 +2663,7 @@
         "detail": "Examples: LLY->NVO (sc=85.0, ROOT_ALREADY_HELD); MP->CRML (sc=54.0, UNQUALIFIED); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=45.0, UNQUALIFIED); HUM->ELV (sc=45.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-117-1796234702",
+        "id": "cat-156-1796234702",
         "ts_et": "2026-12-02 13:05:02 ET",
         "ts_utc": "2026-12-02T18:05:02Z",
         "category": "SHOCKWAVE",
@@ -2820,7 +2768,7 @@
         "detail": "Examples: TMO->DHR (sc=83.5, STAGED_REVIEW); LLY->NVO (sc=79.0, STAGED_REVIEW); MP->CRML (sc=54.0, UNQUALIFIED); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=45.0, UNQUALIFIED)"
       },
       {
-        "id": "cat-111-1796234906",
+        "id": "cat-150-1796234906",
         "ts_et": "2026-12-02 13:08:26 ET",
         "ts_utc": "2026-12-02T18:08:26Z",
         "category": "SHOCKWAVE",
@@ -2862,7 +2810,7 @@
         "detail": "Examples: LLY->DXCM (sc=84.0, STAGED_REVIEW); LLY->NVO (sc=79.0, STAGED_REVIEW); MP->CRML (sc=54.0, UNQUALIFIED); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=45.0, UNQUALIFIED)"
       },
       {
-        "id": "cat-110-1796235033",
+        "id": "cat-149-1796235033",
         "ts_et": "2026-12-02 13:10:33 ET",
         "ts_utc": "2026-12-02T18:10:33Z",
         "category": "SHOCKWAVE",
@@ -3272,7 +3220,7 @@
         "detail": "Examples: LLY->NVO (sc=79.0, STAGED_REVIEW); LLY->DXCM (sc=78.0, STAGED_REVIEW); MP->CRML (sc=54.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=45.0, UNQUALIFIED)"
       },
       {
-        "id": "sec-88-1796236205",
+        "id": "sec-127-1796236205",
         "ts_et": "2026-12-02 13:30:05 ET",
         "ts_utc": "2026-12-02T18:30:05Z",
         "category": "SEC",
@@ -3951,7 +3899,7 @@
         "detail": "Examples: MP->CRML (sc=54.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=49.0, UNQUALIFIED); LLY->NVO (sc=45.0, BELOW_INTRADAY_VWAP); TMO->A (sc=45.0, UNQUALIFIED)"
       },
       {
-        "id": "cat-66-1796238085",
+        "id": "cat-105-1796238085",
         "ts_et": "2026-12-02 14:01:25 ET",
         "ts_utc": "2026-12-02T19:01:25Z",
         "category": "BLOCKED",
@@ -3962,7 +3910,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-41-1796238100",
+        "id": "cat-80-1796238100",
         "ts_et": "2026-12-02 14:01:40 ET",
         "ts_utc": "2026-12-02T19:01:40Z",
         "category": "BLOCKED",
@@ -3973,7 +3921,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-32-1796238106",
+        "id": "cat-71-1796238106",
         "ts_et": "2026-12-02 14:01:46 ET",
         "ts_utc": "2026-12-02T19:01:46Z",
         "category": "BLOCKED",
@@ -3984,7 +3932,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-11-1796238113",
+        "id": "cat-50-1796238113",
         "ts_et": "2026-12-02 14:01:53 ET",
         "ts_utc": "2026-12-02T19:01:53Z",
         "category": "BLOCKED",
@@ -3995,7 +3943,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-13-1796238113",
+        "id": "cat-52-1796238113",
         "ts_et": "2026-12-02 14:01:53 ET",
         "ts_utc": "2026-12-02T19:01:53Z",
         "category": "BLOCKED",
@@ -4006,7 +3954,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-14-1796238113",
+        "id": "cat-53-1796238113",
         "ts_et": "2026-12-02 14:01:53 ET",
         "ts_utc": "2026-12-02T19:01:53Z",
         "category": "BLOCKED",
@@ -4015,6 +3963,47 @@
         ],
         "summary": "HARD_VETO [BENZINGA] AES: AES Appoints Ricardo Manuel Falu as CEO Following Take-Private Completion",
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-34-1796238122",
+        "ts_et": "2026-12-02 14:02:02 ET",
+        "ts_utc": "2026-12-02T19:02:02Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "NP"
+        ],
+        "summary": "HARD_VETO [BENZINGA] NP: Neptune Insurance Holdings Inc. Announces Pricing of Upsized Public Offering",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "fr-adm-379-1796238197",
+        "ts_et": "2026-12-02 14:03:17 ET",
+        "ts_utc": "2026-12-02T19:03:17Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "DHR",
+          "ELV"
+        ],
+        "summary": "ADMITTED 2 candidate(s): ELV, DHR",
+        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
+      },
+      {
+        "id": "fr-blk-379-1796238197",
+        "ts_et": "2026-12-02 14:03:17 ET",
+        "ts_utc": "2026-12-02T19:03:17Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "A",
+          "BMY",
+          "CCJ",
+          "CRML",
+          "DXCM",
+          "NOW",
+          "NVO",
+          "REGN"
+        ],
+        "summary": "BLOCKED gate summary: 10 BELOW_INTRADAY_VWAP, 9 UNQUALIFIED, 2 BELOW_930_INTRADAY_OPEN, 1 STAGED_REVIEW",
+        "detail": "Examples: LLY->DXCM (sc=84.0, STAGED_REVIEW); LLY->NVO (sc=82.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=54.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=54.0, UNQUALIFIED); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -4078,8 +4067,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T19:02:53.655428+00:00",
-      "observed_at_et": "2026-12-02 14:02:53 ET",
+      "observed_at": "2026-12-02T19:03:39.614588+00:00",
+      "observed_at_et": "2026-12-02 14:03:39 ET",
       "fill_count": 1,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -4126,8 +4115,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T19:02:53.863503+00:00",
-      "observed_at_et": "2026-12-02 14:02:53 ET",
+      "observed_at": "2026-12-02T19:03:39.861482+00:00",
+      "observed_at_et": "2026-12-02 14:03:39 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4416,8 +4405,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T19:02:54.070293+00:00",
-      "observed_at_et": "2026-12-02 14:02:54 ET",
+      "observed_at": "2026-12-02T19:03:40.058124+00:00",
+      "observed_at_et": "2026-12-02 14:03:40 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4650,8 +4639,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T19:02:54.268511+00:00",
-      "observed_at_et": "2026-12-02 14:02:54 ET",
+      "observed_at": "2026-12-02T19:03:40.260188+00:00",
+      "observed_at_et": "2026-12-02 14:03:40 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4712,8 +4701,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T19:02:54.537160+00:00",
-      "observed_at_et": "2026-12-02 14:02:54 ET",
+      "observed_at": "2026-12-02T19:03:40.522467+00:00",
+      "observed_at_et": "2026-12-02 14:03:40 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5768,8 +5757,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T19:02:54.742716+00:00",
-      "observed_at_et": "2026-12-02 14:02:54 ET",
+      "observed_at": "2026-12-02T19:03:40.738497+00:00",
+      "observed_at_et": "2026-12-02 14:03:40 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
