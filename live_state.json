@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796227331.4992833,
-  "generated_at_iso": "2026-12-02T16:02:11.499283+00:00",
-  "generated_at_et": "2026-12-02 11:02:11 ET",
+  "generated_at": 1796227431.372782,
+  "generated_at_iso": "2026-12-02T16:03:51.372782+00:00",
+  "generated_at_et": "2026-12-02 11:03:51 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796227330.462864,
-    "observed_at_et": "2026-12-02 11:02:10 ET",
-    "reconciliation_at": 1796227328.1671531,
-    "reconciliation_at_et": "2026-12-02 11:02:08 ET",
-    "heartbeat_age_seconds": 1.4,
-    "reconciliation_age_seconds": 3.7,
+    "observed_at": 1796227427.000291,
+    "observed_at_et": "2026-12-02 11:03:47 ET",
+    "reconciliation_at": 1796227424.5699167,
+    "reconciliation_at_et": "2026-12-02 11:03:44 ET",
+    "heartbeat_age_seconds": 4.8,
+    "reconciliation_age_seconds": 7.2,
     "session_window": "REGULAR_SESSION_OPEN",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 56,
       "EXIT": 59,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 43552
+      "RECONCILE": 43563
     },
     "latest_reconcile": {
-      "id": "reconcile-1796227328-0c3901",
-      "timestamp_sec": 1796227328,
-      "time_et": "2026-12-02 11:02:08 ET",
+      "id": "reconcile-1796227424-b06dfb",
+      "timestamp_sec": 1796227424,
+      "time_et": "2026-12-02 11:03:44 ET",
       "free_cash": 75466.14,
       "position_value": 1125.0,
       "total_equity": 76591.14,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T16:01:29.728005+00:00",
-    "timestamp_et": "2026-12-02 11:01:29 ET",
-    "observed_at": 1796227289.728005,
+    "timestamp_utc": "2026-12-02T16:02:30.323282+00:00",
+    "timestamp_et": "2026-12-02 11:02:30 ET",
+    "observed_at": 1796227350.323282,
     "gate_phase": "RTH_ACTIVE_ENTRY_AND_RATCHET",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -696,12 +696,12 @@
         "rationale": "Option +5.93% below +8.0% overnight cushion threshold: bank 100% profit today."
       }
     ],
-    "admitted_count": 3,
+    "admitted_count": 5,
     "admitted_candidates": [
       {
         "lead": "NVDA",
         "symbol": "AVGO",
-        "lead_chg_pct": -3.47,
+        "lead_chg_pct": -3.51,
         "down_chg_pct": 0.0,
         "score": 99.0,
         "reasons": [
@@ -714,27 +714,53 @@
       {
         "lead": "AMGN",
         "symbol": "BMY",
-        "lead_chg_pct": 3.37,
+        "lead_chg_pct": 3.51,
         "down_chg_pct": 0.0,
         "score": 97.0,
         "reasons": [
-          "Lead AMGN +3.4% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "Lead AMGN +3.5% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "MODERATE_LEAD_SHOCK (>= 3.0%)",
           "MACRO_REGIME(ACTIVE_2)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.71)"
+          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.76)"
         ]
       },
       {
         "lead": "LLY",
         "symbol": "DXCM",
-        "lead_chg_pct": 2.98,
+        "lead_chg_pct": 3.13,
+        "down_chg_pct": 0.0,
+        "score": 96.0,
+        "reasons": [
+          "Lead LLY +3.1% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "MODERATE_LEAD_SHOCK (>= 3.0%)",
+          "MACRO_REGIME(ACTIVE_2)",
+          "CATALYST_CONFIRMED(TIER_1_WIRE)"
+        ]
+      },
+      {
+        "lead": "AMGN",
+        "symbol": "REGN",
+        "lead_chg_pct": 3.51,
+        "down_chg_pct": 0.0,
+        "score": 88.5,
+        "reasons": [
+          "Lead AMGN +3.5% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "MODERATE_LEAD_SHOCK (>= 3.0%)",
+          "MACRO_REGIME(ACTIVE_2)",
+          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=40%)"
+        ]
+      },
+      {
+        "lead": "LLY",
+        "symbol": "MCK",
+        "lead_chg_pct": 3.13,
         "down_chg_pct": 0.0,
         "score": 87.0,
         "reasons": [
-          "Lead LLY +3.0% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "Lead LLY +3.1% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "MODERATE_LEAD_SHOCK (>= 3.0%)",
           "MACRO_REGIME(ACTIVE_2)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.72)",
-          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=59%)"
+          "CATALYST_CONFIRMED(TIER_1_WIRE)"
         ]
       }
     ],
@@ -742,29 +768,18 @@
       {
         "lead": "LLY",
         "symbol": "NVO",
-        "lead_chg_pct": 2.98,
+        "lead_chg_pct": 3.13,
         "down_chg_pct": 0.0,
-        "score": 94.0,
+        "score": 100.0,
         "stage": "EXECUTION_GATE_BLOCKED",
         "blockers": [
           "ROOT_ALREADY_HELD"
         ]
       },
       {
-        "lead": "LLY",
-        "symbol": "MCK",
-        "lead_chg_pct": 2.98,
-        "down_chg_pct": 0.0,
-        "score": 75.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "STAGED_REVIEW"
-        ]
-      },
-      {
         "lead": "MP",
         "symbol": "CRML",
-        "lead_chg_pct": 4.6,
+        "lead_chg_pct": 4.82,
         "down_chg_pct": 0.0,
         "score": 57.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -775,7 +790,7 @@
       {
         "lead": "NVDA",
         "symbol": "LITE",
-        "lead_chg_pct": -3.47,
+        "lead_chg_pct": -3.51,
         "down_chg_pct": 0.0,
         "score": 57.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -786,7 +801,7 @@
       {
         "lead": "NVDA",
         "symbol": "COHR",
-        "lead_chg_pct": -3.47,
+        "lead_chg_pct": -3.51,
         "down_chg_pct": 0.0,
         "score": 57.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -795,9 +810,21 @@
         ]
       },
       {
+        "lead": "AMAT",
+        "symbol": "KLAC",
+        "lead_chg_pct": -4.21,
+        "down_chg_pct": 0.0,
+        "score": 57.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
         "lead": "NVDA",
         "symbol": "ANET",
-        "lead_chg_pct": -3.47,
+        "lead_chg_pct": -3.51,
         "down_chg_pct": 0.0,
         "score": 52.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -808,7 +835,7 @@
       {
         "lead": "TSM",
         "symbol": "LRCX",
-        "lead_chg_pct": -2.13,
+        "lead_chg_pct": -2.11,
         "down_chg_pct": 0.0,
         "score": 52.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -818,11 +845,11 @@
         ]
       },
       {
-        "lead": "VRTX",
-        "symbol": "REGN",
-        "lead_chg_pct": 2.51,
+        "lead": "LLY",
+        "symbol": "WST",
+        "lead_chg_pct": 3.13,
         "down_chg_pct": 0.0,
-        "score": 46.0,
+        "score": 47.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_INTRADAY_VWAP"
@@ -831,18 +858,18 @@
       {
         "lead": "REGN",
         "symbol": "VRTX",
-        "lead_chg_pct": 2.57,
+        "lead_chg_pct": 2.66,
         "down_chg_pct": 0.0,
         "score": 46.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_INTRADAY_VWAP"
+          "UNQUALIFIED"
         ]
       },
       {
         "lead": "BMY",
         "symbol": "AMGN",
-        "lead_chg_pct": 2.42,
+        "lead_chg_pct": 2.51,
         "down_chg_pct": 0.0,
         "score": 43.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -853,18 +880,7 @@
       {
         "lead": "TMO",
         "symbol": "DHR",
-        "lead_chg_pct": 2.84,
-        "down_chg_pct": 0.0,
-        "score": 43.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "HUM",
-        "symbol": "ELV",
-        "lead_chg_pct": 3.14,
+        "lead_chg_pct": 2.92,
         "down_chg_pct": 0.0,
         "score": 43.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -873,20 +889,31 @@
         ]
       },
       {
-        "lead": "LLY",
-        "symbol": "WST",
-        "lead_chg_pct": 2.98,
+        "lead": "HUM",
+        "symbol": "ELV",
+        "lead_chg_pct": 3.23,
+        "down_chg_pct": 0.0,
+        "score": 43.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "DHR",
+        "symbol": "TMO",
+        "lead_chg_pct": 2.12,
         "down_chg_pct": 0.0,
         "score": 38.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_INTRADAY_VWAP"
+          "UNQUALIFIED"
         ]
       },
       {
         "lead": "TMO",
         "symbol": "A",
-        "lead_chg_pct": 2.84,
+        "lead_chg_pct": 2.92,
         "down_chg_pct": 0.0,
         "score": 38.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -897,7 +924,7 @@
       {
         "lead": "NEM",
         "symbol": "AEM",
-        "lead_chg_pct": 2.0,
+        "lead_chg_pct": 2.04,
         "down_chg_pct": 0.0,
         "score": 38.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -908,11 +935,10 @@
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 13,
-      "UNQUALIFIED": 5,
-      "BELOW_930_INTRADAY_OPEN": 4,
-      "ROOT_ALREADY_HELD": 1,
-      "STAGED_REVIEW": 1
+      "BELOW_INTRADAY_VWAP": 10,
+      "UNQUALIFIED": 10,
+      "BELOW_930_INTRADAY_OPEN": 5,
+      "ROOT_ALREADY_HELD": 1
     },
     "app_health": {
       "backend_50425": {
@@ -955,7 +981,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 11:02:03 ET",
+    "updated_at_et": "2026-12-02 11:03:49 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -969,8 +995,8 @@
       },
       "benzinga": {
         "count": 120,
-        "last_received_utc": "2026-12-02T16:02:01.416110+00:00",
-        "last_published_utc": "2026-12-02T16:01:57+00:00"
+        "last_received_utc": "2026-12-02T16:03:04.762757+00:00",
+        "last_published_utc": "2026-12-02T16:02:48+00:00"
       },
       "shockwave_watch": {
         "count": 0,
@@ -989,24 +1015,24 @@
       "recycled_suppressed_this_call": 52,
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 13,
-      "hard_vetoed": 48,
-      "recycled_suppressed_total": 1130143,
-      "rejected_pit_total": 16333
+      "hard_vetoed": 50,
+      "recycled_suppressed_total": 1131085,
+      "rejected_pit_total": 16340
     },
     "items": [
       {
-        "id": "ext-benzinga-b33a1ac903",
+        "id": "ext-benzinga-d9fed8453b",
         "channel": "benzinga",
         "source": "ALPACA_FISCAL.AI",
-        "symbol": "DUK",
-        "headline": "Piedmont Natural Gas Announces Sixth Rate Reduction in 2026",
-        "body_text": "Piedmont Natural Gas, a subsidiary of Duke Energy, has implemented its sixth rate reduction of the year for North Carolina customers.",
-        "evidence_sha256": "3a59399d5e6898c05b65f22fafe78746f90865ef8a974beb025a8f0579466c7a",
-        "url": "https://www.morningstar.com/news/pr-newswire/20261202cl10622/piedmont-natural-gas-lowers-north-carolina-rates-for-sixth-time-in-2026",
+        "symbol": "MCD",
+        "headline": "Tigress Financial Adjusts McDonald's Price Target",
+        "body_text": "Tigress Financial has lowered its price target for McDonald's Corporation while maintaining a Buy rating on the stock.",
+        "evidence_sha256": "e1a578c0b7174b065ecbb2e29c62161587db1e1ac8913c06d091719fe9fc511f",
+        "url": "https://www.marketscreener.com/news/tigress-financial-cuts-mcdonald-s-price-target-to-360-from-390-maintains-buy-rating-ce7851dcdf8ef221",
         "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:57+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "745dfb75aa92d3b2",
+        "published_at_utc": "2026-12-02T16:02:48+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "bc9184acf257d61d",
         "form_hint": "OTHER",
         "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
         "catalyst_score": 15.0,
@@ -1014,7 +1040,7 @@
         "confirmed_catalyst": false,
         "is_hard_veto": false,
         "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.2891,
+        "ibkr_fee_rate_pct": 0.4091,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -1022,72 +1048,18 @@
         "promotion_allowed": false
       },
       {
-        "id": "ext-benzinga-095198869d",
+        "id": "ext-benzinga-eaa6304bc5",
         "channel": "benzinga",
         "source": "ALPACA_FISCAL.AI",
-        "symbol": "CHKP",
-        "headline": "Check Point Announces Integration with Amazon Bedrock AgentCore",
-        "body_text": "Check Point Software Technologies Ltd. has integrated its security solutions with Amazon Bedrock AgentCore to provide enhanced protection for AI agents.",
-        "evidence_sha256": "211b1b836e78983cac951c50cc139e7ac8bf2018cb9954c3a1144a7f784ca92f",
-        "url": "https://cioinfluence.com/security/check-point-announces-integration-with-amazon-bedrock-agentcore/",
+        "symbol": "MA",
+        "headline": "HSBC India Launches Apple Pay for Mastercard Credit Cards",
+        "body_text": "HSBC India has expanded its digital payment offerings by enabling Apple Pay support for its Mastercard credit cardholders.",
+        "evidence_sha256": "f81432431feacc4172d66e3787d8ae0a1097d1ed44c3e217b5ff4fdc251abe6b",
+        "url": "https://www.marketscreener.com/news/hsbc-india-launches-apple-pay-for-visa-and-mastercard-credit-cards-ce7851dcdf8ef527",
         "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:56+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "44f17cfb7b4b8ace",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4244,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-86d89c7e85",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "RCL",
-        "headline": "Royal Caribbean Group and Sandals Resorts Appoint Gebhard Rainer as CEO of New Joint Venture",
-        "body_text": "Royal Caribbean Group and Sandals Resorts have named Gebhard Rainer as the CEO of their newly formed joint venture.",
-        "evidence_sha256": "77194067c5a127dd4920d390dae9258020090dbe34a575a4c98478eab0ee2fe5",
-        "url": "https://www.prnewswire.com/news-releases/gebhard-rainer-named-ceo-of-sandals-and-beaches-resorts-302954770.html",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:55+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "fa01961b79a4b576",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.2945,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-2e2af93614",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "QCOM",
-        "headline": "Qualcomm CDR (CAD Hedged) Declares Ex-Dividend Date",
-        "body_text": "Qualcomm CDR (CAD Hedged) is scheduled to go ex-dividend on December 3, 2026, with a dividend payment of 0.11815 CAD per share.",
-        "evidence_sha256": "0887b40acc788a28e0de77119ff0a22af7d436f9a245047649a106fbb3ffa9e6",
-        "url": "https://www.moomoo.com/news/post/1006342336/qualcomm-cdr-cad-hedged-to-go-ex-dividend-on-december",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:55+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "7677dfc135ea5904",
+        "published_at_utc": "2026-12-02T16:02:48+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "3d80a16d1ff0ca7c",
         "form_hint": "OTHER",
         "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
         "catalyst_score": 15.0,
@@ -1103,18 +1075,207 @@
         "promotion_allowed": false
       },
       {
-        "id": "ext-benzinga-9b7c8aa5b3",
+        "id": "ext-benzinga-1d667a8e46",
         "channel": "benzinga",
         "source": "ALPACA_FISCAL.AI",
-        "symbol": "USB",
-        "headline": "XA Investments Launches Atlas Edge\u2122 Evergreen Fund Platform, Serviced by U.S. Bank",
-        "body_text": "XA Investments has launched the Atlas Edge\u2122 evergreen fund platform, a turnkey solution for interval and tender offer funds that is serviced by U.S. Bank.",
-        "evidence_sha256": "f8d610b8579d0014d89faf74f4f59eca10df3cf89d2cab94025b8473f5b577e5",
-        "url": "https://www.globenewswire.com/news-release/2026/12/02/3414100/0/en/xa-investments-launches-atlas-edge-evergreen-fund-platform-serviced-by-u-s-bank-for-interval-and-tender-offer-funds.html",
+        "symbol": "AMZN",
+        "headline": "Amazon Unveils Trainium3SR AI Inference Chip",
+        "body_text": "Amazon has introduced the Trainium3SR, a new system designed to accelerate AI inference and improve power efficiency.",
+        "evidence_sha256": "6d1ca8f249263a83180c6d42c6ce0adca2b299a5359f8d9b8fc9cc773485e2bf",
+        "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D",
         "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:54+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "fed5bd4bfebcd181",
+        "published_at_utc": "2026-12-02T16:02:34+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "53ac64dbd261acfd",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.25,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-7c2f314e1e",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "MS",
+        "headline": "Morgan Stanley Adjusts Box, Inc. Price Target",
+        "body_text": "Morgan Stanley has updated its price target for Box, Inc. while maintaining an Equal Weight rating.",
+        "evidence_sha256": "c8ac5bc2d4c33b7bef52a5e24169889826df63f027d4a8313f9c114b216a73a8",
+        "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-box-price-target-to-49-from-36-maintains-equal-weight-rating-ce7851dcdc8cf22c",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T16:02:33+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "4fbf73de1d06620e",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4081,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-2a6d7f35f0",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "TD",
+        "headline": "TD Bank Group Appoints Jason Cowles as Chief AI Officer",
+        "body_text": "TD Bank Group has named former Google executive Jason Cowles as its new Chief AI Officer, effective January 4, 2027, to lead the bank's enterprise AI strategy.",
+        "evidence_sha256": "1906cc94800f211e876a071789570bc2057fca085c33acb3349c00c9619806b7",
+        "url": "https://www.newswire.ca/news-releases/td-bank-group-appoints-jason-cowles-chief-ai-officer-808561345.html",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T16:02:30+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "a25fefb2c7a607ca",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4081,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-512687239f",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "METSO",
+        "headline": "Moody's Upgrades Metso on Business Strength, Resilience",
+        "body_text": "Moody's has upgraded its rating for Metso Corporation, citing the company's business strength and resilience.",
+        "evidence_sha256": "efd1f08e56a62604a2c4ce15faaf63f281135d27e98b92fe4d2c76ea12f9e317",
+        "url": "https://www.marketscreener.com/news/moody-s-upgrades-metso-on-business-strength-resilience-ce7851dcdd81f720",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T16:02:28+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "d36be422e7745d37",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": null,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-40471dff3a",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "BA",
+        "headline": "Boeing Successfully Conducts MQ-28 Air-to-Ground Weapon Test",
+        "body_text": "Boeing has successfully executed an air-to-ground weapon engagement using its autonomous MQ-28 Ghost Bat aircraft.",
+        "evidence_sha256": "2337914810c091f89b8b2739c24b2fe9a8694441d15e356f305c947256ba8a11",
+        "url": "https://www.newswire.ca/news-releases/autonomous-aircraft-and-undersea-drones-lead-a-busy-week-in-defense-833075628.html",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T16:02:24+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "d852ac86523ee43e",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.25,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-0e3edb499b",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "ESLT",
+        "headline": "Elbit Systems Unveils Iron Hawk Autonomous Interceptor Drone",
+        "body_text": "Elbit Systems publicly demonstrated its new Iron Hawk autonomous hard-kill interceptor drone, which features a mobile launch platform developed by Rimon Agencies Ltd.",
+        "evidence_sha256": "9211babdfa6295ef1e5fe87721df97c9609c215ca104efabcf6f466a5d1d675c",
+        "url": "https://www.globenewswire.com/news-release/2026/12/02/3413952/0/en/t3-defense-s-c-uav-launch-platform-featured-in-elbit-systems-iron-hawk-autonomous-interceptor-drone.html",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T16:02:18+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "abd97348f47ff94b",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4245,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-effbd9846c",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "NOK",
+        "headline": "Bell and Nokia Complete 5G Call Using AI-RAN Technology",
+        "body_text": "Bell and Nokia have successfully completed a 5G call using AI-RAN technology, marking a milestone in integrating artificial intelligence into mobile networks.",
+        "evidence_sha256": "98cc083737f9f8f1218f21edfd843a17f58644a29aea6734e47e6205ca46b8ee",
+        "url": "https://www.newswire.ca/news-releases/bell-and-nokia-bring-ai-powered-network-technology-to-bell-s-commercial-5g-network-896590516.html",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T16:02:18+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "d5fb4e45e3141cdd",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.3726,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-f4db08705c",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "BLK",
+        "headline": "Consortium Including BlackRock's GIP Completes Take-Private Acquisition of AES",
+        "body_text": "A consortium including Global Infrastructure Partners, a part of BlackRock, has finalized the take-private acquisition of The AES Corporation.",
+        "evidence_sha256": "7cd1f1d67e0a26a329c34d6ee1c81b7ec60c244d25723eae1cb73aa9661122c9",
+        "url": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T16:02:17+00:00",
+        "received_at_utc": "2026-12-02T16:03:04.762757+00:00",
+        "fingerprint": "b69079b3f48382cd",
         "form_hint": "OTHER",
         "clarity_tier": "HARD_VETO",
         "catalyst_score": 0.0,
@@ -1124,142 +1285,7 @@
         "hard_veto_flags": [
           "MA_BUYOUT_CAP_D006"
         ],
-        "ibkr_fee_rate_pct": 0.4081,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-60b7cdeb40",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "ENB",
-        "headline": "Enbridge Announces Retirement of Liquids Pipelines President Colin Gruending",
-        "body_text": "Enbridge Inc. announced that Colin Gruending, Executive Vice President and President of Liquids Pipelines, will retire effective December 31, 2026.",
-        "evidence_sha256": "8b8120d6ea8b254af6e8e97dc149ce0d8b855955a534e4485e057fab536337b5",
-        "url": "https://www.newswire.ca/news-releases/enbridge-announces-retirement-of-colin-gruending-president-liquids-pipelines-879424235.html",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:54+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "7d37e0c86055e700",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.2585,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-5edb89a38b",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "LITE",
-        "headline": "Market Reaction to Marvell Technology Earnings Highlights Lumentum Acquisition Concerns",
-        "body_text": "Marvell Technology's third-quarter earnings release triggered investor concerns regarding the dilution and integration risks of its pending acquisition of Lumentum Holdings Inc.",
-        "evidence_sha256": "394052ac60911aca21fc4f58adaf83b5245ec02dd79b0f54c7affcbad910c674",
-        "url": "https://www.moomoo.com/news/post/1006426116/unusual-options-activity-marvell-technology-down-6-6-premarket-the",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:53+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "d386fa9493eb1b2f",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4081,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-1054b6673d",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "IBKR",
-        "headline": "Interactive Brokers Expands Prediction Markets Offering with Cboe KPI Binary Options",
-        "body_text": "Interactive Brokers has launched Cboe Key Performance Indicator (KPI) Binary Options, allowing eligible clients to trade directly on specific company financial and operating results.",
-        "evidence_sha256": "3474f07cc390a43d81544c8cf609d8c7984ab1952fe6bcbb88a29bee9cf695d7",
-        "url": "https://www.businesswirechina.com/en/news/64739.html",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:51+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "49ea7881862e4c68",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.25,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-61099a0702",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "AMD",
-        "headline": "AMD CTO Discusses Supply Chain and 2027 Outlook",
-        "body_text": "AMD Chief Technology Officer Mark Papermaster stated that the company has secured necessary memory, substrate, and packaging supplies to support its business growth through 2027 despite broader industry constraints.",
-        "evidence_sha256": "855a0c3bccd4a45fd16dfa366eca2801e25763611f338374136d5d17a92ef12b",
-        "url": "https://www.moomoo.com/news/post/1006439638/memory-shortage-to-persist-until-2030-amd-says-it-has",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:50+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "d9f09c9a615fb35f",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.25,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-74d5b24d28",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "AEP",
-        "headline": "AEP Subsidiary Ohio Power Company Proposes Grid Capacity Upgrade Funded by Google",
-        "body_text": "AEP's Ohio Power Company has filed a proposal with the Public Utilities Commission of Ohio for a transmission project that would be funded by Google to increase local grid capacity.",
-        "evidence_sha256": "196dab852cb44c00c3f4d669691ee3144be0878f2e6812d0eff4f0137787b7e6",
-        "url": "https://www.moomoo.com/hans/news/post/1006441698/almost-4390-billion-kwh-grid-builders-gear-up-in-an",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T16:01:49+00:00",
-        "received_at_utc": "2026-12-02T16:02:01.416110+00:00",
-        "fingerprint": "fddeda961c1c57be",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.25,
+        "ibkr_fee_rate_pct": 0.2739,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -2231,81 +2257,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 11:02:13 ET",
-    "total_events": 381,
+    "updated_at_et": "2026-12-02 11:03:53 ET",
+    "total_events": 385,
     "counts_by_category": {
-      "BLOCKED": 227,
+      "BLOCKED": 230,
       "SEC": 47,
       "HEARTBEAT": 35,
-      "ADMITTED": 60,
+      "ADMITTED": 61,
       "RATCHET": 12
     },
     "entries": [
-      {
-        "id": "fr-blk-190-1796223678",
-        "ts_et": "2026-12-02 10:01:18 ET",
-        "ts_utc": "2026-12-02T15:01:18Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "ANET",
-          "COHR",
-          "CRML",
-          "CRWD",
-          "LITE",
-          "MCK",
-          "NVO",
-          "PANW"
-        ],
-        "summary": "BLOCKED gate summary: 11 UNQUALIFIED, 9 BELOW_INTRADAY_VWAP, 3 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); LLY->MCK (sc=77.0, STAGED_REVIEW); MP->CRML (sc=57.0, UNQUALIFIED); CRWD->PANW (sc=52.0, UNQUALIFIED); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-101-1796223763",
-        "ts_et": "2026-12-02 10:02:43 ET",
-        "ts_utc": "2026-12-02T15:02:43Z",
-        "category": "SEC",
-        "symbols": [
-          "UKSK"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] UKSK (score=15.0): 8-K - United KSK Corp (0001439264) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1439264/000168316826009227/0001683168-26-009227-index.htm"
-      },
-      {
-        "id": "fr-adm-191-1796223774",
-        "ts_et": "2026-12-02 10:02:54 ET",
-        "ts_utc": "2026-12-02T15:02:54Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "BMY",
-          "DXCM",
-          "EME",
-          "KLAC",
-          "REGN",
-          "VRTX",
-          "WST"
-        ],
-        "summary": "ADMITTED 8 candidate(s): BMY, REGN, VRTX, WST, AVGO, KLAC",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | REGN (lead VRTX) score=100.0 [ADMITTED] | VRTX (lead REGN) score=100.0 [ADMITTED] | WST (lead REGN) score=100.0 [ADMITTED] | AVGO (lead NVDA) score=100.0 [ADMITTED] | KLAC (lead AMAT) score=100.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-191-1796223774",
-        "ts_et": "2026-12-02 10:02:54 ET",
-        "ts_utc": "2026-12-02T15:02:54Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "DHR",
-          "LITE",
-          "MCK",
-          "NVO"
-        ],
-        "summary": "BLOCKED gate summary: 11 UNQUALIFIED, 5 BELOW_INTRADAY_VWAP, 2 BELOW_930_INTRADAY_OPEN, 2 STAGED_REVIEW, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); TMO->DHR (sc=80.5, STAGED_REVIEW); LLY->MCK (sc=77.0, STAGED_REVIEW); MP->CRML (sc=57.0, UNQUALIFIED); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP)"
-      },
       {
         "id": "fr-adm-192-1796223849",
         "ts_et": "2026-12-02 10:04:09 ET",
@@ -2343,7 +2304,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); LLY->MCK (sc=77.0, STAGED_REVIEW); MP->CRML (sc=57.0, UNQUALIFIED); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=52.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-99-1796223867",
+        "id": "cat-122-1796223867",
         "ts_et": "2026-12-02 10:04:27 ET",
         "ts_utc": "2026-12-02T15:04:27Z",
         "category": "BLOCKED",
@@ -2430,7 +2391,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); LLY->MCK (sc=77.0, STAGED_REVIEW); MP->CRML (sc=57.0, UNQUALIFIED); NVDA->AVGO (sc=57.0, UNQUALIFIED); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-94-1796224052",
+        "id": "cat-117-1796224052",
         "ts_et": "2026-12-02 10:07:32 ET",
         "ts_utc": "2026-12-02T15:07:32Z",
         "category": "BLOCKED",
@@ -2516,7 +2477,7 @@
         "detail": "NVO261218C00041000 (-1.70%, stop=$0.97) -> CUT_RED_OR_FLAT_OPTION_EOD: Option gain -1.70% <= 0%: eliminate overnight theta & gap risk."
       },
       {
-        "id": "cat-90-1796224227",
+        "id": "cat-112-1796224227",
         "ts_et": "2026-12-02 10:10:27 ET",
         "ts_utc": "2026-12-02T15:10:27Z",
         "category": "BLOCKED",
@@ -2560,7 +2521,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); TMO->DHR (sc=83.5, STAGED_REVIEW); LLY->MCK (sc=77.0, STAGED_REVIEW); TSM->ACLS (sc=70.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=57.0, UNQUALIFIED)"
       },
       {
-        "id": "cat-87-1796224228",
+        "id": "cat-109-1796224228",
         "ts_et": "2026-12-02 10:10:28 ET",
         "ts_utc": "2026-12-02T15:10:28Z",
         "category": "BLOCKED",
@@ -2614,7 +2575,7 @@
         "detail": "NVO261218C00041000 (+1.70%, stop=$0.97) -> BANK_100PCT_MODEST_OPT_GAIN: Option +1.70% below +8.0% overnight cushion threshold: bank 100% profit today."
       },
       {
-        "id": "cat-83-1796224362",
+        "id": "cat-105-1796224362",
         "ts_et": "2026-12-02 10:12:42 ET",
         "ts_utc": "2026-12-02T15:12:42Z",
         "category": "BLOCKED",
@@ -2698,7 +2659,7 @@
         "detail": "NVO261218C00041000 (-0.85%, stop=$0.97) -> CUT_RED_OR_FLAT_OPTION_EOD: Option gain -0.85% <= 0%: eliminate overnight theta & gap risk."
       },
       {
-        "id": "sec-81-1796224479",
+        "id": "sec-103-1796224479",
         "ts_et": "2026-12-02 10:14:39 ET",
         "ts_utc": "2026-12-02T15:14:39Z",
         "category": "SEC",
@@ -2709,7 +2670,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,4.01,5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/0001477932-26-007363-index.htm"
       },
       {
-        "id": "cat-80-1796224485",
+        "id": "cat-102-1796224485",
         "ts_et": "2026-12-02 10:14:45 ET",
         "ts_utc": "2026-12-02T15:14:45Z",
         "category": "BLOCKED",
@@ -2720,7 +2681,7 @@
         "detail": "source=YAHOO_FINANCE_RSS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-79-1796224512",
+        "id": "cat-101-1796224512",
         "ts_et": "2026-12-02 10:15:12 ET",
         "ts_utc": "2026-12-02T15:15:12Z",
         "category": "BLOCKED",
@@ -2763,7 +2724,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); KLAC->ONTO (sc=66.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=57.0, UNQUALIFIED); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-74-1796224603",
+        "id": "cat-96-1796224603",
         "ts_et": "2026-12-02 10:16:43 ET",
         "ts_utc": "2026-12-02T15:16:43Z",
         "category": "BLOCKED",
@@ -3104,7 +3065,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); AMAT->KLAC (sc=62.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); TSM->LRCX (sc=57.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-64-1796225349",
+        "id": "cat-86-1796225349",
         "ts_et": "2026-12-02 10:29:09 ET",
         "ts_utc": "2026-12-02T15:29:09Z",
         "category": "BLOCKED",
@@ -3502,7 +3463,7 @@
         "detail": "Examples: LLY->NVO (sc=96.0, ROOT_ALREADY_HELD); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=52.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-32-1796226274",
+        "id": "sec-54-1796226274",
         "ts_et": "2026-12-02 10:44:34 ET",
         "ts_utc": "2026-12-02T15:44:34Z",
         "category": "SEC",
@@ -3698,7 +3659,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); LLY->MCK (sc=81.0, STAGED_REVIEW); HUM->ELV (sc=79.5, STAGED_REVIEW); LLY->DXCM (sc=78.0, STAGED_REVIEW); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-18-1796226595",
+        "id": "sec-40-1796226595",
         "ts_et": "2026-12-02 10:49:55 ET",
         "ts_utc": "2026-12-02T15:49:55Z",
         "category": "SEC",
@@ -3785,7 +3746,7 @@
         "detail": "NVO261218C00041000 (+11.02%, stop=$0.97) -> BANK_50PCT_OPT_CARRY_HOUSE_RUNNER: Option +11.02% (>=8.0%, 16 DTE): bank 5 into cash, trail 4 house-money runner."
       },
       {
-        "id": "sec-16-1796226805",
+        "id": "sec-38-1796226805",
         "ts_et": "2026-12-02 10:53:25 ET",
         "ts_utc": "2026-12-02T15:53:25Z",
         "category": "SEC",
@@ -4029,7 +3990,7 @@
         "detail": "Examples: LLY->NVO (sc=94.0, ROOT_ALREADY_HELD); LLY->MCK (sc=75.0, STAGED_REVIEW); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=57.0, UNQUALIFIED); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-4-1796227314",
+        "id": "cat-24-1796227314",
         "ts_et": "2026-12-02 11:01:54 ET",
         "ts_utc": "2026-12-02T16:01:54Z",
         "category": "BLOCKED",
@@ -4038,6 +3999,61 @@
         ],
         "summary": "HARD_VETO [BENZINGA] USB: XA Investments Launches Atlas Edge\u2122 Evergreen Fund Platform, Serviced by U.S. Bank",
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-10-1796227337",
+        "ts_et": "2026-12-02 11:02:17 ET",
+        "ts_utc": "2026-12-02T16:02:17Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "BLK"
+        ],
+        "summary": "HARD_VETO [BENZINGA] BLK: BlackRock Seeks Approval for New Exchange-Traded Private-Market Funds",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-9-1796227337",
+        "ts_et": "2026-12-02 11:02:17 ET",
+        "ts_utc": "2026-12-02T16:02:17Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "BLK"
+        ],
+        "summary": "HARD_VETO [BENZINGA] BLK: Consortium Including BlackRock's GIP Completes Take-Private Acquisition of AES",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "fr-adm-238-1796227350",
+        "ts_et": "2026-12-02 11:02:30 ET",
+        "ts_utc": "2026-12-02T16:02:30Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "AVGO",
+          "BMY",
+          "DXCM",
+          "MCK",
+          "REGN"
+        ],
+        "summary": "ADMITTED 5 candidate(s): AVGO, BMY, DXCM, REGN, MCK",
+        "detail": "AVGO (lead NVDA) score=99.0 [ADMITTED] | BMY (lead AMGN) score=97.0 [ADMITTED] | DXCM (lead LLY) score=96.0 [ADMITTED] | REGN (lead AMGN) score=88.5 [ADMITTED] | MCK (lead LLY) score=87.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
+      },
+      {
+        "id": "fr-blk-238-1796227350",
+        "ts_et": "2026-12-02 11:02:30 ET",
+        "ts_utc": "2026-12-02T16:02:30Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "ANET",
+          "COHR",
+          "CRML",
+          "KLAC",
+          "LITE",
+          "LRCX",
+          "NVO",
+          "WST"
+        ],
+        "summary": "BLOCKED gate summary: 10 BELOW_INTRADAY_VWAP, 10 UNQUALIFIED, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
+        "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=57.0, UNQUALIFIED); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=57.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -4101,8 +4117,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:02:12.171002+00:00",
-      "observed_at_et": "2026-12-02 11:02:12 ET",
+      "observed_at": "2026-12-02T16:03:52.046612+00:00",
+      "observed_at_et": "2026-12-02 11:03:52 ET",
       "fill_count": 1,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -4149,8 +4165,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:02:12.373505+00:00",
-      "observed_at_et": "2026-12-02 11:02:12 ET",
+      "observed_at": "2026-12-02T16:03:52.256983+00:00",
+      "observed_at_et": "2026-12-02 11:03:52 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4439,8 +4455,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:02:12.584934+00:00",
-      "observed_at_et": "2026-12-02 11:02:12 ET",
+      "observed_at": "2026-12-02T16:03:52.461776+00:00",
+      "observed_at_et": "2026-12-02 11:03:52 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4673,8 +4689,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:02:12.790366+00:00",
-      "observed_at_et": "2026-12-02 11:02:12 ET",
+      "observed_at": "2026-12-02T16:03:52.676358+00:00",
+      "observed_at_et": "2026-12-02 11:03:52 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4735,8 +4751,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:02:13.054929+00:00",
-      "observed_at_et": "2026-12-02 11:02:13 ET",
+      "observed_at": "2026-12-02T16:03:52.943685+00:00",
+      "observed_at_et": "2026-12-02 11:03:52 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5791,8 +5807,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:02:13.259021+00:00",
-      "observed_at_et": "2026-12-02 11:02:13 ET",
+      "observed_at": "2026-12-02T16:03:53.143539+00:00",
+      "observed_at_et": "2026-12-02 11:03:53 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
