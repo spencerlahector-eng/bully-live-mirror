@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796251414.2143228,
-  "generated_at_iso": "2026-12-02T22:43:34.214323+00:00",
-  "generated_at_et": "2026-12-02 17:43:34 ET",
+  "generated_at": 1796251453.4576752,
+  "generated_at_iso": "2026-12-02T22:44:13.457675+00:00",
+  "generated_at_et": "2026-12-02 17:44:13 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -37,16 +37,16 @@
   "runtime": {
     "execution_owner": "render",
     "status": "available",
-    "state": "RECONCILED",
-    "enabled": true,
+    "state": "RENDER_PRIMARY_EXECUTION",
+    "enabled": false,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
-    "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796251412.693964,
-    "observed_at_et": "2026-12-02 17:43:32 ET",
-    "reconciliation_at": 1796251412.6936197,
-    "reconciliation_at_et": "2026-12-02 17:43:32 ET",
-    "heartbeat_age_seconds": 1.9,
-    "reconciliation_age_seconds": 1.9,
+    "policy_sha256": null,
+    "observed_at": 1796251454.702626,
+    "observed_at_et": "2026-12-02 17:44:14 ET",
+    "reconciliation_at": null,
+    "reconciliation_at_et": null,
+    "heartbeat_age_seconds": null,
+    "reconciliation_age_seconds": null,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -662,267 +662,7 @@
     "live_candidates": [],
     "admitted_count": 0
   },
-  "flight_recorder": {
-    "schema": "bully.flight-recorder.v1",
-    "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T22:43:02.453099+00:00",
-    "timestamp_et": "2026-12-02 17:43:02 ET",
-    "observed_at": 1796251382.453099,
-    "gate_phase": "POST_CLOSE_AUDIT",
-    "late_entry_cutoff_active": false,
-    "policy_id": "bs7-educated-exit-v3",
-    "account": {
-      "status": "ACTIVE",
-      "equity": 76536.92,
-      "cash": 76536.92,
-      "last_equity": 76528.37
-    },
-    "position_projections": [],
-    "admitted_count": 4,
-    "admitted_candidates": [
-      {
-        "lead": "NVDA",
-        "symbol": "AVGO",
-        "lead_chg_pct": -3.51,
-        "down_chg_pct": -0.75,
-        "score": 100.0,
-        "reasons": [
-          "Lead NVDA -3.5% (|chg|>=2.0%, dir=SHORT, sign=+1)",
-          "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "CATALYST_CONFIRMED(BENZINGA_NEWS,TIER_1_WIRE)",
-          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)"
-        ]
-      },
-      {
-        "lead": "AMGN",
-        "symbol": "BMY",
-        "lead_chg_pct": 3.72,
-        "down_chg_pct": 2.16,
-        "score": 99.0,
-        "reasons": [
-          "Lead AMGN +3.7% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)",
-          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=54%)"
-        ]
-      },
-      {
-        "lead": "LLY",
-        "symbol": "NVO",
-        "lead_chg_pct": 2.58,
-        "down_chg_pct": 1.05,
-        "score": 94.0,
-        "reasons": [
-          "Lead LLY +2.6% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.78)",
-          "V7_POSITIVE_QUOTE_IMBALANCE(+3.0)",
-          "V7_UNISON_MULTI_FAMILY_CONFLUENCE(families=3)"
-        ]
-      },
-      {
-        "lead": "HUM",
-        "symbol": "ELV",
-        "lead_chg_pct": 5.45,
-        "down_chg_pct": 1.74,
-        "score": 86.5,
-        "reasons": [
-          "Lead HUM +5.5% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
-          "SW_STALE_MULTIDAY_CATALYST_IGNORED(age=3.7h,rule=INTRADAY_GT_2H)",
-          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)"
-        ]
-      }
-    ],
-    "blocked_candidates_sample": [
-      {
-        "lead": "AMAT",
-        "symbol": "KLAC",
-        "lead_chg_pct": -4.39,
-        "down_chg_pct": -3.74,
-        "score": 82.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "CRM",
-        "symbol": "NOW",
-        "lead_chg_pct": -11.07,
-        "down_chg_pct": -2.78,
-        "score": 60.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "NVDA",
-        "symbol": "LITE",
-        "lead_chg_pct": -3.51,
-        "down_chg_pct": 0.45,
-        "score": 58.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "NVDA",
-        "symbol": "COHR",
-        "lead_chg_pct": -3.51,
-        "down_chg_pct": -3.07,
-        "score": 58.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "NVDA",
-        "symbol": "ANET",
-        "lead_chg_pct": -3.51,
-        "down_chg_pct": 1.19,
-        "score": 58.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "MP",
-        "symbol": "CRML",
-        "lead_chg_pct": 3.95,
-        "down_chg_pct": 11.95,
-        "score": 50.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "KLAC",
-        "symbol": "AMAT",
-        "lead_chg_pct": -3.74,
-        "down_chg_pct": -4.39,
-        "score": 50.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "TSM",
-        "symbol": "LRCX",
-        "lead_chg_pct": -2.45,
-        "down_chg_pct": -4.21,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "ZS",
-        "symbol": "CRWD",
-        "lead_chg_pct": 2.13,
-        "down_chg_pct": 1.86,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "ZS",
-        "symbol": "FTNT",
-        "lead_chg_pct": 2.13,
-        "down_chg_pct": 1.6,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "ZS",
-        "symbol": "PANW",
-        "lead_chg_pct": 2.13,
-        "down_chg_pct": 1.37,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "NOW",
-        "symbol": "CRM",
-        "lead_chg_pct": -2.78,
-        "down_chg_pct": -11.07,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "WDC",
-        "symbol": "STX",
-        "lead_chg_pct": -4.58,
-        "down_chg_pct": -2.97,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "UNH",
-        "symbol": "CI",
-        "lead_chg_pct": 2.4,
-        "down_chg_pct": 0.58,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "CEG",
-        "symbol": "CCJ",
-        "lead_chg_pct": 2.77,
-        "down_chg_pct": 1.13,
-        "score": 35.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      }
-    ],
-    "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 25,
-      "BELOW_930_INTRADAY_OPEN": 18,
-      "UNQUALIFIED": 12
-    },
-    "app_health": {
-      "backend_50425": {
-        "ok": false,
-        "error": "<urlopen error [Errno 111] Connection refused>"
-      },
-      "gateway_50426": {
-        "ok": false,
-        "error": "<urlopen error [Errno 111] Connection refused>"
-      }
-    }
-  },
+  "flight_recorder": null,
   "mobile_overrides": {
     "schema": "bully.mobile-overrides.v1",
     "trading_enabled": false,
@@ -953,7 +693,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 17:43:23 ET",
+    "updated_at_et": "2026-12-02 17:44:15 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -983,12 +723,12 @@
     },
     "summary": {
       "total_items": 351,
-      "new_ingested_this_call": 26,
-      "recycled_suppressed_this_call": 44,
+      "new_ingested_this_call": 0,
+      "recycled_suppressed_this_call": 37,
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 26,
       "hard_vetoed": 27,
-      "recycled_suppressed_total": 1311769,
+      "recycled_suppressed_total": 1311806,
       "rejected_pit_total": 19325
     },
     "items": [
@@ -1301,8 +1041,8 @@
         "source": "SEC_EDGAR_LIVE_ATOM",
         "symbol": "NXXT",
         "headline": "8-K - NEXTNRG, INC. (0001817004) (Filer)",
-        "body_text": "Form 8-K \u00b7 Items: Item 1.01, Item 3.02, Item 3.03, Item 5.03, Item 9.01 \u00b7 Veto flags: DILUTION_ITEM_302_UNREGISTERED",
-        "evidence_sha256": "0a2fb8be846c2ebf0015d4afe5fb3350c3b3e741b98d6e4359055f5cb646470e",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001493152-26-055068  Size:  709 KB\n Item 1.01: Entry into a Material Definitive Agreement\n Item 3.02: Unregistered Sales of Equity Securities\n Item 3.03: Material Modifications to Rights of Security Holders\n Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "965eb8698cbf9c4cd5feed213e3d7467ac72833e589e49ed354300615efb5f00",
         "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226055068/0001493152-26-055068-index.htm",
         "publisher": "SEC EDGAR",
         "published_at_utc": "2026-12-02T22:27:35+00:00",
@@ -1518,8 +1258,8 @@
         "source": "SEC_EDGAR_LIVE_ATOM",
         "symbol": "STRR",
         "headline": "8-K - Star Equity Holdings, Inc. (0001210708) (Filer)",
-        "body_text": "Form 8-K \u00b7 Items: Item 1.02, Item 7.01, Item 9.01 \u00b7 Veto flags: ITEM_102_AGREEMENT_TERMINATED",
-        "evidence_sha256": "d33e4ad364e5bbaa31cbcb0e3e82733d82f78b0327e6a7ad48ff16689351eb49",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001210708-26-000116  Size:  258 KB\n Item 1.02: Termination of a Material Definitive Agreement\n Item 7.01: Regulation FD Disclosure\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "1db7b69ee89ecc69af9834dc237f6fc42fee59a7cf9e4b0b15e8f4e4463be3ec",
         "url": "https://www.sec.gov/Archives/edgar/data/1210708/000121070826000116/0001210708-26-000116-index.htm",
         "publisher": "SEC EDGAR",
         "published_at_utc": "2026-12-02T22:17:42+00:00",
@@ -1583,8 +1323,8 @@
         "source": "SEC_EDGAR_LIVE_ATOM",
         "symbol": "FOXO",
         "headline": "8-K - FOXO TECHNOLOGIES INC. (0001812360) (Filer)",
-        "body_text": "Form 8-K \u00b7 Items: Item 1.01, Item 3.02 \u00b7 Veto flags: DILUTION_ITEM_302_UNREGISTERED",
-        "evidence_sha256": "8e19fdaf061b44a237faa3353f49db20a2f336a695edc155c093e5ad9e7d570a",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001493152-26-055058  Size:  202 KB\n Item 1.01: Entry into a Material Definitive Agreement\n Item 3.02: Unregistered Sales of Equity Securities",
+        "evidence_sha256": "311b22b039bbe31b6edb3f23fbe140fad9650a6ce27c17f3334436d58fb82b05",
         "url": "https://www.sec.gov/Archives/edgar/data/1812360/000149315226055058/0001493152-26-055058-index.htm",
         "publisher": "SEC EDGAR",
         "published_at_utc": "2026-12-02T22:15:20+00:00",
@@ -2222,14 +1962,12 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 17:43:35 ET",
-    "total_events": 118,
+    "updated_at_et": "2026-12-02 17:44:16 ET",
+    "total_events": 88,
     "counts_by_category": {
       "SHOCKWAVE": 2,
       "SEC": 80,
-      "BLOCKED": 23,
-      "ADMITTED": 8,
-      "HEARTBEAT": 5
+      "BLOCKED": 6
     },
     "entries": [
       {
@@ -3047,54 +2785,6 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1011060/000149315226055059/0001493152-26-055059-index.htm"
       },
       {
-        "id": "fr-adm-1796249776-d56d72ce68ab",
-        "ts_et": "2026-12-02 17:16:16 ET",
-        "ts_utc": "2026-12-02T22:16:16Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): AVGO, ELV",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-1796249776-3aaa9c8c0661",
-        "ts_et": "2026-12-02 17:16:16 ET",
-        "ts_utc": "2026-12-02T22:16:16Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "KLAC",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "NVO"
-        ],
-        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 16 UNQUALIFIED",
-        "detail": "Examples: AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); LLY->NVO (sc=79.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-1796249860-4af43ab8b376",
-        "ts_et": "2026-12-02 17:17:40 ET",
-        "ts_utc": "2026-12-02T22:17:40Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "KLAC",
-          "LITE",
-          "NOW",
-          "NVO"
-        ],
-        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 16 UNQUALIFIED, 15 BELOW_930_INTRADAY_OPEN",
-        "detail": "Examples: AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); LLY->NVO (sc=79.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
         "id": "sec-1796249862-d3b19b3fc974",
         "ts_et": "2026-12-02 17:17:42 ET",
         "ts_utc": "2026-12-02T22:17:42Z",
@@ -3104,55 +2794,6 @@
         ],
         "summary": "SEC 8-K [HARD_VETO: ITEM_102_AGREEMENT_TERMINATED] STRR (score=0.0): 8-K - Star Equity Holdings, Inc. (0001210708) (Filer)",
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.02,7.01,9.01] \u00b7 flags=[ITEM_102_AGREEMENT_TERMINATED] \u00b7 https://www.sec.gov/Archives/edgar/data/1210708/000121070826000116/0001210708-26-000116-index.htm"
-      },
-      {
-        "id": "fr-adm-1796249940-edb7c3e9dae5",
-        "ts_et": "2026-12-02 17:19:00 ET",
-        "ts_utc": "2026-12-02T22:19:00Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "ELV",
-          "KLAC"
-        ],
-        "summary": "ADMITTED 3 candidate(s): AVGO, ELV, KLAC",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] | KLAC (lead AMAT) score=87.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-1796249940-bc4a602928de",
-        "ts_et": "2026-12-02 17:19:00 ET",
-        "ts_utc": "2026-12-02T22:19:00Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "NVO"
-        ],
-        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 14 BELOW_930_INTRADAY_OPEN, 14 UNQUALIFIED",
-        "detail": "Examples: LLY->NVO (sc=79.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-1796250019-028dbbf2c3d2",
-        "ts_et": "2026-12-02 17:20:19 ET",
-        "ts_utc": "2026-12-02T22:20:19Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "NVO",
-          "TJX"
-        ],
-        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 15 BELOW_930_INTRADAY_OPEN, 13 UNQUALIFIED",
-        "detail": "Examples: LLY->NVO (sc=79.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, BELOW_INTRADAY_VWAP)"
       },
       {
         "id": "sec-1796250026-deb79aa0c3a5",
@@ -3177,38 +2818,6 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 flags=[DILUTION_424B5_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/1880438/000119312526485474/0001193125-26-485474-index.htm"
       },
       {
-        "id": "fr-adm-1796250092-b8c1036347ed",
-        "ts_et": "2026-12-02 17:21:32 ET",
-        "ts_utc": "2026-12-02T22:21:32Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "ELV",
-          "KLAC",
-          "NVO"
-        ],
-        "summary": "ADMITTED 4 candidate(s): AVGO, ELV, NVO, KLAC",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | ELV (lead HUM) score=92.5 [ADMITTED] | NVO (lead LLY) score=88.0 [ADMITTED] | KLAC (lead AMAT) score=87.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-1796250092-e44db20ef8ab",
-        "ts_et": "2026-12-02 17:21:32 ET",
-        "ts_utc": "2026-12-02T22:21:32Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRWD",
-          "FTNT",
-          "LITE",
-          "NOW",
-          "PANW"
-        ],
-        "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 14 BELOW_930_INTRADAY_OPEN, 14 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
         "id": "sec-1796250127-cda36d3da2b4",
         "ts_et": "2026-12-02 17:22:07 ET",
         "ts_utc": "2026-12-02T22:22:07Z",
@@ -3231,47 +2840,6 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02] \u00b7 https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm"
       },
       {
-        "id": "fr-hb-1796250166-6d415ba76476",
-        "ts_et": "2026-12-02 17:22:46 ET",
-        "ts_utc": "2026-12-02T22:22:46Z",
-        "category": "HEARTBEAT",
-        "symbols": [],
-        "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 4 admitted \u00b7 51 blocked",
-        "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
-      },
-      {
-        "id": "fr-adm-1796250238-ca498b9395c3",
-        "ts_et": "2026-12-02 17:23:58 ET",
-        "ts_utc": "2026-12-02T22:23:58Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "ELV",
-          "KLAC",
-          "NVO"
-        ],
-        "summary": "ADMITTED 4 candidate(s): AVGO, NVO, ELV, KLAC",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | NVO (lead LLY) score=94.0 [ADMITTED] | ELV (lead HUM) score=92.5 [ADMITTED] | KLAC (lead AMAT) score=87.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-1796250238-04e41c554664",
-        "ts_et": "2026-12-02 17:23:58 ET",
-        "ts_utc": "2026-12-02T22:23:58Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "TJX"
-        ],
-        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 15 BELOW_930_INTRADAY_OPEN, 14 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
         "id": "sec-1796250313-9b5db9df39fc",
         "ts_et": "2026-12-02 17:25:13 ET",
         "ts_utc": "2026-12-02T22:25:13Z",
@@ -3281,42 +2849,6 @@
         ],
         "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] METC (score=15.0): 8-K - Ramaco Resources, Inc. (0001687187) (Filer)",
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1687187/000121390026126102/0001213900-26-126102-index.htm"
-      },
-      {
-        "id": "fr-blk-1796250315-705f1929a1bd",
-        "ts_et": "2026-12-02 17:25:15 ET",
-        "ts_utc": "2026-12-02T22:25:15Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "FTNT",
-          "LITE",
-          "NOW",
-          "TJX"
-        ],
-        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 15 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-1796250402-de43014e7028",
-        "ts_et": "2026-12-02 17:26:42 ET",
-        "ts_utc": "2026-12-02T22:26:42Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "FTNT",
-          "LITE",
-          "NOW",
-          "TJX"
-        ],
-        "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 15 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
       },
       {
         "id": "sec-1796250438-14e47446a633",
@@ -3341,42 +2873,6 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,3.02,3.03,5.03,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1817004/000149315226055068/0001493152-26-055068-index.htm"
       },
       {
-        "id": "fr-blk-1796250492-7f25fe42fba6",
-        "ts_et": "2026-12-02 17:28:12 ET",
-        "ts_utc": "2026-12-02T22:28:12Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "CRWD",
-          "FTNT",
-          "LITE",
-          "NOW"
-        ],
-        "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 15 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-1796250565-0785f48f599a",
-        "ts_et": "2026-12-02 17:29:25 ET",
-        "ts_utc": "2026-12-02T22:29:25Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRWD",
-          "FTNT",
-          "LITE",
-          "NOW",
-          "TJX"
-        ],
-        "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 15 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
         "id": "sec-1796250610-dd33602b5701",
         "ts_et": "2026-12-02 17:30:10 ET",
         "ts_utc": "2026-12-02T22:30:10Z",
@@ -3388,24 +2884,6 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1817760/000110465926133896/0001104659-26-133896-index.htm"
       },
       {
-        "id": "fr-blk-1796250643-1330282052c4",
-        "ts_et": "2026-12-02 17:30:43 ET",
-        "ts_utc": "2026-12-02T22:30:43Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "FTNT",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "PANW"
-        ],
-        "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 14 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
         "id": "cat-1796250702-9fe5c970a5d1",
         "ts_et": "2026-12-02 17:31:42 ET",
         "ts_utc": "2026-12-02T22:31:42Z",
@@ -3415,24 +2893,6 @@
         ],
         "summary": "HARD_VETO [BENZINGA] JCAP: Jefferson Capital Announces Secondary Offering and Concurrent Share Repurchase",
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
-      },
-      {
-        "id": "fr-blk-1796250716-be5c46c30111",
-        "ts_et": "2026-12-02 17:31:56 ET",
-        "ts_utc": "2026-12-02T22:31:56Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "TJX"
-        ],
-        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 18 BELOW_930_INTRADAY_OPEN, 12 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
       },
       {
         "id": "cat-1796250729-f5e4323825e1",
@@ -3477,190 +2937,6 @@
         ],
         "summary": "HARD_VETO [BENZINGA] GUAC: Berto Acquisition Corp. II and Ampera File Registration Statement for Proposed Business Combination",
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
-      },
-      {
-        "id": "fr-blk-1796250791-6707e06ccdd5",
-        "ts_et": "2026-12-02 17:33:11 ET",
-        "ts_utc": "2026-12-02T22:33:11Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "BMY",
-          "COHR",
-          "CRML",
-          "LITE",
-          "LRCX",
-          "NOW"
-        ],
-        "summary": "BLOCKED gate summary: 26 BELOW_INTRADAY_VWAP, 17 BELOW_930_INTRADAY_OPEN, 11 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-hb-1796250863-882c1c53c1e9",
-        "ts_et": "2026-12-02 17:34:23 ET",
-        "ts_utc": "2026-12-02T22:34:23Z",
-        "category": "HEARTBEAT",
-        "symbols": [],
-        "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 4 admitted \u00b7 54 blocked",
-        "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
-      },
-      {
-        "id": "fr-adm-1796250941-e876631d04de",
-        "ts_et": "2026-12-02 17:35:41 ET",
-        "ts_utc": "2026-12-02T22:35:41Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "BMY",
-          "ELV",
-          "KLAC",
-          "NVO"
-        ],
-        "summary": "ADMITTED 5 candidate(s): AVGO, BMY, NVO, KLAC, ELV",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | BMY (lead AMGN) score=99.0 [ADMITTED] | NVO (lead LLY) score=94.0 [ADMITTED] | KLAC (lead AMAT) score=87.5 [ADMITTED] | ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-1796250941-1c02b6f2b10e",
-        "ts_et": "2026-12-02 17:35:41 ET",
-        "ts_utc": "2026-12-02T22:35:41Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "TJX"
-        ],
-        "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 12 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-adm-1796251022-3f001a506f8b",
-        "ts_et": "2026-12-02 17:37:02 ET",
-        "ts_utc": "2026-12-02T22:37:02Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "ELV",
-          "KLAC",
-          "NVO"
-        ],
-        "summary": "ADMITTED 4 candidate(s): BMY, NVO, KLAC, ELV",
-        "detail": "BMY (lead AMGN) score=99.0 [ADMITTED] | NVO (lead LLY) score=94.0 [ADMITTED] | KLAC (lead AMAT) score=87.5 [ADMITTED] | ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-1796251022-d3a4b21f71c8",
-        "ts_et": "2026-12-02 17:37:02 ET",
-        "ts_utc": "2026-12-02T22:37:02Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "AVGO",
-          "COHR",
-          "CRML",
-          "LITE",
-          "LRCX",
-          "NOW"
-        ],
-        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 17 BELOW_930_INTRADAY_OPEN, 12 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->AVGO (sc=58.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-1796251093-e876631d04de",
-        "ts_et": "2026-12-02 17:38:13 ET",
-        "ts_utc": "2026-12-02T22:38:13Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "BMY",
-          "ELV",
-          "KLAC",
-          "NVO"
-        ],
-        "summary": "ADMITTED 5 candidate(s): AVGO, BMY, NVO, KLAC, ELV",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | BMY (lead AMGN) score=99.0 [ADMITTED] | NVO (lead LLY) score=94.0 [ADMITTED] | KLAC (lead AMAT) score=87.5 [ADMITTED] | ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-1796251093-f95ba078389d",
-        "ts_et": "2026-12-02 17:38:13 ET",
-        "ts_utc": "2026-12-02T22:38:13Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "CRWD",
-          "LITE",
-          "LRCX",
-          "NOW"
-        ],
-        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 12 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-hb-1796251165-8fdb0dfbdb0e",
-        "ts_et": "2026-12-02 17:39:25 ET",
-        "ts_utc": "2026-12-02T22:39:25Z",
-        "category": "HEARTBEAT",
-        "symbols": [],
-        "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 5 admitted \u00b7 52 blocked",
-        "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
-      },
-      {
-        "id": "fr-adm-1796251237-313f4051a8a6",
-        "ts_et": "2026-12-02 17:40:37 ET",
-        "ts_utc": "2026-12-02T22:40:37Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "BMY",
-          "ELV",
-          "NVO"
-        ],
-        "summary": "ADMITTED 4 candidate(s): AVGO, BMY, NVO, ELV",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | BMY (lead AMGN) score=99.0 [ADMITTED] | NVO (lead LLY) score=94.0 [ADMITTED] | ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-1796251237-094cda08c99c",
-        "ts_et": "2026-12-02 17:40:37 ET",
-        "ts_utc": "2026-12-02T22:40:37Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "CRML",
-          "KLAC",
-          "LITE",
-          "LRCX",
-          "NOW"
-        ],
-        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 18 BELOW_930_INTRADAY_OPEN, 12 UNQUALIFIED",
-        "detail": "Examples: AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-hb-1796251310-24c6e3269da9",
-        "ts_et": "2026-12-02 17:41:50 ET",
-        "ts_utc": "2026-12-02T22:41:50Z",
-        "category": "HEARTBEAT",
-        "symbols": [],
-        "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 4 admitted \u00b7 55 blocked",
-        "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
-      },
-      {
-        "id": "fr-hb-1796251382-24c6e3269da9",
-        "ts_et": "2026-12-02 17:43:02 ET",
-        "ts_utc": "2026-12-02T22:43:02Z",
-        "category": "HEARTBEAT",
-        "symbols": [],
-        "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 4 admitted \u00b7 55 blocked",
-        "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
       }
     ]
   },
@@ -3705,8 +2981,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:43:34.890155+00:00",
-      "observed_at_et": "2026-12-02 17:43:34 ET",
+      "observed_at": "2026-12-02T22:44:15.480723+00:00",
+      "observed_at_et": "2026-12-02 17:44:15 ET",
       "fill_count": 3,
       "realized_gross": "9.00",
       "realized_net": null,
@@ -3781,8 +3057,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:43:35.090213+00:00",
-      "observed_at_et": "2026-12-02 17:43:35 ET",
+      "observed_at": "2026-12-02T22:44:15.683509+00:00",
+      "observed_at_et": "2026-12-02 17:44:15 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4071,8 +3347,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:43:35.284285+00:00",
-      "observed_at_et": "2026-12-02 17:43:35 ET",
+      "observed_at": "2026-12-02T22:44:15.879478+00:00",
+      "observed_at_et": "2026-12-02 17:44:15 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4305,8 +3581,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:43:35.481549+00:00",
-      "observed_at_et": "2026-12-02 17:43:35 ET",
+      "observed_at": "2026-12-02T22:44:16.078174+00:00",
+      "observed_at_et": "2026-12-02 17:44:16 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4367,8 +3643,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:43:35.748116+00:00",
-      "observed_at_et": "2026-12-02 17:43:35 ET",
+      "observed_at": "2026-12-02T22:44:16.341122+00:00",
+      "observed_at_et": "2026-12-02 17:44:16 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5423,8 +4699,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:43:35.945222+00:00",
-      "observed_at_et": "2026-12-02 17:43:35 ET",
+      "observed_at": "2026-12-02T22:44:16.536853+00:00",
+      "observed_at_et": "2026-12-02 17:44:16 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
