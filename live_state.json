@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796230177.7900233,
-  "generated_at_iso": "2026-12-02T16:49:37.790023+00:00",
-  "generated_at_et": "2026-12-02 11:49:37 ET",
+  "generated_at": 1796230225.8773162,
+  "generated_at_iso": "2026-12-02T16:50:25.877316+00:00",
+  "generated_at_et": "2026-12-02 11:50:25 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796230177.5322895,
-    "observed_at_et": "2026-12-02 11:49:37 ET",
-    "reconciliation_at": 1796230171.5034196,
-    "reconciliation_at_et": "2026-12-02 11:49:31 ET",
-    "heartbeat_age_seconds": 0.6,
-    "reconciliation_age_seconds": 6.7,
+    "observed_at": 1796230224.533222,
+    "observed_at_et": "2026-12-02 11:50:24 ET",
+    "reconciliation_at": 1796230218.259264,
+    "reconciliation_at_et": "2026-12-02 11:50:18 ET",
+    "heartbeat_age_seconds": 1.7,
+    "reconciliation_age_seconds": 8.0,
     "session_window": "REGULAR_SESSION_OPEN",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 56,
       "EXIT": 59,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 43906
+      "RECONCILE": 43913
     },
     "latest_reconcile": {
-      "id": "reconcile-1796230178-3708a6",
-      "timestamp_sec": 1796230178,
-      "time_et": "2026-12-02 11:49:38 ET",
+      "id": "reconcile-1796230225-98f79e",
+      "timestamp_sec": 1796230225,
+      "time_et": "2026-12-02 11:50:25 ET",
       "free_cash": 75466.14,
       "position_value": 1062.0,
       "total_equity": 76528.14,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T16:48:25.731589+00:00",
-    "timestamp_et": "2026-12-02 11:48:25 ET",
-    "observed_at": 1796230105.731589,
+    "timestamp_utc": "2026-12-02T16:50:02.983980+00:00",
+    "timestamp_et": "2026-12-02 11:50:02 ET",
+    "observed_at": 1796230202.98398,
     "gate_phase": "RTH_ACTIVE_ENTRY_AND_RATCHET",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -696,58 +696,19 @@
         "rationale": "Option gain +0.00% <= 0%: eliminate overnight theta & gap risk."
       }
     ],
-    "admitted_count": 4,
+    "admitted_count": 1,
     "admitted_candidates": [
       {
         "lead": "AMGN",
         "symbol": "BMY",
         "lead_chg_pct": 3.85,
         "down_chg_pct": 0.0,
-        "score": 99.0,
+        "score": 100.0,
         "reasons": [
           "Lead AMGN +3.9% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "MODERATE_LEAD_SHOCK (>= 3.0%)",
           "MACRO_REGIME(ACTIVE_2)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.76)"
-        ]
-      },
-      {
-        "lead": "NVDA",
-        "symbol": "AVGO",
-        "lead_chg_pct": -3.35,
-        "down_chg_pct": 0.0,
-        "score": 98.0,
-        "reasons": [
-          "Lead NVDA -3.4% (|chg|>=2.0%, dir=SHORT, sign=+1)",
-          "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "MACRO_REGIME(ACTIVE_2)",
-          "CATALYST_CONFIRMED(TIER_1_WIRE)"
-        ]
-      },
-      {
-        "lead": "AMGN",
-        "symbol": "REGN",
-        "lead_chg_pct": 3.85,
-        "down_chg_pct": 0.0,
-        "score": 87.5,
-        "reasons": [
-          "Lead AMGN +3.9% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "MACRO_REGIME(ACTIVE_2)",
-          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=40%)"
-        ]
-      },
-      {
-        "lead": "TMO",
-        "symbol": "DHR",
-        "lead_chg_pct": 3.01,
-        "down_chg_pct": 0.0,
-        "score": 85.5,
-        "reasons": [
-          "Lead TMO +3.0% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "MACRO_REGIME(ACTIVE_2)",
-          "CATALYST_CONFIRMED(TIER_1_WIRE)"
+          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.71)"
         ]
       }
     ],
@@ -755,51 +716,40 @@
       {
         "lead": "LLY",
         "symbol": "NVO",
-        "lead_chg_pct": 2.94,
+        "lead_chg_pct": 2.76,
         "down_chg_pct": 0.0,
-        "score": 94.0,
+        "score": 97.0,
         "stage": "EXECUTION_GATE_BLOCKED",
         "blockers": [
           "ROOT_ALREADY_HELD"
         ]
       },
       {
-        "lead": "NVDA",
-        "symbol": "LITE",
-        "lead_chg_pct": -3.35,
+        "lead": "AMGN",
+        "symbol": "REGN",
+        "lead_chg_pct": 3.85,
         "down_chg_pct": 0.0,
-        "score": 57.0,
+        "score": 81.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "UNQUALIFIED"
+          "STAGED_REVIEW"
         ]
       },
       {
-        "lead": "NVDA",
-        "symbol": "COHR",
-        "lead_chg_pct": -3.35,
+        "lead": "TMO",
+        "symbol": "DHR",
+        "lead_chg_pct": 2.96,
         "down_chg_pct": 0.0,
-        "score": 57.0,
+        "score": 77.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "NVDA",
-        "symbol": "ANET",
-        "lead_chg_pct": -3.35,
-        "down_chg_pct": 0.0,
-        "score": 57.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
+          "STAGED_REVIEW"
         ]
       },
       {
         "lead": "MP",
         "symbol": "CRML",
-        "lead_chg_pct": 3.67,
+        "lead_chg_pct": 3.87,
         "down_chg_pct": 0.0,
         "score": 53.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -810,7 +760,7 @@
       {
         "lead": "TSM",
         "symbol": "LRCX",
-        "lead_chg_pct": -2.09,
+        "lead_chg_pct": -2.01,
         "down_chg_pct": 0.0,
         "score": 52.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -821,7 +771,7 @@
       {
         "lead": "LLY",
         "symbol": "DXCM",
-        "lead_chg_pct": 2.94,
+        "lead_chg_pct": 2.76,
         "down_chg_pct": 0.0,
         "score": 47.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -830,20 +780,9 @@
         ]
       },
       {
-        "lead": "TMO",
-        "symbol": "A",
-        "lead_chg_pct": 3.01,
-        "down_chg_pct": 0.0,
-        "score": 47.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
         "lead": "CEG",
         "symbol": "CCJ",
-        "lead_chg_pct": 2.78,
+        "lead_chg_pct": 2.94,
         "down_chg_pct": 0.0,
         "score": 43.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -854,7 +793,7 @@
       {
         "lead": "BMY",
         "symbol": "AMGN",
-        "lead_chg_pct": 2.66,
+        "lead_chg_pct": 2.56,
         "down_chg_pct": 0.0,
         "score": 43.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -865,7 +804,7 @@
       {
         "lead": "VST",
         "symbol": "CEG",
-        "lead_chg_pct": 2.32,
+        "lead_chg_pct": 2.41,
         "down_chg_pct": 0.0,
         "score": 43.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -876,7 +815,7 @@
       {
         "lead": "HUM",
         "symbol": "ELV",
-        "lead_chg_pct": 3.67,
+        "lead_chg_pct": 3.79,
         "down_chg_pct": 0.0,
         "score": 43.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -887,7 +826,7 @@
       {
         "lead": "LLY",
         "symbol": "WST",
-        "lead_chg_pct": 2.94,
+        "lead_chg_pct": 2.76,
         "down_chg_pct": 0.0,
         "score": 42.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -896,9 +835,42 @@
         ]
       },
       {
-        "lead": "TSM",
-        "symbol": "CAMT",
-        "lead_chg_pct": -2.09,
+        "lead": "DHR",
+        "symbol": "TMO",
+        "lead_chg_pct": 2.2,
+        "down_chg_pct": 0.0,
+        "score": 42.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "TMO",
+        "symbol": "A",
+        "lead_chg_pct": 2.96,
+        "down_chg_pct": 0.0,
+        "score": 42.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "LLY",
+        "symbol": "MCK",
+        "lead_chg_pct": 2.76,
+        "down_chg_pct": 0.0,
+        "score": 42.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "UNH",
+        "symbol": "CI",
+        "lead_chg_pct": 2.06,
         "down_chg_pct": 0.0,
         "score": 42.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -906,23 +878,13 @@
           "BELOW_930_INTRADAY_OPEN",
           "BELOW_INTRADAY_VWAP"
         ]
-      },
-      {
-        "lead": "DHR",
-        "symbol": "TMO",
-        "lead_chg_pct": 2.21,
-        "down_chg_pct": 0.0,
-        "score": 42.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
       }
     ],
     "blocker_counts": {
-      "UNQUALIFIED": 13,
-      "BELOW_INTRADAY_VWAP": 10,
+      "UNQUALIFIED": 11,
+      "BELOW_INTRADAY_VWAP": 9,
       "BELOW_930_INTRADAY_OPEN": 4,
+      "STAGED_REVIEW": 2,
       "ROOT_ALREADY_HELD": 1
     },
     "app_health": {
@@ -966,7 +928,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 11:49:23 ET",
+    "updated_at_et": "2026-12-02 11:50:05 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -1001,8 +963,8 @@
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 13,
       "hard_vetoed": 35,
-      "recycled_suppressed_total": 1155050,
-      "rejected_pit_total": 16642
+      "recycled_suppressed_total": 1155572,
+      "rejected_pit_total": 16651
     },
     "items": [
       {
@@ -2248,48 +2210,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 11:49:39 ET",
-    "total_events": 447,
+    "updated_at_et": "2026-12-02 11:50:27 ET",
+    "total_events": 449,
     "counts_by_category": {
-      "BLOCKED": 251,
+      "BLOCKED": 252,
       "SEC": 51,
       "HEARTBEAT": 35,
-      "ADMITTED": 97,
+      "ADMITTED": 98,
       "RATCHET": 13
     },
     "entries": [
-      {
-        "id": "fr-blk-222-1796226101",
-        "ts_et": "2026-12-02 10:41:41 ET",
-        "ts_utc": "2026-12-02T15:41:41Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "COHR",
-          "CRML",
-          "CRWD",
-          "DXCM",
-          "ELV",
-          "LITE",
-          "NVO",
-          "PANW"
-        ],
-        "summary": "BLOCKED gate summary: 17 BELOW_INTRADAY_VWAP, 7 BELOW_930_INTRADAY_OPEN, 4 UNQUALIFIED, 3 STAGED_REVIEW, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=96.0, ROOT_ALREADY_HELD); LLY->DXCM (sc=84.0, STAGED_REVIEW); HUM->ELV (sc=79.5, STAGED_REVIEW); MP->CRML (sc=57.0, UNQUALIFIED); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-adm-223-1796226218",
-        "ts_et": "2026-12-02 10:43:38 ET",
-        "ts_utc": "2026-12-02T15:43:38Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "BMY",
-          "DXCM",
-          "MCK"
-        ],
-        "summary": "ADMITTED 4 candidate(s): AVGO, BMY, MCK, DXCM",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | BMY (lead AMGN) score=91.0 [ADMITTED] | MCK (lead LLY) score=90.0 [ADMITTED] | DXCM (lead LLY) score=87.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
       {
         "id": "fr-blk-223-1796226218",
         "ts_et": "2026-12-02 10:43:38 ET",
@@ -2309,7 +2239,7 @@
         "detail": "Examples: LLY->NVO (sc=96.0, ROOT_ALREADY_HELD); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=52.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-165-1796226274",
+        "id": "sec-167-1796226274",
         "ts_et": "2026-12-02 10:44:34 ET",
         "ts_utc": "2026-12-02T15:44:34Z",
         "category": "SEC",
@@ -2505,7 +2435,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); LLY->MCK (sc=81.0, STAGED_REVIEW); HUM->ELV (sc=79.5, STAGED_REVIEW); LLY->DXCM (sc=78.0, STAGED_REVIEW); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-149-1796226595",
+        "id": "sec-151-1796226595",
         "ts_et": "2026-12-02 10:49:55 ET",
         "ts_utc": "2026-12-02T15:49:55Z",
         "category": "SEC",
@@ -2592,7 +2522,7 @@
         "detail": "NVO261218C00041000 (+11.02%, stop=$0.97) -> BANK_50PCT_OPT_CARRY_HOUSE_RUNNER: Option +11.02% (>=8.0%, 16 DTE): bank 5 into cash, trail 4 house-money runner."
       },
       {
-        "id": "sec-146-1796226805",
+        "id": "sec-148-1796226805",
         "ts_et": "2026-12-02 10:53:25 ET",
         "ts_utc": "2026-12-02T15:53:25Z",
         "category": "SEC",
@@ -2836,7 +2766,7 @@
         "detail": "Examples: LLY->NVO (sc=94.0, ROOT_ALREADY_HELD); LLY->MCK (sc=75.0, STAGED_REVIEW); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=57.0, UNQUALIFIED); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-124-1796227314",
+        "id": "cat-126-1796227314",
         "ts_et": "2026-12-02 11:01:54 ET",
         "ts_utc": "2026-12-02T16:01:54Z",
         "category": "BLOCKED",
@@ -2847,7 +2777,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-108-1796227337",
+        "id": "cat-110-1796227337",
         "ts_et": "2026-12-02 11:02:17 ET",
         "ts_utc": "2026-12-02T16:02:17Z",
         "category": "BLOCKED",
@@ -2858,7 +2788,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-109-1796227337",
+        "id": "cat-111-1796227337",
         "ts_et": "2026-12-02 11:02:17 ET",
         "ts_utc": "2026-12-02T16:02:17Z",
         "category": "BLOCKED",
@@ -3245,7 +3175,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); TMO->DHR (sc=84.5, STAGED_REVIEW); MP->CRML (sc=53.0, BELOW_INTRADAY_VWAP); REGN->VRTX (sc=46.0, UNQUALIFIED); BMY->AMGN (sc=43.0, UNQUALIFIED)"
       },
       {
-        "id": "sec-73-1796228219",
+        "id": "sec-75-1796228219",
         "ts_et": "2026-12-02 11:16:59 ET",
         "ts_utc": "2026-12-02T16:16:59Z",
         "category": "SEC",
@@ -3451,7 +3381,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); LLY->DXCM (sc=84.0, STAGED_REVIEW); NVDA->LITE (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=57.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-64-1796228730",
+        "id": "sec-66-1796228730",
         "ts_et": "2026-12-02 11:25:30 ET",
         "ts_utc": "2026-12-02T16:25:30Z",
         "category": "SEC",
@@ -3728,7 +3658,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); TMO->DHR (sc=82.5, STAGED_REVIEW); NVDA->LITE (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=57.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-3-1796229304",
+        "id": "sec-5-1796229304",
         "ts_et": "2026-12-02 11:35:04 ET",
         "ts_utc": "2026-12-02T16:35:04Z",
         "category": "SEC",
@@ -3835,7 +3765,7 @@
         "detail": "Examples: LLY->NVO (sc=93.0, ROOT_ALREADY_HELD); TMO->DHR (sc=82.5, STAGED_REVIEW); NVDA->LITE (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=57.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-2-1796229560",
+        "id": "sec-4-1796229560",
         "ts_et": "2026-12-02 11:39:20 ET",
         "ts_utc": "2026-12-02T16:39:20Z",
         "category": "SEC",
@@ -4105,6 +4035,35 @@
         ],
         "summary": "BLOCKED gate summary: 13 UNQUALIFIED, 10 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
         "detail": "Examples: LLY->NVO (sc=94.0, ROOT_ALREADY_HELD); NVDA->LITE (sc=57.0, UNQUALIFIED); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=57.0, UNQUALIFIED); MP->CRML (sc=53.0, BELOW_INTRADAY_VWAP)"
+      },
+      {
+        "id": "fr-adm-275-1796230202",
+        "ts_et": "2026-12-02 11:50:02 ET",
+        "ts_utc": "2026-12-02T16:50:02Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "BMY"
+        ],
+        "summary": "ADMITTED 1 candidate(s): BMY",
+        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
+      },
+      {
+        "id": "fr-blk-275-1796230202",
+        "ts_et": "2026-12-02 11:50:02 ET",
+        "ts_utc": "2026-12-02T16:50:02Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMGN",
+          "CCJ",
+          "CRML",
+          "DHR",
+          "DXCM",
+          "LRCX",
+          "NVO",
+          "REGN"
+        ],
+        "summary": "BLOCKED gate summary: 11 UNQUALIFIED, 9 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 2 STAGED_REVIEW, 1 ROOT_ALREADY_HELD",
+        "detail": "Examples: LLY->NVO (sc=97.0, ROOT_ALREADY_HELD); AMGN->REGN (sc=81.5, STAGED_REVIEW); TMO->DHR (sc=77.5, STAGED_REVIEW); MP->CRML (sc=53.0, BELOW_INTRADAY_VWAP); TSM->LRCX (sc=52.0, BELOW_930_INTRADAY_OPEN)"
       }
     ]
   },
@@ -4168,8 +4127,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:49:38.474940+00:00",
-      "observed_at_et": "2026-12-02 11:49:38 ET",
+      "observed_at": "2026-12-02T16:50:26.552408+00:00",
+      "observed_at_et": "2026-12-02 11:50:26 ET",
       "fill_count": 1,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -4216,8 +4175,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:49:38.673695+00:00",
-      "observed_at_et": "2026-12-02 11:49:38 ET",
+      "observed_at": "2026-12-02T16:50:26.752322+00:00",
+      "observed_at_et": "2026-12-02 11:50:26 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4506,8 +4465,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:49:38.877923+00:00",
-      "observed_at_et": "2026-12-02 11:49:38 ET",
+      "observed_at": "2026-12-02T16:50:26.977363+00:00",
+      "observed_at_et": "2026-12-02 11:50:26 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4740,8 +4699,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:49:39.073752+00:00",
-      "observed_at_et": "2026-12-02 11:49:39 ET",
+      "observed_at": "2026-12-02T16:50:27.177822+00:00",
+      "observed_at_et": "2026-12-02 11:50:27 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4802,8 +4761,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:49:39.338280+00:00",
-      "observed_at_et": "2026-12-02 11:49:39 ET",
+      "observed_at": "2026-12-02T16:50:27.438050+00:00",
+      "observed_at_et": "2026-12-02 11:50:27 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5858,8 +5817,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:49:39.536261+00:00",
-      "observed_at_et": "2026-12-02 11:49:39 ET",
+      "observed_at": "2026-12-02T16:50:27.638830+00:00",
+      "observed_at_et": "2026-12-02 11:50:27 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
