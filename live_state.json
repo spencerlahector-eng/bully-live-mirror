@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796216622.3243296,
-  "generated_at_iso": "2026-12-02T13:03:42.324330+00:00",
-  "generated_at_et": "2026-12-02 08:03:42 ET",
+  "generated_at": 1796216692.724367,
+  "generated_at_iso": "2026-12-02T13:04:52.724367+00:00",
+  "generated_at_et": "2026-12-02 08:04:52 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-01",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796216621.1886222,
-    "observed_at_et": "2026-12-02 08:03:41 ET",
-    "reconciliation_at": 1796216617.8951135,
-    "reconciliation_at_et": "2026-12-02 08:03:37 ET",
-    "heartbeat_age_seconds": 1.5,
-    "reconciliation_age_seconds": 4.8,
+    "observed_at": 1796216681.0061843,
+    "observed_at_et": "2026-12-02 08:04:41 ET",
+    "reconciliation_at": 1796216678.0998292,
+    "reconciliation_at_et": "2026-12-02 08:04:38 ET",
+    "heartbeat_age_seconds": 12.1,
+    "reconciliation_age_seconds": 15.0,
     "session_window": "PRE_MARKET_SURVEILLANCE",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 56,
       "EXIT": 59,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 42458
+      "RECONCILE": 42462
     },
     "latest_reconcile": {
-      "id": "reconcile-1796216617-31a22e",
-      "timestamp_sec": 1796216617,
-      "time_et": "2026-12-02 08:03:37 ET",
+      "id": "reconcile-1796216678-f837b7",
+      "timestamp_sec": 1796216678,
+      "time_et": "2026-12-02 08:04:38 ET",
       "free_cash": 76528.37,
       "position_value": 0.0,
       "total_equity": 76528.37,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T13:02:35.292773+00:00",
-    "timestamp_et": "2026-12-02 08:02:35 ET",
-    "observed_at": 1796216555.292773,
+    "timestamp_utc": "2026-12-02T13:03:46.027542+00:00",
+    "timestamp_et": "2026-12-02 08:03:46 ET",
+    "observed_at": 1796216626.027542,
     "gate_phase": "PRE_MARKET_SURVEILLANCE",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -682,6 +682,29 @@
     "admitted_candidates": [],
     "blocked_candidates_sample": [
       {
+        "lead": "ZS",
+        "symbol": "PANW",
+        "lead_chg_pct": -2.19,
+        "down_chg_pct": 0.0,
+        "score": 75.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "AMGN",
+        "symbol": "REGN",
+        "lead_chg_pct": 2.14,
+        "down_chg_pct": 0.0,
+        "score": 72.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "STAGED_REVIEW"
+        ]
+      },
+      {
         "lead": "KLAC",
         "symbol": "AMAT",
         "lead_chg_pct": -2.32,
@@ -694,15 +717,14 @@
         ]
       },
       {
-        "lead": "CRWD",
-        "symbol": "FTNT",
-        "lead_chg_pct": -2.14,
+        "lead": "AMGN",
+        "symbol": "BMY",
+        "lead_chg_pct": 2.14,
         "down_chg_pct": 0.0,
-        "score": 63.5,
+        "score": 70.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
+          "STAGED_REVIEW"
         ]
       },
       {
@@ -710,7 +732,31 @@
         "symbol": "STX",
         "lead_chg_pct": -3.6,
         "down_chg_pct": 0.0,
-        "score": 60.0,
+        "score": 70.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "ZS",
+        "symbol": "CRWD",
+        "lead_chg_pct": -2.19,
+        "down_chg_pct": 0.0,
+        "score": 67.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "CRWD",
+        "symbol": "FTNT",
+        "lead_chg_pct": -2.33,
+        "down_chg_pct": 0.0,
+        "score": 63.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_930_INTRADAY_OPEN",
@@ -732,7 +778,7 @@
       {
         "lead": "AMAT",
         "symbol": "KLAC",
-        "lead_chg_pct": -2.77,
+        "lead_chg_pct": -2.85,
         "down_chg_pct": 0.0,
         "score": 57.5,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -744,7 +790,7 @@
       {
         "lead": "COHR",
         "symbol": "FN",
-        "lead_chg_pct": -4.65,
+        "lead_chg_pct": -4.34,
         "down_chg_pct": 0.0,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -755,7 +801,7 @@
       {
         "lead": "COHR",
         "symbol": "LITE",
-        "lead_chg_pct": -4.65,
+        "lead_chg_pct": -4.34,
         "down_chg_pct": 0.0,
         "score": 30.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -777,11 +823,11 @@
         ]
       },
       {
-        "lead": "MU",
-        "symbol": "ONTO",
-        "lead_chg_pct": -3.02,
+        "lead": "VRT",
+        "symbol": "MOD",
+        "lead_chg_pct": -3.03,
         "down_chg_pct": 0.0,
-        "score": 9.0,
+        "score": 5.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_930_INTRADAY_OPEN",
@@ -789,11 +835,11 @@
         ]
       },
       {
-        "lead": "VRT",
-        "symbol": "MOD",
+        "lead": "MU",
+        "symbol": "ONTO",
         "lead_chg_pct": -2.99,
         "down_chg_pct": 0.0,
-        "score": 0.0,
+        "score": 4.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_930_INTRADAY_OPEN",
@@ -802,8 +848,9 @@
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 11,
-      "BELOW_930_INTRADAY_OPEN": 10
+      "BELOW_INTRADAY_VWAP": 14,
+      "BELOW_930_INTRADAY_OPEN": 13,
+      "STAGED_REVIEW": 2
     },
     "app_health": {
       "backend_50425": {
@@ -846,7 +893,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 08:03:41 ET",
+    "updated_at_et": "2026-12-02 08:04:39 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -860,8 +907,8 @@
       },
       "benzinga": {
         "count": 120,
-        "last_received_utc": "2026-12-02T13:03:08.358024+00:00",
-        "last_published_utc": "2026-12-02T13:02:58+00:00"
+        "last_received_utc": "2026-12-02T13:04:01.680004+00:00",
+        "last_published_utc": "2026-12-02T13:03:22+00:00"
       },
       "shockwave_watch": {
         "count": 0,
@@ -877,14 +924,122 @@
     "summary": {
       "total_items": 350,
       "new_ingested_this_call": 0,
-      "recycled_suppressed_this_call": 2,
+      "recycled_suppressed_this_call": 3,
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 12,
       "hard_vetoed": 25,
-      "recycled_suppressed_total": 1056705,
-      "rejected_pit_total": 15675
+      "recycled_suppressed_total": 1056951,
+      "rejected_pit_total": 15678
     },
     "items": [
+      {
+        "id": "ext-benzinga-9137316beb",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "ABN",
+        "headline": "Baader Raises Earnings Estimates for ABN AMRO Bank",
+        "body_text": "Analyst Sylvain Perret of Baader raised earnings-per-share estimates for ABN AMRO for 2026, 2027, and 2028, citing strong third-quarter performance and improved outlooks for net interest income.",
+        "evidence_sha256": "c8c17e27825a44ce3b90b12cfa795b725f93119408d0fdfe89af1e2045b7c462",
+        "url": "https://www.moomoo.com/hans/news/post/1006428004/global-equities-roundup-market-talk",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T13:03:22+00:00",
+        "received_at_utc": "2026-12-02T13:04:01.680004+00:00",
+        "fingerprint": "fb9b0883e911be61",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": null,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-3b0b1413b1",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "RWE",
+        "headline": "Shell Signs 15-Year Power Purchase Agreements with RWE-KKR Joint Venture",
+        "body_text": "Shell has entered into 15-year power purchase agreements to source electricity from UK wind farms operated by a joint venture between RWE and KKR.",
+        "evidence_sha256": "1146be295f9746985fab47935565fcc86efb6002fcc6d2fd126e875fad7abde1",
+        "url": "https://ch.marketscreener.com/boerse-nachrichten/shell-schliesst-15-jaehrige-stromabnahmevertraege-fuer-britische-windparks-des-rwe-kkr-joint-ventures-ab-ce7851dcda8df02d",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T13:03:08+00:00",
+        "received_at_utc": "2026-12-02T13:04:01.680004+00:00",
+        "fingerprint": "26d73ef78ee7f4bc",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": null,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-3177145b04",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "KOG",
+        "headline": "Thomas Ler\u00f8y to Depart Kongsberg Gruppen for CEO Role at Colt CZ",
+        "body_text": "Thomas Ler\u00f8y, a senior executive at Kongsberg Gruppen, has been appointed as the new CEO and Chairman of Colt CZ, effective February 1, 2027.",
+        "evidence_sha256": "ca27c554c7a2ac91b92e222448c667e389b0e25d010dc4cd2ca487881760e0b2",
+        "url": "https://ch.marketscreener.com/boerse-nachrichten/colt-cz-ernennt-neuen-ceo-ce7851dcda81fe25",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T13:03:07+00:00",
+        "received_at_utc": "2026-12-02T13:04:01.680004+00:00",
+        "fingerprint": "7a16923490c3d7fb",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": null,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-5bf6b80c90",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "TM",
+        "headline": "Morningstar Upgrades Toyota Motor to Buy Rating",
+        "body_text": "Morningstar has upgraded Toyota Motor Corporation from a hold to a buy rating, maintaining a price target of 4,000 yen.",
+        "evidence_sha256": "b3409f66796953db9883b2f4ae2acc341d630db7feb3e2367544a94f425a1a55",
+        "url": "https://www.moomoo.com/stock/TM-US?chain_id=Name1K9-3FXPhg.1lgvuhg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FATEN-US%22%7D",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T13:03:04+00:00",
+        "received_at_utc": "2026-12-02T13:04:01.680004+00:00",
+        "fingerprint": "659c647881702449",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.7964,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
       {
         "id": "ext-benzinga-9f4e7f37e1",
         "channel": "benzinga",
@@ -1041,114 +1196,6 @@
         "is_hard_veto": false,
         "hard_veto_flags": [],
         "ibkr_fee_rate_pct": null,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-6a10c2bd01",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "TEG",
-        "headline": "Goldman Sachs Adjusts Price Target for TAG Immobilien",
-        "body_text": "Goldman Sachs has lowered its price target for TAG Immobilien AG from 14.00 Euro to 13.90 Euro while maintaining a 'Buy' rating.",
-        "evidence_sha256": "581a35b5b2b946206227b4a5c8ba35704f4191ccb27850142e4024cb9c0f4822",
-        "url": "https://www.finanzen.ch/analyse/tag-immobilien-buy-1123961",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T13:02:34+00:00",
-        "received_at_utc": "2026-12-02T13:03:08.358024+00:00",
-        "fingerprint": "8abe9ecc8c2b47e9",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": null,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-7582f25b4c",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "AKRBP",
-        "headline": "Arctic Securities Adds Aker BP to Model Portfolio",
-        "body_text": "Arctic Securities has included Aker BP in its model portfolio, according to a report from Finwire.",
-        "evidence_sha256": "b09b93b70b31f47e325c03acd3eb81a6fe09a1bcf380da05918a4c2252812c08",
-        "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F16_0b66aeb8-2750-4106-8e6f-55c4c6642703",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T13:02:33+00:00",
-        "received_at_utc": "2026-12-02T13:03:08.358024+00:00",
-        "fingerprint": "6234e998242f04bb",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": null,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-1486f3b2b0",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "SHB.A",
-        "headline": "Handelsbanken Fonder Reduces Holding in Mips",
-        "body_text": "Handelsbanken Fonder has reported a reduction in its ownership stake in Mips, falling below the 5% threshold.",
-        "evidence_sha256": "f70aee784d7ee9f6b6cb817e639a34d87de9492b876280abf7fe6aa23474b6b4",
-        "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F16_1e19cf6d-8ec1-4f2c-947d-b5cbc1d5c944",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T13:02:28+00:00",
-        "received_at_utc": "2026-12-02T13:03:08.358024+00:00",
-        "fingerprint": "63d3a7a218a2088d",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": null,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-ab0f37e027",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "NVO",
-        "headline": "Espervita Therapeutics Collaborates with Novo Nordisk on EVT0185 Development",
-        "body_text": "Espervita Therapeutics has announced a collaboration with Novo Nordisk to advance the development of EVT0185, a therapeutic candidate targeting MASH and liver fibrosis.",
-        "evidence_sha256": "a74221bfc08021801fed010b18f5f27078499eb7d3e3748405221b31eea6ce38",
-        "url": "https://www.moomoo.com/stock/NVO-US?chain_id=Name1K9-3FXPhg.1lgvuhg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FGH-US%2Fcommunity%22%7D",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T13:02:27+00:00",
-        "received_at_utc": "2026-12-02T13:03:08.358024+00:00",
-        "fingerprint": "0fa88b9af31b54d6",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.2891,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -2121,34 +2168,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 08:03:44 ET",
-    "total_events": 124,
+    "updated_at_et": "2026-12-02 08:04:54 ET",
+    "total_events": 125,
     "counts_by_category": {
-      "BLOCKED": 75,
+      "BLOCKED": 76,
       "SEC": 26,
       "HEARTBEAT": 23
     },
     "entries": [
       {
-        "id": "fr-blk-2-1796209368",
-        "ts_et": "2026-12-02 06:02:48 ET",
-        "ts_utc": "2026-12-02T11:02:48Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AVGO",
-          "CRWD",
-          "FN",
-          "FTNT",
-          "KLAC",
-          "PANW",
-          "PWR",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 31 BELOW_INTRADAY_VWAP, 21 BELOW_930_INTRADAY_OPEN, 1 UNQUALIFIED",
-        "detail": "Examples: PANW->CRWD (sc=71.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->AVGO (sc=69.0, BELOW_INTRADAY_VWAP); ETN->PWR (sc=67.5, BELOW_INTRADAY_VWAP); COHR->FN (sc=64.0, BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=62.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-238-1796209381",
+        "id": "sec-239-1796209381",
         "ts_et": "2026-12-02 06:03:01 ET",
         "ts_utc": "2026-12-02T11:03:01Z",
         "category": "SEC",
@@ -2159,7 +2188,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.01,5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2087361/000121390026125666/0001213900-26-125666-index.htm"
       },
       {
-        "id": "sec-237-1796209433",
+        "id": "sec-238-1796209433",
         "ts_et": "2026-12-02 06:03:53 ET",
         "ts_utc": "2026-12-02T11:03:53Z",
         "category": "SEC",
@@ -2305,7 +2334,7 @@
         "detail": "Examples: NVDA->AVGO (sc=69.0, BELOW_INTRADAY_VWAP); STX->WDC (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); COHR->FN (sc=64.0, BELOW_INTRADAY_VWAP); CRWD->PANW (sc=61.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->CRWD (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-232-1796210040",
+        "id": "sec-233-1796210040",
         "ts_et": "2026-12-02 06:14:00 ET",
         "ts_utc": "2026-12-02T11:14:00Z",
         "category": "SEC",
@@ -2514,7 +2543,7 @@
         "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
       },
       {
-        "id": "sec-213-1796211012",
+        "id": "sec-214-1796211012",
         "ts_et": "2026-12-02 06:30:12 ET",
         "ts_utc": "2026-12-02T11:30:12Z",
         "category": "SEC",
@@ -2651,7 +2680,7 @@
         "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
       },
       {
-        "id": "sec-200-1796211582",
+        "id": "sec-201-1796211582",
         "ts_et": "2026-12-02 06:39:42 ET",
         "ts_utc": "2026-12-02T11:39:42Z",
         "category": "SEC",
@@ -2824,7 +2853,7 @@
         "detail": "Examples: KLAC->AMAT (sc=71.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->CRWD (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRWD->PANW (sc=61.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRWD->FTNT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); VRT->MOD (sc=55.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-194-1796212539",
+        "id": "sec-195-1796212539",
         "ts_et": "2026-12-02 06:55:39 ET",
         "ts_utc": "2026-12-02T11:55:39Z",
         "category": "SEC",
@@ -2835,7 +2864,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/832988/000083298826000290/0000832988-26-000290-index.htm"
       },
       {
-        "id": "sec-193-1796212543",
+        "id": "sec-194-1796212543",
         "ts_et": "2026-12-02 06:55:43 ET",
         "ts_utc": "2026-12-02T11:55:43Z",
         "category": "SEC",
@@ -2909,7 +2938,7 @@
         "detail": "Examples: KLAC->AMAT (sc=71.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRWD->PANW (sc=61.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->CAMT (sc=58.5, BELOW_INTRADAY_VWAP); CRWD->FTNT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); VRT->MOD (sc=55.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-191-1796212824",
+        "id": "sec-192-1796212824",
         "ts_et": "2026-12-02 07:00:24 ET",
         "ts_utc": "2026-12-02T12:00:24Z",
         "category": "SEC",
@@ -2938,7 +2967,7 @@
         "detail": "Examples: NVDA->AVGO (sc=83.0, BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=71.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->ANET (sc=64.5, BELOW_INTRADAY_VWAP); ZS->PANW (sc=61.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->CAMT (sc=58.5, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-186-1796212892",
+        "id": "sec-187-1796212892",
         "ts_et": "2026-12-02 07:01:32 ET",
         "ts_utc": "2026-12-02T12:01:32Z",
         "category": "SEC",
@@ -2949,7 +2978,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/0000851205-26-000092-index.htm"
       },
       {
-        "id": "sec-185-1796212914",
+        "id": "sec-186-1796212914",
         "ts_et": "2026-12-02 07:01:54 ET",
         "ts_utc": "2026-12-02T12:01:54Z",
         "category": "SEC",
@@ -2996,7 +3025,7 @@
         "detail": "Examples: NVDA->AVGO (sc=79.0, BELOW_INTRADAY_VWAP); ZS->CRWD (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->PANW (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->ANET (sc=60.5, BELOW_INTRADAY_VWAP); VRT->MOD (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-184-1796213088",
+        "id": "sec-185-1796213088",
         "ts_et": "2026-12-02 07:04:48 ET",
         "ts_utc": "2026-12-02T12:04:48Z",
         "category": "SEC",
@@ -3160,7 +3189,7 @@
         "detail": "Examples: ZS->PANW (sc=77.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=75.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); STX->WDC (sc=72.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->CRWD (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->CAMT (sc=62.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-176-1796213737",
+        "id": "sec-177-1796213737",
         "ts_et": "2026-12-02 07:15:37 ET",
         "ts_utc": "2026-12-02T12:15:37Z",
         "category": "SEC",
@@ -3216,7 +3245,7 @@
         "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
       },
       {
-        "id": "sec-168-1796213972",
+        "id": "sec-169-1796213972",
         "ts_et": "2026-12-02 07:19:32 ET",
         "ts_utc": "2026-12-02T12:19:32Z",
         "category": "SEC",
@@ -3353,7 +3382,7 @@
         "detail": "Examples: ZS->CRWD (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->PANW (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=61.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRWD->FTNT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); VRT->MOD (sc=55.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-153-1796214536",
+        "id": "sec-154-1796214536",
         "ts_et": "2026-12-02 07:28:56 ET",
         "ts_utc": "2026-12-02T12:28:56Z",
         "category": "SEC",
@@ -3382,7 +3411,7 @@
         "detail": "Examples: ZS->CRWD (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->PANW (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRWD->FTNT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); VRT->MOD (sc=55.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-150-1796214605",
+        "id": "sec-151-1796214605",
         "ts_et": "2026-12-02 07:30:05 ET",
         "ts_utc": "2026-12-02T12:30:05Z",
         "category": "SEC",
@@ -3447,7 +3476,7 @@
         "detail": "Examples: ZS->PANW (sc=81.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); STX->WDC (sc=72.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->CRWD (sc=67.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->CAMT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRWD->FTNT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-125-1796214795",
+        "id": "cat-130-1796214795",
         "ts_et": "2026-12-02 07:33:15 ET",
         "ts_utc": "2026-12-02T12:33:15Z",
         "category": "BLOCKED",
@@ -3485,7 +3514,7 @@
         "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
       },
       {
-        "id": "sec-114-1796214936",
+        "id": "sec-119-1796214936",
         "ts_et": "2026-12-02 07:35:36 ET",
         "ts_utc": "2026-12-02T12:35:36Z",
         "category": "SEC",
@@ -3640,7 +3669,7 @@
         "detail": "Examples: KLAC->AMAT (sc=65.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->CAMT (sc=57.5, BELOW_INTRADAY_VWAP); CRWD->FTNT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); VRT->MOD (sc=55.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-108-1796215642",
+        "id": "sec-113-1796215642",
         "ts_et": "2026-12-02 07:47:22 ET",
         "ts_utc": "2026-12-02T12:47:22Z",
         "category": "SEC",
@@ -3696,7 +3725,7 @@
         "detail": "Examples: WDC->STX (sc=81.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=63.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NEM->AEM (sc=61.5, UNQUALIFIED); KLAC->CAMT (sc=57.5, BELOW_INTRADAY_VWAP); CRWD->FTNT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-106-1796215887",
+        "id": "sec-111-1796215887",
         "ts_et": "2026-12-02 07:51:27 ET",
         "ts_utc": "2026-12-02T12:51:27Z",
         "category": "SEC",
@@ -3806,7 +3835,7 @@
         "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
       },
       {
-        "id": "sec-96-1796216417",
+        "id": "sec-100-1796216417",
         "ts_et": "2026-12-02 08:00:17 ET",
         "ts_utc": "2026-12-02T13:00:17Z",
         "category": "SEC",
@@ -3817,7 +3846,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,2.01,3.02,3.03,5.01,5.02] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1621672/000143774926038615/0001437749-26-038615-index.htm"
       },
       {
-        "id": "sec-97-1796216417",
+        "id": "sec-101-1796216417",
         "ts_et": "2026-12-02 08:00:17 ET",
         "ts_utc": "2026-12-02T13:00:17Z",
         "category": "SEC",
@@ -3828,7 +3857,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/27996/000002799626000141/0000027996-26-000141-index.htm"
       },
       {
-        "id": "sec-94-1796216423",
+        "id": "sec-98-1796216423",
         "ts_et": "2026-12-02 08:00:23 ET",
         "ts_utc": "2026-12-02T13:00:23Z",
         "category": "SEC",
@@ -3839,7 +3868,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2010788/000149315226054910/0001493152-26-054910-index.htm"
       },
       {
-        "id": "sec-95-1796216423",
+        "id": "sec-99-1796216423",
         "ts_et": "2026-12-02 08:00:23 ET",
         "ts_utc": "2026-12-02T13:00:23Z",
         "category": "SEC",
@@ -3850,7 +3879,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,3.02,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/788611/000149315226054912/0001493152-26-054912-index.htm"
       },
       {
-        "id": "sec-92-1796216430",
+        "id": "sec-96-1796216430",
         "ts_et": "2026-12-02 08:00:30 ET",
         "ts_utc": "2026-12-02T13:00:30Z",
         "category": "SEC",
@@ -3861,7 +3890,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/101594/000143774926038616/0001437749-26-038616-index.htm"
       },
       {
-        "id": "sec-91-1796216434",
+        "id": "sec-95-1796216434",
         "ts_et": "2026-12-02 08:00:34 ET",
         "ts_utc": "2026-12-02T13:00:34Z",
         "category": "SEC",
@@ -3906,6 +3935,24 @@
         ],
         "summary": "BLOCKED gate summary: 11 BELOW_INTRADAY_VWAP, 10 BELOW_930_INTRADAY_OPEN",
         "detail": "Examples: KLAC->AMAT (sc=71.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRWD->FTNT (sc=63.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); WDC->STX (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->CAMT (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=57.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
+      },
+      {
+        "id": "fr-blk-97-1796216626",
+        "ts_et": "2026-12-02 08:03:46 ET",
+        "ts_utc": "2026-12-02T13:03:46Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "BMY",
+          "CAMT",
+          "CRWD",
+          "FTNT",
+          "PANW",
+          "REGN",
+          "STX"
+        ],
+        "summary": "BLOCKED gate summary: 14 BELOW_INTRADAY_VWAP, 13 BELOW_930_INTRADAY_OPEN, 2 STAGED_REVIEW",
+        "detail": "Examples: ZS->PANW (sc=75.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); AMGN->REGN (sc=72.5, STAGED_REVIEW); KLAC->AMAT (sc=71.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); AMGN->BMY (sc=70.0, STAGED_REVIEW); WDC->STX (sc=70.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -3950,8 +3997,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T13:03:42.969048+00:00",
-      "observed_at_et": "2026-12-02 08:03:42 ET",
+      "observed_at": "2026-12-02T13:04:53.383552+00:00",
+      "observed_at_et": "2026-12-02 08:04:53 ET",
       "fill_count": 0,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -3967,8 +4014,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T13:03:43.166028+00:00",
-      "observed_at_et": "2026-12-02 08:03:43 ET",
+      "observed_at": "2026-12-02T13:04:53.580216+00:00",
+      "observed_at_et": "2026-12-02 08:04:53 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4257,8 +4304,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T13:03:43.363312+00:00",
-      "observed_at_et": "2026-12-02 08:03:43 ET",
+      "observed_at": "2026-12-02T13:04:53.774830+00:00",
+      "observed_at_et": "2026-12-02 08:04:53 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4491,8 +4538,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T13:03:43.561295+00:00",
-      "observed_at_et": "2026-12-02 08:03:43 ET",
+      "observed_at": "2026-12-02T13:04:53.971132+00:00",
+      "observed_at_et": "2026-12-02 08:04:53 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4553,8 +4600,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T13:03:43.823964+00:00",
-      "observed_at_et": "2026-12-02 08:03:43 ET",
+      "observed_at": "2026-12-02T13:04:54.229751+00:00",
+      "observed_at_et": "2026-12-02 08:04:54 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5609,8 +5656,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T13:03:44.028352+00:00",
-      "observed_at_et": "2026-12-02 08:03:44 ET",
+      "observed_at": "2026-12-02T13:04:54.431261+00:00",
+      "observed_at_et": "2026-12-02 08:04:54 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
