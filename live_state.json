@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796241738.4184725,
-  "generated_at_iso": "2026-12-02T20:02:18.418473+00:00",
-  "generated_at_et": "2026-12-02 15:02:18 ET",
+  "generated_at": 1796241848.8335485,
+  "generated_at_iso": "2026-12-02T20:04:08.833549+00:00",
+  "generated_at_et": "2026-12-02 15:04:08 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796241738.28374,
-    "observed_at_et": "2026-12-02 15:02:18 ET",
-    "reconciliation_at": 1796241732.7582037,
-    "reconciliation_at_et": "2026-12-02 15:02:12 ET",
-    "heartbeat_age_seconds": 0.5,
-    "reconciliation_age_seconds": 6.1,
+    "observed_at": 1796241847.9025247,
+    "observed_at_et": "2026-12-02 15:04:07 ET",
+    "reconciliation_at": 1796241844.4194248,
+    "reconciliation_at_et": "2026-12-02 15:04:04 ET",
+    "heartbeat_age_seconds": 1.3,
+    "reconciliation_age_seconds": 4.8,
     "session_window": "REGULAR_SESSION_OPEN",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 56,
       "EXIT": 59,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 45754
+      "RECONCILE": 45776
     },
     "latest_reconcile": {
-      "id": "reconcile-1796241732-68a2fe",
-      "timestamp_sec": 1796241732,
-      "time_et": "2026-12-02 15:02:12 ET",
+      "id": "reconcile-1796241844-1b96a9",
+      "timestamp_sec": 1796241844,
+      "time_et": "2026-12-02 15:04:04 ET",
       "free_cash": 75466.14,
       "position_value": 1071.0,
       "total_equity": 76537.14,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T20:01:56.584861+00:00",
-    "timestamp_et": "2026-12-02 15:01:56 ET",
-    "observed_at": 1796241716.584861,
+    "timestamp_utc": "2026-12-02T20:03:08.229307+00:00",
+    "timestamp_et": "2026-12-02 15:03:08 ET",
+    "observed_at": 1796241788.229307,
     "gate_phase": "RTH_ACTIVE_ENTRY_AND_RATCHET",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -696,19 +696,19 @@
         "rationale": "Option +0.85% below +8.0% overnight cushion threshold: bank 100% profit today."
       }
     ],
-    "admitted_count": 2,
+    "admitted_count": 3,
     "admitted_candidates": [
       {
         "lead": "HUM",
         "symbol": "ELV",
-        "lead_chg_pct": 6.23,
+        "lead_chg_pct": 6.31,
         "down_chg_pct": 0.0,
         "score": 100.0,
         "reasons": [
-          "Lead HUM +6.2% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "Lead HUM +6.3% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
           "CATALYST_CONFIRMED(TIER_1_WIRE)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.57)"
+          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.55)"
         ]
       },
       {
@@ -716,12 +716,25 @@
         "symbol": "EME",
         "lead_chg_pct": 4.58,
         "down_chg_pct": 0.0,
-        "score": 97.0,
+        "score": 94.0,
         "reasons": [
           "Lead PWR +4.6% (|chg|>=2.0%, dir=LONG, sign=+1)",
           "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.74)",
+          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.71)",
           "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=46%)"
+        ]
+      },
+      {
+        "lead": "AMGN",
+        "symbol": "BMY",
+        "lead_chg_pct": 3.6,
+        "down_chg_pct": 0.0,
+        "score": 88.0,
+        "reasons": [
+          "Lead AMGN +3.6% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "MODERATE_LEAD_SHOCK (>= 3.0%)",
+          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=54%)",
+          "V7_HEAVY_ASK_WALL_PENALTY(-6.0)"
         ]
       }
     ],
@@ -729,9 +742,9 @@
       {
         "lead": "LLY",
         "symbol": "NVO",
-        "lead_chg_pct": 2.43,
+        "lead_chg_pct": 2.41,
         "down_chg_pct": 0.0,
-        "score": 91.0,
+        "score": 88.0,
         "stage": "EXECUTION_GATE_BLOCKED",
         "blockers": [
           "ROOT_ALREADY_HELD"
@@ -740,7 +753,7 @@
       {
         "lead": "TMO",
         "symbol": "DHR",
-        "lead_chg_pct": 4.18,
+        "lead_chg_pct": 4.17,
         "down_chg_pct": 0.0,
         "score": 82.5,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -751,7 +764,7 @@
       {
         "lead": "CEG",
         "symbol": "CCJ",
-        "lead_chg_pct": 3.23,
+        "lead_chg_pct": 3.21,
         "down_chg_pct": 0.0,
         "score": 54.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -760,9 +773,9 @@
         ]
       },
       {
-        "lead": "VRTX",
+        "lead": "AMGN",
         "symbol": "REGN",
-        "lead_chg_pct": 3.02,
+        "lead_chg_pct": 3.6,
         "down_chg_pct": 0.0,
         "score": 53.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -773,7 +786,7 @@
       {
         "lead": "MP",
         "symbol": "CRML",
-        "lead_chg_pct": 4.17,
+        "lead_chg_pct": 4.13,
         "down_chg_pct": 0.0,
         "score": 50.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -782,11 +795,23 @@
         ]
       },
       {
-        "lead": "AMGN",
-        "symbol": "BMY",
-        "lead_chg_pct": 3.6,
+        "lead": "UNH",
+        "symbol": "CI",
+        "lead_chg_pct": 2.61,
         "down_chg_pct": 0.0,
-        "score": 50.0,
+        "score": 48.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "UNH",
+        "symbol": "HUM",
+        "lead_chg_pct": 2.61,
+        "down_chg_pct": 0.0,
+        "score": 48.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
@@ -795,7 +820,7 @@
       {
         "lead": "TMO",
         "symbol": "A",
-        "lead_chg_pct": 4.18,
+        "lead_chg_pct": 4.17,
         "down_chg_pct": 0.0,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -806,7 +831,7 @@
       {
         "lead": "ROST",
         "symbol": "TJX",
-        "lead_chg_pct": -2.17,
+        "lead_chg_pct": -2.26,
         "down_chg_pct": 0.0,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -817,7 +842,7 @@
       {
         "lead": "WDC",
         "symbol": "STX",
-        "lead_chg_pct": -2.51,
+        "lead_chg_pct": -2.46,
         "down_chg_pct": 0.0,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -828,7 +853,7 @@
       {
         "lead": "IBM",
         "symbol": "NOW",
-        "lead_chg_pct": 2.84,
+        "lead_chg_pct": 2.87,
         "down_chg_pct": 0.0,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -848,20 +873,9 @@
         ]
       },
       {
-        "lead": "UNH",
-        "symbol": "HUM",
-        "lead_chg_pct": 2.56,
-        "down_chg_pct": 0.0,
-        "score": 44.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
         "lead": "LLY",
         "symbol": "WST",
-        "lead_chg_pct": 2.43,
+        "lead_chg_pct": 2.41,
         "down_chg_pct": 0.0,
         "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -871,31 +885,31 @@
         ]
       },
       {
-        "lead": "NOC",
-        "symbol": "AVAV",
-        "lead_chg_pct": 2.0,
-        "down_chg_pct": 0.0,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
         "lead": "LLY",
         "symbol": "DXCM",
-        "lead_chg_pct": 2.43,
+        "lead_chg_pct": 2.41,
         "down_chg_pct": 0.0,
         "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_INTRADAY_VWAP"
         ]
+      },
+      {
+        "lead": "BMY",
+        "symbol": "AMGN",
+        "lead_chg_pct": 2.25,
+        "down_chg_pct": 0.0,
+        "score": 40.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
       }
     ],
     "blocker_counts": {
-      "UNQUALIFIED": 15,
-      "BELOW_INTRADAY_VWAP": 8,
+      "UNQUALIFIED": 12,
+      "BELOW_INTRADAY_VWAP": 7,
       "BELOW_930_INTRADAY_OPEN": 5,
       "ROOT_ALREADY_HELD": 1,
       "STAGED_REVIEW": 1
@@ -941,11 +955,11 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 15:02:05 ET",
+    "updated_at_et": "2026-12-02 15:03:57 ET",
     "channels": {
       "yahoo": {
         "count": 130,
-        "last_received_utc": "2026-12-02T20:01:58.383594+00:00",
+        "last_received_utc": "2026-12-02T20:02:33.678735+00:00",
         "last_published_utc": "2026-12-02T19:55:43+00:00"
       },
       "chatgpt": {
@@ -955,8 +969,8 @@
       },
       "benzinga": {
         "count": 120,
-        "last_received_utc": "2026-12-02T20:02:01.469609+00:00",
-        "last_published_utc": "2026-12-02T20:01:50+00:00"
+        "last_received_utc": "2026-12-02T20:03:03.057683+00:00",
+        "last_published_utc": "2026-12-02T20:02:07+00:00"
       },
       "shockwave_watch": {
         "count": 0,
@@ -971,15 +985,69 @@
     },
     "summary": {
       "total_items": 350,
-      "new_ingested_this_call": 22,
+      "new_ingested_this_call": 23,
       "recycled_suppressed_this_call": 44,
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 20,
       "hard_vetoed": 30,
-      "recycled_suppressed_total": 1256261,
-      "rejected_pit_total": 18030
+      "recycled_suppressed_total": 1257122,
+      "rejected_pit_total": 18039
     },
     "items": [
+      {
+        "id": "ext-benzinga-d1ea68459d",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "AMZN",
+        "headline": "Amazon Implements Workforce Reductions",
+        "body_text": "Amazon has confirmed a new round of job cuts affecting hundreds of employees across various units, including books, Kindle, Amazon Business, and human resources.",
+        "evidence_sha256": "1241b82d495d55fa135635ec8b86db97dcf89e3ca9c5f879f9d56da137ea5c7f",
+        "url": "https://www.manilatimes.net/2026/12/03/business/foreign-business/amazon-cuts-more-jobs-as-it-hosts-weeklong-show/2482325",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T20:02:07+00:00",
+        "received_at_utc": "2026-12-02T20:03:03.057683+00:00",
+        "fingerprint": "415059b3b1df1fb0",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.25,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-fef63b8808",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "AMZN",
+        "headline": "Amazon Web Services and OpenAI Expand Strategic Partnership",
+        "body_text": "Amazon Web Services and OpenAI have expanded their partnership to enhance cyber defense capabilities and support AI deployment.",
+        "evidence_sha256": "e9ef1b5a4666219276078ffa0b356642853d841a33300a53944d8d0dc558d9ca",
+        "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T20:02:07+00:00",
+        "received_at_utc": "2026-12-02T20:03:03.057683+00:00",
+        "fingerprint": "90cabdf363e40ca4",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.25,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
       {
         "id": "ext-benzinga-3ae0a19cb0",
         "channel": "benzinga",
@@ -1182,60 +1250,6 @@
         "published_at_utc": "2026-12-02T20:01:26+00:00",
         "received_at_utc": "2026-12-02T20:02:01.469609+00:00",
         "fingerprint": "06d04ce7628f5c3b",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.2782,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-c4f190d42a",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "MSFT",
-        "headline": "Lunit FMS Now Available on Microsoft Marketplace",
-        "body_text": "Healthcare organizations can now access Lunit's AI-powered radiology foundation models through the Microsoft Marketplace.",
-        "evidence_sha256": "90f9fcb198135723d5dc5288781bf5c2d8ac80e05811be2e9dfc5be79620ccd2",
-        "url": "https://en.prnasia.com/releases/global/lunit-fms-now-available-in-the-microsoft-marketplace-558987.shtml",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T20:01:24+00:00",
-        "received_at_utc": "2026-12-02T20:02:01.469609+00:00",
-        "fingerprint": "218009d5a9e5842f",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.25,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-d35336bbbf",
-        "channel": "benzinga",
-        "source": "ALPACA_FISCAL.AI",
-        "symbol": "NVDA",
-        "headline": "ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety",
-        "body_text": "ALICE has released seven new evaluation datasets as part of the open Model Risk Bench, developed in collaboration with NVIDIA and partners.",
-        "evidence_sha256": "03b08165054817d15c7f76f90a3137a081e683667d693c11dc4b8e279fd972f2",
-        "url": "https://www.globenewswire.com/news-release/2026/12/02/3413857/0/en/alice-collaborates-with-nvidia-to-release-seven-open-evaluation-datasets-for-frontier-safety.html",
-        "publisher": "Benzinga (fiscal.ai)",
-        "published_at_utc": "2026-12-02T20:01:21+00:00",
-        "received_at_utc": "2026-12-02T20:02:01.469609+00:00",
-        "fingerprint": "c2e1f3ad0184919d",
         "form_hint": "OTHER",
         "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
         "catalyst_score": 15.0,
@@ -2219,47 +2233,17 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 15:02:20 ET",
-    "total_events": 726,
+    "updated_at_et": "2026-12-02 15:04:10 ET",
+    "total_events": 728,
     "counts_by_category": {
-      "BLOCKED": 386,
+      "BLOCKED": 387,
       "SEC": 55,
       "HEARTBEAT": 41,
-      "ADMITTED": 220,
+      "ADMITTED": 221,
       "RATCHET": 16,
       "SHOCKWAVE": 8
     },
     "entries": [
-      {
-        "id": "fr-blk-364-1796237019",
-        "ts_et": "2026-12-02 13:43:39 ET",
-        "ts_utc": "2026-12-02T18:43:39Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "BMY",
-          "CCJ",
-          "CRML",
-          "DHR",
-          "NOW",
-          "REGN",
-          "VRTX"
-        ],
-        "summary": "BLOCKED gate summary: 8 BELOW_INTRADAY_VWAP, 8 UNQUALIFIED, 3 BELOW_930_INTRADAY_OPEN, 1 STAGED_REVIEW",
-        "detail": "Examples: TMO->DHR (sc=82.5, BELOW_INTRADAY_VWAP); MP->CRML (sc=54.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=45.0, UNQUALIFIED); TMO->A (sc=45.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-365-1796237086",
-        "ts_et": "2026-12-02 13:44:46 ET",
-        "ts_utc": "2026-12-02T18:44:46Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "ELV",
-          "EME"
-        ],
-        "summary": "ADMITTED 2 candidate(s): EME, ELV",
-        "detail": "EME (lead PWR) score=94.0 [ADMITTED] | ELV (lead HUM) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
       {
         "id": "fr-blk-365-1796237086",
         "ts_et": "2026-12-02 13:44:46 ET",
@@ -2638,7 +2622,7 @@
         "detail": "Examples: MP->CRML (sc=54.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=49.0, UNQUALIFIED); LLY->NVO (sc=45.0, BELOW_INTRADAY_VWAP); TMO->A (sc=45.0, UNQUALIFIED)"
       },
       {
-        "id": "cat-153-1796238085",
+        "id": "cat-157-1796238085",
         "ts_et": "2026-12-02 14:01:25 ET",
         "ts_utc": "2026-12-02T19:01:25Z",
         "category": "BLOCKED",
@@ -2649,7 +2633,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-128-1796238100",
+        "id": "cat-132-1796238100",
         "ts_et": "2026-12-02 14:01:40 ET",
         "ts_utc": "2026-12-02T19:01:40Z",
         "category": "BLOCKED",
@@ -2660,7 +2644,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-119-1796238106",
+        "id": "cat-123-1796238106",
         "ts_et": "2026-12-02 14:01:46 ET",
         "ts_utc": "2026-12-02T19:01:46Z",
         "category": "BLOCKED",
@@ -2671,29 +2655,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-100-1796238113",
-        "ts_et": "2026-12-02 14:01:53 ET",
-        "ts_utc": "2026-12-02T19:01:53Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AES"
-        ],
-        "summary": "HARD_VETO [BENZINGA] AES: The AES Corporation Completes Take-Private Acquisition by Consortium Led by Global Infrastructure Partners and",
-        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
-      },
-      {
-        "id": "cat-101-1796238113",
-        "ts_et": "2026-12-02 14:01:53 ET",
-        "ts_utc": "2026-12-02T19:01:53Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AES"
-        ],
-        "summary": "HARD_VETO [BENZINGA] AES: AES Appoints Ricardo Manuel Falu as CEO Following Take-Private Completion",
-        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
-      },
-      {
-        "id": "cat-98-1796238113",
+        "id": "cat-102-1796238113",
         "ts_et": "2026-12-02 14:01:53 ET",
         "ts_utc": "2026-12-02T19:01:53Z",
         "category": "BLOCKED",
@@ -2704,7 +2666,29 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-82-1796238122",
+        "id": "cat-104-1796238113",
+        "ts_et": "2026-12-02 14:01:53 ET",
+        "ts_utc": "2026-12-02T19:01:53Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AES"
+        ],
+        "summary": "HARD_VETO [BENZINGA] AES: The AES Corporation Completes Take-Private Acquisition by Consortium Led by Global Infrastructure Partners and",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-105-1796238113",
+        "ts_et": "2026-12-02 14:01:53 ET",
+        "ts_utc": "2026-12-02T19:01:53Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AES"
+        ],
+        "summary": "HARD_VETO [BENZINGA] AES: AES Appoints Ricardo Manuel Falu as CEO Following Take-Private Completion",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-86-1796238122",
         "ts_et": "2026-12-02 14:02:02 ET",
         "ts_utc": "2026-12-02T19:02:02Z",
         "category": "BLOCKED",
@@ -4032,6 +4016,37 @@
         ],
         "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 8 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD, 1 STAGED_REVIEW",
         "detail": "Examples: LLY->NVO (sc=91.0, ROOT_ALREADY_HELD); TMO->DHR (sc=82.5, STAGED_REVIEW); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED)"
+      },
+      {
+        "id": "fr-adm-426-1796241788",
+        "ts_et": "2026-12-02 15:03:08 ET",
+        "ts_utc": "2026-12-02T20:03:08Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "BMY",
+          "ELV",
+          "EME"
+        ],
+        "summary": "ADMITTED 3 candidate(s): ELV, EME, BMY",
+        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | EME (lead PWR) score=94.0 [ADMITTED] | BMY (lead AMGN) score=88.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
+      },
+      {
+        "id": "fr-blk-426-1796241788",
+        "ts_et": "2026-12-02 15:03:08 ET",
+        "ts_utc": "2026-12-02T20:03:08Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "A",
+          "CCJ",
+          "CI",
+          "CRML",
+          "DHR",
+          "HUM",
+          "NVO",
+          "REGN"
+        ],
+        "summary": "BLOCKED gate summary: 12 UNQUALIFIED, 7 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD, 1 STAGED_REVIEW",
+        "detail": "Examples: LLY->NVO (sc=88.0, ROOT_ALREADY_HELD); TMO->DHR (sc=82.5, STAGED_REVIEW); CEG->CCJ (sc=54.0, UNQUALIFIED); AMGN->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED)"
       }
     ]
   },
@@ -4095,8 +4110,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T20:02:19.099453+00:00",
-      "observed_at_et": "2026-12-02 15:02:19 ET",
+      "observed_at": "2026-12-02T20:04:09.519228+00:00",
+      "observed_at_et": "2026-12-02 15:04:09 ET",
       "fill_count": 1,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -4143,8 +4158,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T20:02:19.298149+00:00",
-      "observed_at_et": "2026-12-02 15:02:19 ET",
+      "observed_at": "2026-12-02T20:04:09.719226+00:00",
+      "observed_at_et": "2026-12-02 15:04:09 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4433,8 +4448,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T20:02:19.496345+00:00",
-      "observed_at_et": "2026-12-02 15:02:19 ET",
+      "observed_at": "2026-12-02T20:04:09.985289+00:00",
+      "observed_at_et": "2026-12-02 15:04:09 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4667,8 +4682,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T20:02:19.692405+00:00",
-      "observed_at_et": "2026-12-02 15:02:19 ET",
+      "observed_at": "2026-12-02T20:04:10.189469+00:00",
+      "observed_at_et": "2026-12-02 15:04:10 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4729,8 +4744,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T20:02:19.956529+00:00",
-      "observed_at_et": "2026-12-02 15:02:19 ET",
+      "observed_at": "2026-12-02T20:04:10.451157+00:00",
+      "observed_at_et": "2026-12-02 15:04:10 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5785,8 +5800,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T20:02:20.161914+00:00",
-      "observed_at_et": "2026-12-02 15:02:20 ET",
+      "observed_at": "2026-12-02T20:04:10.665216+00:00",
+      "observed_at_et": "2026-12-02 15:04:10 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
