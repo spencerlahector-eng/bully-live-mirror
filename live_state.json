@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796246896.8462584,
-  "generated_at_iso": "2026-12-02T21:28:16.846258+00:00",
-  "generated_at_et": "2026-12-02 16:28:16 ET",
+  "generated_at": 1796246975.6425092,
+  "generated_at_iso": "2026-12-02T21:29:35.642509+00:00",
+  "generated_at_et": "2026-12-02 16:29:35 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -37,16 +37,16 @@
   "runtime": {
     "execution_owner": "render",
     "status": "available",
-    "state": "RECONCILED",
-    "enabled": true,
+    "state": "RENDER_PRIMARY_EXECUTION",
+    "enabled": false,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
-    "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796246894.0262814,
-    "observed_at_et": "2026-12-02 16:28:14 ET",
-    "reconciliation_at": 1796246894.026014,
-    "reconciliation_at_et": "2026-12-02 16:28:14 ET",
-    "heartbeat_age_seconds": 3.2,
-    "reconciliation_age_seconds": 3.2,
+    "policy_sha256": null,
+    "observed_at": 1796246976.0332503,
+    "observed_at_et": "2026-12-02 16:29:36 ET",
+    "reconciliation_at": null,
+    "reconciliation_at_et": null,
+    "heartbeat_age_seconds": null,
+    "reconciliation_age_seconds": null,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T21:27:09.946764+00:00",
-    "timestamp_et": "2026-12-02 16:27:09 ET",
-    "observed_at": 1796246829.946764,
+    "timestamp_utc": "2026-12-02T21:28:21.071074+00:00",
+    "timestamp_et": "2026-12-02 16:28:21 ET",
+    "observed_at": 1796246901.071074,
     "gate_phase": "POST_CLOSE_AUDIT",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -722,7 +722,7 @@
       {
         "lead": "CRM",
         "symbol": "NOW",
-        "lead_chg_pct": -10.64,
+        "lead_chg_pct": -10.65,
         "down_chg_pct": -3.18,
         "score": 56.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -746,7 +746,7 @@
       {
         "lead": "WDC",
         "symbol": "STX",
-        "lead_chg_pct": -4.52,
+        "lead_chg_pct": -4.51,
         "down_chg_pct": -2.97,
         "score": 50.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -768,9 +768,21 @@
         ]
       },
       {
+        "lead": "AMAT",
+        "symbol": "KLAC",
+        "lead_chg_pct": -4.26,
+        "down_chg_pct": -4.03,
+        "score": 50.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
         "lead": "TSM",
         "symbol": "LRCX",
-        "lead_chg_pct": -2.44,
+        "lead_chg_pct": -2.2,
         "down_chg_pct": -4.3,
         "score": 49.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -783,7 +795,7 @@
         "lead": "NOW",
         "symbol": "CRM",
         "lead_chg_pct": -3.18,
-        "down_chg_pct": -10.64,
+        "down_chg_pct": -10.65,
         "score": 46.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -792,26 +804,25 @@
         ]
       },
       {
-        "lead": "STX",
-        "symbol": "WDC",
-        "lead_chg_pct": -2.97,
-        "down_chg_pct": -4.52,
+        "lead": "VST",
+        "symbol": "CEG",
+        "lead_chg_pct": 2.24,
+        "down_chg_pct": 3.01,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
+          "UNQUALIFIED"
         ]
       },
       {
         "lead": "MP",
         "symbol": "CRML",
         "lead_chg_pct": 4.49,
-        "down_chg_pct": 11.95,
+        "down_chg_pct": 12.26,
         "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_INTRADAY_VWAP"
+          "UNQUALIFIED"
         ]
       },
       {
@@ -823,18 +834,6 @@
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "AMAT",
-        "symbol": "KLAC",
-        "lead_chg_pct": -4.26,
-        "down_chg_pct": -4.03,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
         ]
       },
       {
@@ -884,9 +883,9 @@
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 24,
+      "BELOW_INTRADAY_VWAP": 23,
       "BELOW_930_INTRADAY_OPEN": 17,
-      "UNQUALIFIED": 10,
+      "UNQUALIFIED": 11,
       "STAGED_REVIEW": 1
     },
     "app_health": {
@@ -930,12 +929,12 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 16:27:42 ET",
+    "updated_at_et": "2026-12-02 16:29:18 ET",
     "channels": {
       "yahoo": {
         "count": 130,
-        "last_received_utc": "2026-12-02T21:23:48.537499+00:00",
-        "last_published_utc": "2026-12-02T21:15:06+00:00"
+        "last_received_utc": "2026-12-02T21:29:18.638020+00:00",
+        "last_published_utc": "2026-12-02T21:25:54+00:00"
       },
       "chatgpt": {
         "count": 21,
@@ -954,21 +953,52 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-12-02T21:25:32.334168+00:00",
-        "last_published_utc": "2026-12-02T21:24:49+00:00"
+        "last_received_utc": "2026-12-02T21:29:04.393086+00:00",
+        "last_published_utc": "2026-12-02T21:28:31+00:00"
       }
     },
     "summary": {
       "total_items": 351,
-      "new_ingested_this_call": 18,
-      "recycled_suppressed_this_call": 41,
-      "rejected_pit_this_call": 10,
+      "new_ingested_this_call": 23,
+      "recycled_suppressed_this_call": 47,
+      "rejected_pit_this_call": 0,
       "confirmed_catalysts": 26,
-      "hard_vetoed": 25,
-      "recycled_suppressed_total": 1293858,
-      "rejected_pit_total": 18717
+      "hard_vetoed": 24,
+      "recycled_suppressed_total": 1294232,
+      "rejected_pit_total": 18727
     },
     "items": [
+      {
+        "id": "ext-sec_edgar-a60e1a0e70",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "ENB",
+        "headline": "8-K/A - ENBRIDGE INC (0000895728) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001104659-26-133808  Size:  546 KB\n Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "df05bc1e6c425d097762566e234bc3b2e914ef8a1fb7083096518f3b82b01fc1",
+        "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926133808/0001104659-26-133808-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:28:31+00:00",
+        "received_at_utc": "2026-12-02T21:29:04.393086+00:00",
+        "fingerprint": "d797e209869cb0c8",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.2708,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "5.02",
+          "9.01"
+        ]
+      },
       {
         "id": "ext-sec_edgar-ea160e58d7",
         "channel": "sec_edgar",
@@ -1517,37 +1547,6 @@
         "is_hard_veto": false,
         "hard_veto_flags": [],
         "ibkr_fee_rate_pct": 0.63,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "2.02",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-e890c3ace3",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "AEO",
-        "headline": "8-K - AMERICAN EAGLE OUTFITTERS INC (0000919012) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001193125-26-485200  Size:  922 KB\n Item 2.02: Results of Operations and Financial Condition\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "5e8ec1ac52e750fb405b587306e5e5795b80389976c47906c247bf0bdc0cfd7d",
-        "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526485200/0001193125-26-485200-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:11:37+00:00",
-        "received_at_utc": "2026-12-02T21:12:08.908095+00:00",
-        "fingerprint": "43c5745ecd197f03",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4081,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -2194,27 +2193,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 16:28:18 ET",
-    "total_events": 99,
+    "updated_at_et": "2026-12-02 16:29:37 ET",
+    "total_events": 100,
     "counts_by_category": {
       "SEC": 80,
-      "BLOCKED": 13,
+      "BLOCKED": 14,
       "SHOCKWAVE": 2,
       "ADMITTED": 3,
       "HEARTBEAT": 1
     },
     "entries": [
-      {
-        "id": "sec-1796216423-4cdb8acebfa9",
-        "ts_et": "2026-12-02 08:00:23 ET",
-        "ts_utc": "2026-12-02T13:00:23Z",
-        "category": "SEC",
-        "symbols": [
-          "NTRP"
-        ],
-        "summary": "SEC 8-K [HARD_VETO: DILUTION_ITEM_302_UNREGISTERED] NTRP (score=0.0): 8-K - NextTrip, Inc. (0000788611) (Filer)",
-        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,3.02,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/788611/000149315226054912/0001493152-26-054912-index.htm"
-      },
       {
         "id": "sec-1796216423-9e17446b621b",
         "ts_et": "2026-12-02 08:00:23 ET",
@@ -3343,6 +3331,35 @@
         "symbols": [],
         "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 2 admitted \u00b7 52 blocked",
         "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
+      },
+      {
+        "id": "fr-blk-1796246901-eecbf185d398",
+        "ts_et": "2026-12-02 16:28:21 ET",
+        "ts_utc": "2026-12-02T21:28:21Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "CI",
+          "CRM",
+          "KLAC",
+          "LRCX",
+          "NOW",
+          "NVO",
+          "STX"
+        ],
+        "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 17 BELOW_930_INTRADAY_OPEN, 11 UNQUALIFIED, 1 STAGED_REVIEW",
+        "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); UNH->CI (sc=52.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); WDC->STX (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
+      },
+      {
+        "id": "sec-1796246911-34f8baacdbc5",
+        "ts_et": "2026-12-02 16:28:31 ET",
+        "ts_utc": "2026-12-02T21:28:31Z",
+        "category": "SEC",
+        "symbols": [
+          "ENB"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] ENB (score=15.0): 8-K/A - ENBRIDGE INC (0000895728) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/895728/000110465926133808/0001104659-26-133808-index.htm"
       }
     ]
   },
@@ -3387,8 +3404,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:28:17.506977+00:00",
-      "observed_at_et": "2026-12-02 16:28:17 ET",
+      "observed_at": "2026-12-02T21:29:36.323344+00:00",
+      "observed_at_et": "2026-12-02 16:29:36 ET",
       "fill_count": 3,
       "realized_gross": "9.00",
       "realized_net": null,
@@ -3463,8 +3480,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:28:17.705557+00:00",
-      "observed_at_et": "2026-12-02 16:28:17 ET",
+      "observed_at": "2026-12-02T21:29:36.521334+00:00",
+      "observed_at_et": "2026-12-02 16:29:36 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -3753,8 +3770,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:28:17.901676+00:00",
-      "observed_at_et": "2026-12-02 16:28:17 ET",
+      "observed_at": "2026-12-02T21:29:36.720467+00:00",
+      "observed_at_et": "2026-12-02 16:29:36 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -3987,8 +4004,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:28:18.100921+00:00",
-      "observed_at_et": "2026-12-02 16:28:18 ET",
+      "observed_at": "2026-12-02T21:29:36.917619+00:00",
+      "observed_at_et": "2026-12-02 16:29:36 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4049,8 +4066,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:28:18.362848+00:00",
-      "observed_at_et": "2026-12-02 16:28:18 ET",
+      "observed_at": "2026-12-02T21:29:37.178014+00:00",
+      "observed_at_et": "2026-12-02 16:29:37 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5105,8 +5122,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:28:18.561518+00:00",
-      "observed_at_et": "2026-12-02 16:28:18 ET",
+      "observed_at": "2026-12-02T21:29:37.374312+00:00",
+      "observed_at_et": "2026-12-02 16:29:37 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
