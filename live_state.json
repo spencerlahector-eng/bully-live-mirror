@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796252633.630384,
-  "generated_at_iso": "2026-12-02T23:03:53.630384+00:00",
-  "generated_at_et": "2026-12-02 18:03:53 ET",
+  "generated_at": 1796252683.804406,
+  "generated_at_iso": "2026-12-02T23:04:43.804406+00:00",
+  "generated_at_et": "2026-12-02 18:04:43 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796252631.9083138,
-    "observed_at_et": "2026-12-02 18:03:51 ET",
-    "reconciliation_at": 1796252631.9079406,
-    "reconciliation_at_et": "2026-12-02 18:03:51 ET",
-    "heartbeat_age_seconds": 2.1,
-    "reconciliation_age_seconds": 2.1,
+    "observed_at": 1796252673.0945594,
+    "observed_at_et": "2026-12-02 18:04:33 ET",
+    "reconciliation_at": 1796252673.0942602,
+    "reconciliation_at_et": "2026-12-02 18:04:33 ET",
+    "heartbeat_age_seconds": 11.1,
+    "reconciliation_age_seconds": 11.1,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T23:02:51.775266+00:00",
-    "timestamp_et": "2026-12-02 18:02:51 ET",
-    "observed_at": 1796252571.775266,
+    "timestamp_utc": "2026-12-02T23:04:12.021911+00:00",
+    "timestamp_et": "2026-12-02 18:04:12 ET",
+    "observed_at": 1796252652.021911,
     "gate_phase": "POST_CLOSE_AUDIT",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -678,32 +678,19 @@
       "last_equity": 76528.37
     },
     "position_projections": [],
-    "admitted_count": 4,
+    "admitted_count": 3,
     "admitted_candidates": [
       {
         "lead": "NVDA",
         "symbol": "AVGO",
-        "lead_chg_pct": -3.72,
-        "down_chg_pct": -0.9,
+        "lead_chg_pct": -3.76,
+        "down_chg_pct": -1.01,
         "score": 100.0,
         "reasons": [
-          "Lead NVDA -3.7% (|chg|>=2.0%, dir=SHORT, sign=+1)",
+          "Lead NVDA -3.8% (|chg|>=2.0%, dir=SHORT, sign=+1)",
           "MODERATE_LEAD_SHOCK (>= 3.0%)",
           "CATALYST_CONFIRMED(BENZINGA_NEWS,TIER_1_WIRE)",
           "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)"
-        ]
-      },
-      {
-        "lead": "AMGN",
-        "symbol": "BMY",
-        "lead_chg_pct": 3.72,
-        "down_chg_pct": 2.16,
-        "score": 99.0,
-        "reasons": [
-          "Lead AMGN +3.7% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "MODERATE_LEAD_SHOCK (>= 3.0%)",
-          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)",
-          "WAVE1_MIDCAP_FINRA_SR40_SQUEEZE_LIFT(+4.0,sr=54%)"
         ]
       },
       {
@@ -735,10 +722,22 @@
     ],
     "blocked_candidates_sample": [
       {
+        "lead": "HCA",
+        "symbol": "UHS",
+        "lead_chg_pct": -2.39,
+        "down_chg_pct": -1.09,
+        "score": 76.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
         "lead": "CRM",
         "symbol": "NOW",
-        "lead_chg_pct": -11.27,
-        "down_chg_pct": -2.79,
+        "lead_chg_pct": -11.43,
+        "down_chg_pct": -2.85,
         "score": 60.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -748,8 +747,30 @@
       },
       {
         "lead": "NVDA",
+        "symbol": "LITE",
+        "lead_chg_pct": -3.76,
+        "down_chg_pct": -0.01,
+        "score": 58.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "NVDA",
+        "symbol": "COHR",
+        "lead_chg_pct": -3.76,
+        "down_chg_pct": -3.27,
+        "score": 58.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "NVDA",
         "symbol": "ANET",
-        "lead_chg_pct": -3.72,
+        "lead_chg_pct": -3.76,
         "down_chg_pct": 1.17,
         "score": 58.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -758,36 +779,25 @@
         ]
       },
       {
-        "lead": "KLAC",
-        "symbol": "AMAT",
-        "lead_chg_pct": -4.12,
-        "down_chg_pct": -4.59,
+        "lead": "AMGN",
+        "symbol": "BMY",
+        "lead_chg_pct": 3.72,
+        "down_chg_pct": 2.16,
         "score": 50.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
           "BELOW_INTRADAY_VWAP"
         ]
       },
       {
-        "lead": "NVDA",
-        "symbol": "LITE",
-        "lead_chg_pct": -3.72,
-        "down_chg_pct": 0.16,
-        "score": 48.0,
+        "lead": "KLAC",
+        "symbol": "AMAT",
+        "lead_chg_pct": -4.12,
+        "down_chg_pct": -4.65,
+        "score": 50.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "NVDA",
-        "symbol": "COHR",
-        "lead_chg_pct": -3.72,
-        "down_chg_pct": -3.26,
-        "score": 48.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
           "BELOW_INTRADAY_VWAP"
         ]
       },
@@ -800,18 +810,6 @@
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "TSM",
-        "symbol": "LRCX",
-        "lead_chg_pct": -2.34,
-        "down_chg_pct": -4.22,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
         ]
       },
       {
@@ -838,17 +836,6 @@
       },
       {
         "lead": "ZS",
-        "symbol": "FTNT",
-        "lead_chg_pct": 2.05,
-        "down_chg_pct": 1.49,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "ZS",
         "symbol": "PANW",
         "lead_chg_pct": 2.05,
         "down_chg_pct": 1.37,
@@ -861,20 +848,8 @@
       {
         "lead": "STX",
         "symbol": "WDC",
-        "lead_chg_pct": -2.8,
-        "down_chg_pct": -4.51,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "NOW",
-        "symbol": "CRM",
-        "lead_chg_pct": -2.79,
-        "down_chg_pct": -11.27,
+        "lead_chg_pct": -2.97,
+        "down_chg_pct": -4.71,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -896,8 +871,20 @@
       {
         "lead": "WDC",
         "symbol": "STX",
-        "lead_chg_pct": -4.51,
-        "down_chg_pct": -2.8,
+        "lead_chg_pct": -4.71,
+        "down_chg_pct": -2.97,
+        "score": 40.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "AMAT",
+        "symbol": "KLAC",
+        "lead_chg_pct": -4.65,
+        "down_chg_pct": -4.12,
         "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -907,9 +894,9 @@
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 26,
+      "BELOW_INTRADAY_VWAP": 29,
       "BELOW_930_INTRADAY_OPEN": 20,
-      "UNQUALIFIED": 15
+      "UNQUALIFIED": 13
     },
     "app_health": {
       "backend_50425": {
@@ -952,7 +939,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 18:03:34 ET",
+    "updated_at_et": "2026-12-02 18:04:21 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -966,8 +953,8 @@
       },
       "benzinga": {
         "count": 120,
-        "last_received_utc": "2026-12-02T23:03:22.961032+00:00",
-        "last_published_utc": "2026-12-02T23:02:52+00:00"
+        "last_received_utc": "2026-12-02T23:04:00.341446+00:00",
+        "last_published_utc": "2026-12-02T23:03:10+00:00"
       },
       "shockwave_watch": {
         "count": 0,
@@ -982,15 +969,96 @@
     },
     "summary": {
       "total_items": 351,
-      "new_ingested_this_call": 25,
-      "recycled_suppressed_this_call": 43,
+      "new_ingested_this_call": 0,
+      "recycled_suppressed_this_call": 2,
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 25,
       "hard_vetoed": 26,
-      "recycled_suppressed_total": 1316765,
-      "rejected_pit_total": 19501
+      "recycled_suppressed_total": 1317014,
+      "rejected_pit_total": 19512
     },
     "items": [
+      {
+        "id": "ext-benzinga-8ca439ad9f",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "BLBD",
+        "headline": "Blue Bird Corporation Reports Fiscal 2026 Fourth Quarter Financial Results",
+        "body_text": "Blue Bird Corporation announced its fiscal 2026 fourth quarter financial results, exceeding analyst expectations for both revenue and adjusted earnings per share.",
+        "evidence_sha256": "df16d060edc74e39d002be88d01d9e4afbe406bb5c7d63259be863f7afb727c3",
+        "url": "https://www.marketscreener.com/news/blue-bird-fiscal-q4-adjusted-earnings-revenue-rise-ce7851dcd18dfe27",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T23:03:10+00:00",
+        "received_at_utc": "2026-12-02T23:04:00.341446+00:00",
+        "fingerprint": "f4198cdc2729053f",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4135,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-e0b71c9cc1",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "EXTR",
+        "headline": "Extreme Networks Insider Sells Shares Worth $546,754",
+        "body_text": "An insider at Extreme Networks, Inc. sold company shares valued at $546,754, as disclosed in a recent SEC filing.",
+        "evidence_sha256": "d68d8ee97caa1fa76df879ff92c0587f3566388ecd083509435dabb63ed7f362",
+        "url": "https://www.marketscreener.com/news/extreme-networks-insider-sold-shares-worth-546-754-according-to-a-recent-sec-filing-ce7851dcd181f224",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T23:03:09+00:00",
+        "received_at_utc": "2026-12-02T23:04:00.341446+00:00",
+        "fingerprint": "29f81011e87e774c",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.7709,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
+      {
+        "id": "ext-benzinga-937cb595df",
+        "channel": "benzinga",
+        "source": "ALPACA_FISCAL.AI",
+        "symbol": "WEC",
+        "headline": "Ladenburg Thalmann Adjusts Price Target on WEC Energy Group",
+        "body_text": "Ladenburg Thalmann has increased its price target for WEC Energy Group, Inc. to $119 from $108.",
+        "evidence_sha256": "e4594b07e495199fa147fb29268a22ed30f3091b5acdc3763c8b23ba79baf93d",
+        "url": "https://www.marketscreener.com/news/ladenburg-thalmann-adjusts-price-target-on-wec-energy-to-119-from-108-ce7851dcdc88f127",
+        "publisher": "Benzinga (fiscal.ai)",
+        "published_at_utc": "2026-12-02T23:03:08+00:00",
+        "received_at_utc": "2026-12-02T23:04:00.341446+00:00",
+        "fingerprint": "8cb60add2829e343",
+        "form_hint": "OTHER",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4081,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
       {
         "id": "ext-benzinga-93ce2e0be9",
         "channel": "benzinga",
@@ -1174,87 +1242,6 @@
         "is_hard_veto": false,
         "hard_veto_flags": [],
         "ibkr_fee_rate_pct": 0.2542,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-42d4e7268f",
-        "channel": "benzinga",
-        "source": "ALPACA_BENZINGA_WS",
-        "symbol": "IBRX",
-        "headline": "Piper Sandler Maintains Buy Rating on ImmunityBio",
-        "body_text": "Piper Sandler has reaffirmed its 'Buy' rating and $16 price target for ImmunityBio, Inc. (IBRX).",
-        "evidence_sha256": "0ea2af60a7ea25681c9a62ed3bb8abbd9eea7544792c2fa49b69d4035240773d",
-        "url": "https://www.moomoo.com/hans/news/post/1006433194/piper-sandler-maintains-immunitybio-ibrxus-with-buy-rating-maintains-target",
-        "publisher": "Benzinga",
-        "published_at_utc": "2026-12-02T23:02:22+00:00",
-        "received_at_utc": "2026-12-02T23:03:21.000927+00:00",
-        "fingerprint": "ade6df2750e7b137",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4885,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-24eb0d88f4",
-        "channel": "benzinga",
-        "source": "ALPACA_BENZINGA_WS",
-        "symbol": "TPG",
-        "headline": "TPG Reshuffles Asia Leadership",
-        "body_text": "TPG Inc. has reorganized its leadership team in Asia, appointing partners as country heads to enhance collaboration and deal-making.",
-        "evidence_sha256": "a104d65841ea8c8d1082e369d6c41914b75504f91ad2a0aefe10384e712ebe0d",
-        "url": "https://www.marketscreener.com/news/tpg-reshuffles-asia-leadership-to-drive-deals-ce7851dcd188f224",
-        "publisher": "Benzinga",
-        "published_at_utc": "2026-12-02T23:02:20+00:00",
-        "received_at_utc": "2026-12-02T23:03:21.000927+00:00",
-        "fingerprint": "4e42ee1ce392dd10",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.25,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-benzinga-1eb859cb68",
-        "channel": "benzinga",
-        "source": "ALPACA_BENZINGA_WS",
-        "symbol": "OLED",
-        "headline": "Universal Display and TCL China Star Extend Partnership",
-        "body_text": "Universal Display Corporation has announced the extension of its strategic partnership with TCL China Star.",
-        "evidence_sha256": "58883c9b358750661854fc693897918510194ff2b01b5bbec529046af2bef5ec",
-        "url": "https://www.marketscreener.com/news/universal-display-tcl-china-star-extend-partnership-ce7851dcd180f12c",
-        "publisher": "Benzinga",
-        "published_at_utc": "2026-12-02T23:02:20+00:00",
-        "received_at_utc": "2026-12-02T23:03:21.000927+00:00",
-        "fingerprint": "90c550cd3c0ace11",
-        "form_hint": "OTHER",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.25,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -2219,14 +2206,14 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 18:03:55 ET",
-    "total_events": 98,
+    "updated_at_et": "2026-12-02 18:04:45 ET",
+    "total_events": 100,
     "counts_by_category": {
       "TRADE": 3,
       "SHOCKWAVE": 2,
       "SEC": 80,
-      "BLOCKED": 11,
-      "ADMITTED": 2
+      "BLOCKED": 12,
+      "ADMITTED": 3
     },
     "entries": [
       {
@@ -3344,6 +3331,37 @@
         ],
         "summary": "BLOCKED gate summary: 26 BELOW_INTRADAY_VWAP, 20 BELOW_930_INTRADAY_OPEN, 15 UNQUALIFIED",
         "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=48.0, UNQUALIFIED); NVDA->COHR (sc=48.0, BELOW_INTRADAY_VWAP)"
+      },
+      {
+        "id": "fr-adm-1796252652-21428edb92cf",
+        "ts_et": "2026-12-02 18:04:12 ET",
+        "ts_utc": "2026-12-02T23:04:12Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "AVGO",
+          "ELV",
+          "NVO"
+        ],
+        "summary": "ADMITTED 3 candidate(s): AVGO, NVO, ELV",
+        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | NVO (lead LLY) score=94.0 [ADMITTED] | ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
+      },
+      {
+        "id": "fr-blk-1796252652-d37fdae9263f",
+        "ts_et": "2026-12-02 18:04:12 ET",
+        "ts_utc": "2026-12-02T23:04:12Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "ANET",
+          "BMY",
+          "COHR",
+          "LITE",
+          "NOW",
+          "TJX",
+          "UHS"
+        ],
+        "summary": "BLOCKED gate summary: 29 BELOW_INTRADAY_VWAP, 20 BELOW_930_INTRADAY_OPEN, 13 UNQUALIFIED",
+        "detail": "Examples: HCA->UHS (sc=76.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=58.0, UNQUALIFIED)"
       }
     ]
   },
@@ -3388,8 +3406,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T23:03:54.311262+00:00",
-      "observed_at_et": "2026-12-02 18:03:54 ET",
+      "observed_at": "2026-12-02T23:04:44.462560+00:00",
+      "observed_at_et": "2026-12-02 18:04:44 ET",
       "fill_count": 3,
       "realized_gross": "9.00",
       "realized_net": null,
@@ -3464,8 +3482,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T23:03:54.518690+00:00",
-      "observed_at_et": "2026-12-02 18:03:54 ET",
+      "observed_at": "2026-12-02T23:04:44.658717+00:00",
+      "observed_at_et": "2026-12-02 18:04:44 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -3754,8 +3772,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T23:03:54.719604+00:00",
-      "observed_at_et": "2026-12-02 18:03:54 ET",
+      "observed_at": "2026-12-02T23:04:44.854386+00:00",
+      "observed_at_et": "2026-12-02 18:04:44 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -3988,8 +4006,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T23:03:54.919812+00:00",
-      "observed_at_et": "2026-12-02 18:03:54 ET",
+      "observed_at": "2026-12-02T23:04:45.052771+00:00",
+      "observed_at_et": "2026-12-02 18:04:45 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4050,8 +4068,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T23:03:55.179183+00:00",
-      "observed_at_et": "2026-12-02 18:03:55 ET",
+      "observed_at": "2026-12-02T23:04:45.321533+00:00",
+      "observed_at_et": "2026-12-02 18:04:45 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5106,8 +5124,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T23:03:55.375705+00:00",
-      "observed_at_et": "2026-12-02 18:03:55 ET",
+      "observed_at": "2026-12-02T23:04:45.521389+00:00",
+      "observed_at_et": "2026-12-02 18:04:45 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
