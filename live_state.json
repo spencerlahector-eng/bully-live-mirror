@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796247052.6396294,
-  "generated_at_iso": "2026-12-02T21:30:52.639629+00:00",
-  "generated_at_et": "2026-12-02 16:30:52 ET",
+  "generated_at": 1796247129.9993587,
+  "generated_at_iso": "2026-12-02T21:32:09.999359+00:00",
+  "generated_at_et": "2026-12-02 16:32:09 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796247038.1483846,
-    "observed_at_et": "2026-12-02 16:30:38 ET",
-    "reconciliation_at": 1796247038.1481092,
-    "reconciliation_at_et": "2026-12-02 16:30:38 ET",
-    "heartbeat_age_seconds": 14.9,
-    "reconciliation_age_seconds": 14.9,
+    "observed_at": 1796247120.5746949,
+    "observed_at_et": "2026-12-02 16:32:00 ET",
+    "reconciliation_at": 1796247120.5743754,
+    "reconciliation_at_et": "2026-12-02 16:32:00 ET",
+    "heartbeat_age_seconds": 9.8,
+    "reconciliation_age_seconds": 9.8,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T21:29:39.937211+00:00",
-    "timestamp_et": "2026-12-02 16:29:39 ET",
-    "observed_at": 1796246979.937211,
+    "timestamp_utc": "2026-12-02T21:30:58.534576+00:00",
+    "timestamp_et": "2026-12-02 16:30:58 ET",
+    "observed_at": 1796247058.534576,
     "gate_phase": "POST_CLOSE_AUDIT",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -722,7 +722,7 @@
       {
         "lead": "CRM",
         "symbol": "NOW",
-        "lead_chg_pct": -10.72,
+        "lead_chg_pct": -10.57,
         "down_chg_pct": -3.18,
         "score": 56.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -744,10 +744,21 @@
         ]
       },
       {
+        "lead": "MP",
+        "symbol": "CRML",
+        "lead_chg_pct": 3.87,
+        "down_chg_pct": 11.95,
+        "score": 50.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
         "lead": "WDC",
         "symbol": "STX",
         "lead_chg_pct": -4.52,
-        "down_chg_pct": -2.8,
+        "down_chg_pct": -2.97,
         "score": 50.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -771,7 +782,7 @@
         "lead": "NOW",
         "symbol": "CRM",
         "lead_chg_pct": -3.18,
-        "down_chg_pct": -10.72,
+        "down_chg_pct": -10.57,
         "score": 46.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -785,17 +796,6 @@
         "lead_chg_pct": 2.24,
         "down_chg_pct": 2.78,
         "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "MP",
-        "symbol": "CRML",
-        "lead_chg_pct": 3.87,
-        "down_chg_pct": 12.25,
-        "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
@@ -816,7 +816,7 @@
       {
         "lead": "TSM",
         "symbol": "LRCX",
-        "lead_chg_pct": -2.09,
+        "lead_chg_pct": -2.2,
         "down_chg_pct": -4.22,
         "score": 39.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -862,7 +862,7 @@
       {
         "lead": "VRTX",
         "symbol": "REGN",
-        "lead_chg_pct": 3.9,
+        "lead_chg_pct": 3.88,
         "down_chg_pct": 2.13,
         "score": 35.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -883,9 +883,9 @@
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 23,
+      "BELOW_INTRADAY_VWAP": 24,
       "BELOW_930_INTRADAY_OPEN": 17,
-      "UNQUALIFIED": 11,
+      "UNQUALIFIED": 10,
       "STAGED_REVIEW": 1
     },
     "app_health": {
@@ -929,7 +929,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 16:30:12 ET",
+    "updated_at_et": "2026-12-02 16:31:51 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -953,21 +953,212 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-12-02T21:29:04.393086+00:00",
-        "last_published_utc": "2026-12-02T21:28:31+00:00"
+        "last_received_utc": "2026-12-02T21:31:27.918107+00:00",
+        "last_published_utc": "2026-12-02T21:30:44+00:00"
       }
     },
     "summary": {
       "total_items": 351,
-      "new_ingested_this_call": 19,
-      "recycled_suppressed_this_call": 41,
-      "rejected_pit_this_call": 10,
-      "confirmed_catalysts": 26,
-      "hard_vetoed": 24,
-      "recycled_suppressed_total": 1294479,
-      "rejected_pit_total": 18737
+      "new_ingested_this_call": 21,
+      "recycled_suppressed_this_call": 49,
+      "rejected_pit_this_call": 0,
+      "confirmed_catalysts": 30,
+      "hard_vetoed": 23,
+      "recycled_suppressed_total": 1294856,
+      "rejected_pit_total": 18747
     },
     "items": [
+      {
+        "id": "ext-sec_edgar-56b2b8dffe",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "NJR",
+        "headline": "8-K - NEW JERSEY RESOURCES CORP (0000356309) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001140361-26-046631  Size:  850 KB\n Item 1.01: Entry into a Material Definitive Agreement\n Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "1a74b4c522b80e876de38887ed0e0f6d741f1a027dfa4632d4f3d8f732f2f9b7",
+        "url": "https://www.sec.gov/Archives/edgar/data/356309/000114036126046631/0001140361-26-046631-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:30:44+00:00",
+        "received_at_utc": "2026-12-02T21:31:27.918107+00:00",
+        "fingerprint": "499d01f60b29d476",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_1_BINDING",
+        "catalyst_score": 65.0,
+        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
+        "confirmed_catalyst": true,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4135,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "1.01",
+          "2.03",
+          "9.01"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-acd08db587",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "BNBX",
+        "headline": "8-K - BNB PLUS CORP. (0000744452) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001104659-26-133814  Size:  452 KB\n Item 1.01: Entry into a Material Definitive Agreement\n Item 2.01: Completion of Acquisition or Disposition of Assets\n Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers\n Item 7.01: Regulation FD Disclosure\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "50d4111161da4f119242ce5253521630dfcee92c1ced9cbcdc943fe737488ded",
+        "url": "https://www.sec.gov/Archives/edgar/data/744452/000110465926133814/0001104659-26-133814-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:30:33+00:00",
+        "received_at_utc": "2026-12-02T21:31:15.769075+00:00",
+        "fingerprint": "ccfe70864b8a2f41",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_1_BINDING",
+        "catalyst_score": 65.0,
+        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
+        "confirmed_catalyst": true,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 50.1799,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "1.01",
+          "2.01",
+          "5.02",
+          "7.01",
+          "9.01"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-4c10b78ad4",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "MEDS",
+        "headline": "8-K - DataMeds AI, Inc. (0002030763) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001493152-26-055021  Size:  383 KB\n Item 1.01: Entry into a Material Definitive Agreement\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "1cf439d2223e47a7acd9c1e694c7edf0e890e305cc985ba6c0ab7b29c0c01b72",
+        "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/0001493152-26-055021-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:30:31+00:00",
+        "received_at_utc": "2026-12-02T21:31:15.769075+00:00",
+        "fingerprint": "64ae2806272b70f4",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_1_BINDING",
+        "catalyst_score": 65.0,
+        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
+        "confirmed_catalyst": true,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 925.0783,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "1.01",
+          "9.01"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-430ff301c3",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "AMCI",
+        "headline": "8-K - AMC Robotics Corp (0001937891) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001493152-26-055022  Size:  224 KB\n Item 5.07: Submission of Matters to a Vote of Security Holders",
+        "evidence_sha256": "f6a5f882977d0a475a7d6158209a805723a72ef8572610cf55348aa00d60cc17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055022/0001493152-26-055022-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:30:31+00:00",
+        "received_at_utc": "2026-12-02T21:31:15.769075+00:00",
+        "fingerprint": "6c3f7dc00f362fc9",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 30.5277,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "5.07"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-d3dd70bb8c",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "TOVX",
+        "headline": "8-K - Theriva Biologics, Inc. (0000894158) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001104659-26-133811  Size:  756 KB\n Item 3.03: Material Modifications to Rights of Security Holders\n Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "bd5c9a695c53b895808cfc9671be6015df973b89b484bcb62893d9d6b7b337c8",
+        "url": "https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/0001104659-26-133811-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:30:24+00:00",
+        "received_at_utc": "2026-12-02T21:31:15.769075+00:00",
+        "fingerprint": "35ca3b30f491ad4d",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 2.8027,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "3.03",
+          "5.03",
+          "9.01"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-87056557ec",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "EPRT",
+        "headline": "8-K - ESSENTIAL PROPERTIES REALTY TRUST, INC. (0001728951) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001728951-26-000081  Size:  1 MB\n Item 1.01: Entry into a Material Definitive Agreement\n Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "54520de41772935b5985e02524ae573d328c2b6d88bc714f281858a6a5307918",
+        "url": "https://www.sec.gov/Archives/edgar/data/1728951/000172895126000081/0001728951-26-000081-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:30:18+00:00",
+        "received_at_utc": "2026-12-02T21:31:15.769075+00:00",
+        "fingerprint": "df17505df2a341a9",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_1_BINDING",
+        "catalyst_score": 65.0,
+        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
+        "confirmed_catalyst": true,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.2782,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "1.01",
+          "2.03",
+          "9.01"
+        ]
+      },
       {
         "id": "ext-sec_edgar-a60e1a0e70",
         "channel": "sec_edgar",
@@ -1369,192 +1560,6 @@
         "promotion_allowed": false,
         "items_detected": [
           "8.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-ddbb35d91a",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "JILL",
-        "headline": "8-K - J.Jill, Inc. (0001687932) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001193125-26-485217  Size:  230 KB\n Item 8.01: Other Events\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "3a7a6ec86c73728937909eb64f555fd7412bd1022346bbaf7b551e47229b7f97",
-        "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526485217/0001193125-26-485217-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:15:14+00:00",
-        "received_at_utc": "2026-12-02T21:15:43.677755+00:00",
-        "fingerprint": "eca7ed39623d028b",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.8487,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "8.01",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-ce8d06b456",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "BLBD",
-        "headline": "8-K - Blue Bird Corp (0001589526) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001589526-26-000068  Size:  503 KB\n Item 2.02: Results of Operations and Financial Condition\n Item 7.01: Regulation FD Disclosure\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "428e1a48ac7b5caefc6e63f93a4d23eda6a4d95cc81b531b12ef9daad948fcb3",
-        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/0001589526-26-000068-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:15:00+00:00",
-        "received_at_utc": "2026-12-02T21:15:43.677755+00:00",
-        "fingerprint": "e142796eba857151",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4135,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "2.02",
-          "7.01",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-daca6f6461",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "SUPN",
-        "headline": "8-K - Supernus, Inc. (0001625297) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001625297-26-000038  Size:  261 KB\n Item 7.01: Regulation FD Disclosure",
-        "evidence_sha256": "b9787b581c898a049b6e76f95e886a6ca900482822ad27b3334e12bed1baf82e",
-        "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000038/0001625297-26-000038-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:14:07+00:00",
-        "received_at_utc": "2026-12-02T21:14:35.859314+00:00",
-        "fingerprint": "bc6c2d2871bec9fa",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.3984,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "7.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-d8ca248f1d",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "SDSYA",
-        "headline": "8-K - SOUTH DAKOTA SOYBEAN PROCESSORS LLC (0001163609) (Filer)",
-        "body_text": "Form 8-K \u00b7 Items: Item 1.01, Item 2.03",
-        "evidence_sha256": "09fc0c028836b8510f954a56ed33ffc37ba1122ec96e4baac361b42f4465b3d1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1163609/000116360926000030/0001163609-26-000030-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:12:27+00:00",
-        "received_at_utc": "2026-12-02T21:12:43.015872+00:00",
-        "fingerprint": "68baf53ab06ba2ca",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": null,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "1.01",
-          "2.03"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-b80d3e5695",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "MARKET",
-        "headline": "8-K - C3.ai, Inc. (0001577526) (Filer)",
-        "body_text": "Form 8-K \u00b7 Items: Item 2.02, Item 9.01",
-        "evidence_sha256": "d7d2ad4a4c36e2d1db1da7ae833a183f7dad223607f5bb7656b3b3a27232a356",
-        "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/0001577526-26-000186-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:11:45+00:00",
-        "received_at_utc": "2026-12-02T21:12:43.015872+00:00",
-        "fingerprint": "06e2beac622b66f6",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": null,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "2.02",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-b47a76f0c2",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "KB",
-        "headline": "8-K - C3.ai, Inc. (0001577526) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001577526-26-000186  Size:  474 KB\n Item 2.02: Results of Operations and Financial Condition\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "da80676754a44e0b51c7e0d074fb7e804910b647bffa2a011482f5bd1e71d4ef",
-        "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/0001577526-26-000186-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:11:45+00:00",
-        "received_at_utc": "2026-12-02T21:12:18.773462+00:00",
-        "fingerprint": "4aadf945c3438e53",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.63,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "2.02",
-          "9.01"
         ]
       },
       {
@@ -2193,82 +2198,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 16:30:54 ET",
-    "total_events": 101,
+    "updated_at_et": "2026-12-02 16:32:11 ET",
+    "total_events": 102,
     "counts_by_category": {
       "SEC": 80,
-      "BLOCKED": 15,
+      "BLOCKED": 16,
       "SHOCKWAVE": 2,
       "ADMITTED": 3,
       "HEARTBEAT": 1
     },
     "entries": [
-      {
-        "id": "sec-1796216423-9e17446b621b",
-        "ts_et": "2026-12-02 08:00:23 ET",
-        "ts_utc": "2026-12-02T13:00:23Z",
-        "category": "SEC",
-        "symbols": [
-          "EXOZ"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] EXOZ (score=15.0): 8-K - EXOZYMES INC. (0002010788) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2010788/000149315226054910/0001493152-26-054910-index.htm"
-      },
-      {
-        "id": "sec-1796216430-1b1f50d2873e",
-        "ts_et": "2026-12-02 08:00:30 ET",
-        "ts_utc": "2026-12-02T13:00:30Z",
-        "category": "SEC",
-        "symbols": [
-          "BSIN"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] BSIN (score=15.0): 8-K - BIG SKY INDUSTRIAL INC. (0000101594) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/101594/000143774926038616/0001437749-26-038616-index.htm"
-      },
-      {
-        "id": "sec-1796216434-8d5fb4a1e7f9",
-        "ts_et": "2026-12-02 08:00:34 ET",
-        "ts_utc": "2026-12-02T13:00:34Z",
-        "category": "SEC",
-        "symbols": [
-          "SFD"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] SFD (score=15.0): 8-K - SMITHFIELD FOODS INC (0000091388) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/91388/000009138826000073/0000091388-26-000073-index.htm"
-      },
-      {
-        "id": "sec-1796216867-d21644e16784",
-        "ts_et": "2026-12-02 08:07:47 ET",
-        "ts_utc": "2026-12-02T13:07:47Z",
-        "category": "SEC",
-        "symbols": [
-          "ACHR"
-        ],
-        "summary": "SEC 8-K [HARD_VETO: DILUTION_ITEM_302_UNREGISTERED] ACHR (score=0.0): 8-K - Archer Aviation Inc. (0001824502) (Filer)",
-        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,2.01,3.02,5.02,7.01,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/0001104659-26-133615-index.htm"
-      },
-      {
-        "id": "sec-1796216980-9d8bb3327d08",
-        "ts_et": "2026-12-02 08:09:40 ET",
-        "ts_utc": "2026-12-02T13:09:40Z",
-        "category": "SEC",
-        "symbols": [
-          "SLXN"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] SLXN (score=15.0): 8-K - Silexion Therapeutics Corp (0002022416) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/0001178913-26-005458-index.htm"
-      },
-      {
-        "id": "sec-1796217287-b92a9c742d47",
-        "ts_et": "2026-12-02 08:14:47 ET",
-        "ts_utc": "2026-12-02T13:14:47Z",
-        "category": "SEC",
-        "symbols": [
-          "ARE"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] ARE (score=15.0): 8-K - ALEXANDRIA REAL ESTATE EQUITIES, INC. (0001035443) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/0001035443-26-000084-index.htm"
-      },
       {
         "id": "sec-1796218051-6ebcee4b50c6",
         "ts_et": "2026-12-02 08:27:31 ET",
@@ -3378,6 +3317,90 @@
         ],
         "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 17 BELOW_930_INTRADAY_OPEN, 11 UNQUALIFIED, 1 STAGED_REVIEW",
         "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); UNH->CI (sc=52.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); WDC->STX (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
+      },
+      {
+        "id": "sec-1796247018-2f35c243778e",
+        "ts_et": "2026-12-02 16:30:18 ET",
+        "ts_utc": "2026-12-02T21:30:18Z",
+        "category": "SEC",
+        "symbols": [
+          "EPRT"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] EPRT (score=65.0): 8-K - ESSENTIAL PROPERTIES REALTY TRUST, INC. (0001728951) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1728951/000172895126000081/0001728951-26-000081-index.htm"
+      },
+      {
+        "id": "sec-1796247024-5c091109aa39",
+        "ts_et": "2026-12-02 16:30:24 ET",
+        "ts_utc": "2026-12-02T21:30:24Z",
+        "category": "SEC",
+        "symbols": [
+          "TOVX"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] TOVX (score=15.0): 8-K - Theriva Biologics, Inc. (0000894158) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[3.03,5.03,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/894158/000110465926133811/0001104659-26-133811-index.htm"
+      },
+      {
+        "id": "sec-1796247031-1f46c7399fab",
+        "ts_et": "2026-12-02 16:30:31 ET",
+        "ts_utc": "2026-12-02T21:30:31Z",
+        "category": "SEC",
+        "symbols": [
+          "MEDS"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] MEDS (score=65.0): 8-K - DataMeds AI, Inc. (0002030763) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2030763/000149315226055021/0001493152-26-055021-index.htm"
+      },
+      {
+        "id": "sec-1796247031-5368dc6ee638",
+        "ts_et": "2026-12-02 16:30:31 ET",
+        "ts_utc": "2026-12-02T21:30:31Z",
+        "category": "SEC",
+        "symbols": [
+          "AMCI"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] AMCI (score=15.0): 8-K - AMC Robotics Corp (0001937891) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.07] \u00b7 https://www.sec.gov/Archives/edgar/data/1937891/000149315226055022/0001493152-26-055022-index.htm"
+      },
+      {
+        "id": "sec-1796247033-eb865f23bc2b",
+        "ts_et": "2026-12-02 16:30:33 ET",
+        "ts_utc": "2026-12-02T21:30:33Z",
+        "category": "SEC",
+        "symbols": [
+          "BNBX"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] BNBX (score=65.0): 8-K - BNB PLUS CORP. (0000744452) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.01,5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/744452/000110465926133814/0001104659-26-133814-index.htm"
+      },
+      {
+        "id": "sec-1796247044-90f7453a851c",
+        "ts_et": "2026-12-02 16:30:44 ET",
+        "ts_utc": "2026-12-02T21:30:44Z",
+        "category": "SEC",
+        "symbols": [
+          "NJR"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] NJR (score=65.0): 8-K - NEW JERSEY RESOURCES CORP (0000356309) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/356309/000114036126046631/0001140361-26-046631-index.htm"
+      },
+      {
+        "id": "fr-blk-1796247058-96c466c326d6",
+        "ts_et": "2026-12-02 16:30:58 ET",
+        "ts_utc": "2026-12-02T21:30:58Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "CEG",
+          "CI",
+          "CRM",
+          "CRML",
+          "NOW",
+          "NVO",
+          "STX"
+        ],
+        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 17 BELOW_930_INTRADAY_OPEN, 10 UNQUALIFIED, 1 STAGED_REVIEW",
+        "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); UNH->CI (sc=52.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); WDC->STX (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -3422,8 +3445,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:30:53.303280+00:00",
-      "observed_at_et": "2026-12-02 16:30:53 ET",
+      "observed_at": "2026-12-02T21:32:10.663008+00:00",
+      "observed_at_et": "2026-12-02 16:32:10 ET",
       "fill_count": 3,
       "realized_gross": "9.00",
       "realized_net": null,
@@ -3498,8 +3521,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:30:53.504253+00:00",
-      "observed_at_et": "2026-12-02 16:30:53 ET",
+      "observed_at": "2026-12-02T21:32:10.863897+00:00",
+      "observed_at_et": "2026-12-02 16:32:10 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -3788,8 +3811,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:30:53.704229+00:00",
-      "observed_at_et": "2026-12-02 16:30:53 ET",
+      "observed_at": "2026-12-02T21:32:11.059746+00:00",
+      "observed_at_et": "2026-12-02 16:32:11 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4022,8 +4045,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:30:53.902420+00:00",
-      "observed_at_et": "2026-12-02 16:30:53 ET",
+      "observed_at": "2026-12-02T21:32:11.260024+00:00",
+      "observed_at_et": "2026-12-02 16:32:11 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4084,8 +4107,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:30:54.159767+00:00",
-      "observed_at_et": "2026-12-02 16:30:54 ET",
+      "observed_at": "2026-12-02T21:32:11.522261+00:00",
+      "observed_at_et": "2026-12-02 16:32:11 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5140,8 +5163,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:30:54.361465+00:00",
-      "observed_at_et": "2026-12-02 16:30:54 ET",
+      "observed_at": "2026-12-02T21:32:11.721841+00:00",
+      "observed_at_et": "2026-12-02 16:32:11 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
