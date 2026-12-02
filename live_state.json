@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796246165.7208412,
-  "generated_at_iso": "2026-12-02T21:16:05.720841+00:00",
-  "generated_at_et": "2026-12-02 16:16:05 ET",
+  "generated_at": 1796246253.9394412,
+  "generated_at_iso": "2026-12-02T21:17:33.939441+00:00",
+  "generated_at_et": "2026-12-02 16:17:33 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -37,16 +37,16 @@
   "runtime": {
     "execution_owner": "render",
     "status": "available",
-    "state": "RECONCILED",
-    "enabled": true,
+    "state": "RENDER_PRIMARY_EXECUTION",
+    "enabled": false,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
-    "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796246160.94788,
-    "observed_at_et": "2026-12-02 16:16:00 ET",
-    "reconciliation_at": 1796246160.9475048,
-    "reconciliation_at_et": "2026-12-02 16:16:00 ET",
-    "heartbeat_age_seconds": 5.2,
-    "reconciliation_age_seconds": 5.2,
+    "policy_sha256": null,
+    "observed_at": 1796246254.826474,
+    "observed_at_et": "2026-12-02 16:17:34 ET",
+    "reconciliation_at": null,
+    "reconciliation_at_et": null,
+    "heartbeat_age_seconds": null,
+    "reconciliation_age_seconds": null,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -662,228 +662,7 @@
     "live_candidates": [],
     "admitted_count": 0
   },
-  "flight_recorder": {
-    "schema": "bully.flight-recorder.v1",
-    "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T21:15:09.430668+00:00",
-    "timestamp_et": "2026-12-02 16:15:09 ET",
-    "observed_at": 1796246109.430668,
-    "gate_phase": "POST_CLOSE_AUDIT",
-    "late_entry_cutoff_active": false,
-    "policy_id": "bs7-educated-exit-v3",
-    "account": {
-      "status": "ACTIVE",
-      "equity": 76536.92,
-      "cash": 76536.92,
-      "last_equity": 76528.37
-    },
-    "position_projections": [],
-    "admitted_count": 1,
-    "admitted_candidates": [
-      {
-        "lead": "HUM",
-        "symbol": "ELV",
-        "lead_chg_pct": 5.27,
-        "down_chg_pct": 0.0,
-        "score": 92.5,
-        "reasons": [
-          "Lead HUM +5.3% (|chg|>=2.0%, dir=LONG, sign=+1)",
-          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
-          "SW_STALE_MULTIDAY_CATALYST_IGNORED(age=2.2h,rule=INTRADAY_GT_2H)",
-          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.55)"
-        ]
-      }
-    ],
-    "blocked_candidates_sample": [
-      {
-        "lead": "AMAT",
-        "symbol": "KLAC",
-        "lead_chg_pct": -4.21,
-        "down_chg_pct": 0.0,
-        "score": 82.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "LLY",
-        "symbol": "NVO",
-        "lead_chg_pct": 2.55,
-        "down_chg_pct": 0.0,
-        "score": 78.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "CRM",
-        "symbol": "NOW",
-        "lead_chg_pct": -12.08,
-        "down_chg_pct": 0.0,
-        "score": 56.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "MP",
-        "symbol": "CRML",
-        "lead_chg_pct": 4.26,
-        "down_chg_pct": 0.0,
-        "score": 50.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "KLAC",
-        "symbol": "AMAT",
-        "lead_chg_pct": -3.71,
-        "down_chg_pct": 0.0,
-        "score": 50.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "TSM",
-        "symbol": "LRCX",
-        "lead_chg_pct": -2.07,
-        "down_chg_pct": 0.0,
-        "score": 49.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "NOW",
-        "symbol": "CRM",
-        "lead_chg_pct": -3.47,
-        "down_chg_pct": 0.0,
-        "score": 46.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "ZS",
-        "symbol": "CRWD",
-        "lead_chg_pct": 2.21,
-        "down_chg_pct": 0.0,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "STX",
-        "symbol": "WDC",
-        "lead_chg_pct": -2.72,
-        "down_chg_pct": 0.0,
-        "score": 45.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "CEG",
-        "symbol": "CCJ",
-        "lead_chg_pct": 3.09,
-        "down_chg_pct": 0.0,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "AMGN",
-        "symbol": "BMY",
-        "lead_chg_pct": 3.39,
-        "down_chg_pct": 0.0,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "WDC",
-        "symbol": "STX",
-        "lead_chg_pct": -4.26,
-        "down_chg_pct": 0.0,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "ZS",
-        "symbol": "PANW",
-        "lead_chg_pct": 2.21,
-        "down_chg_pct": 0.0,
-        "score": 39.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "UNH",
-        "symbol": "CI",
-        "lead_chg_pct": 2.47,
-        "down_chg_pct": 0.0,
-        "score": 38.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "BMY",
-        "symbol": "AMGN",
-        "lead_chg_pct": 2.29,
-        "down_chg_pct": 0.0,
-        "score": 35.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
-      }
-    ],
-    "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 25,
-      "BELOW_930_INTRADAY_OPEN": 16,
-      "UNQUALIFIED": 14
-    },
-    "app_health": {
-      "backend_50425": {
-        "ok": false,
-        "error": "<urlopen error [Errno 111] Connection refused>"
-      },
-      "gateway_50426": {
-        "ok": false,
-        "error": "<urlopen error [Errno 111] Connection refused>"
-      }
-    }
-  },
+  "flight_recorder": null,
   "mobile_overrides": {
     "schema": "bully.mobile-overrides.v1",
     "trading_enabled": false,
@@ -914,7 +693,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 16:15:53 ET",
+    "updated_at_et": "2026-12-02 16:17:02 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -938,21 +717,52 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-12-02T21:15:53.668535+00:00",
-        "last_published_utc": "2026-12-02T21:15:28+00:00"
+        "last_received_utc": "2026-12-02T21:16:16.053779+00:00",
+        "last_published_utc": "2026-12-02T21:15:30+00:00"
       }
     },
     "summary": {
       "total_items": 350,
-      "new_ingested_this_call": 2,
-      "recycled_suppressed_this_call": 0,
+      "new_ingested_this_call": 17,
+      "recycled_suppressed_this_call": 38,
       "rejected_pit_this_call": 0,
-      "confirmed_catalysts": 27,
+      "confirmed_catalysts": 26,
       "hard_vetoed": 25,
-      "recycled_suppressed_total": 1290747,
-      "rejected_pit_total": 18617
+      "recycled_suppressed_total": 1291069,
+      "rejected_pit_total": 18627
     },
     "items": [
+      {
+        "id": "ext-sec_edgar-e46f1c43af",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "SPXC",
+        "headline": "8-K - SPX Technologies, Inc. (0000088205) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001104659-26-133783  Size:  200 KB\n Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "d9f9a6f7556175f794c2f5df1c869393378ef2bddc530fc49c73976e2078bc88",
+        "url": "https://www.sec.gov/Archives/edgar/data/88205/000110465926133783/0001104659-26-133783-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:15:30+00:00",
+        "received_at_utc": "2026-12-02T21:16:16.053779+00:00",
+        "fingerprint": "8752f72e88e18b96",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4081,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "5.02",
+          "9.01"
+        ]
+      },
       {
         "id": "ext-sec_edgar-d9b3f05857",
         "channel": "sec_edgar",
@@ -1470,37 +1280,6 @@
         "is_hard_veto": false,
         "hard_veto_flags": [],
         "ibkr_fee_rate_pct": 0.3194,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "2.02",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-72e402cab3",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "CRM",
-        "headline": "8-K - Salesforce, Inc. (0001108524) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001108524-26-000258  Size:  777 KB\n Item 2.02: Results of Operations and Financial Condition\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "c3fe1033b606d115dc5ef9a9ebe11c3aef774d2656d72f744de54f9ef2b4580b",
-        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/0001108524-26-000258-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:06:37+00:00",
-        "received_at_utc": "2026-12-02T21:07:09.341102+00:00",
-        "fingerprint": "3049eab8a19da810",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.25,
         "status": "STAGED_REVIEW_SHADOW",
         "review_required": true,
         "shadow_only": true,
@@ -2174,19 +1953,533 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 16:16:07 ET",
-    "total_events": 834,
+    "updated_at_et": "2026-12-02 16:17:36 ET",
+    "total_events": 87,
     "counts_by_category": {
-      "BLOCKED": 444,
-      "HEARTBEAT": 41,
       "SEC": 80,
-      "ADMITTED": 252,
-      "RATCHET": 16,
+      "BLOCKED": 6,
       "SHOCKWAVE": 1
     },
     "entries": [
       {
-        "id": "sec-102-1796242231",
+        "id": "sec-1796213972-529b34b89282",
+        "ts_et": "2026-12-02 07:19:32 ET",
+        "ts_utc": "2026-12-02T12:19:32Z",
+        "category": "SEC",
+        "symbols": [
+          "SHC"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] SHC (score=15.0): 8-K - Sotera Health Co (0001822479) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1822479/000110465926133603/0001104659-26-133603-index.htm"
+      },
+      {
+        "id": "sec-1796214536-2eed23d6094a",
+        "ts_et": "2026-12-02 07:28:56 ET",
+        "ts_utc": "2026-12-02T12:28:56Z",
+        "category": "SEC",
+        "symbols": [
+          "CBRL"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] CBRL (score=65.0): 8-K - CRACKER BARREL OLD COUNTRY STORE, INC (0001067294) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1067294/000110465926133605/0001104659-26-133605-index.htm"
+      },
+      {
+        "id": "sec-1796214605-3a774b789afb",
+        "ts_et": "2026-12-02 07:30:05 ET",
+        "ts_utc": "2026-12-02T12:30:05Z",
+        "category": "SEC",
+        "symbols": [
+          "OSUR"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] OSUR (score=15.0): 8-K - ORASURE TECHNOLOGIES INC (0001116463) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1116463/000111646326000072/0001116463-26-000072-index.htm"
+      },
+      {
+        "id": "sec-1796214936-457e72e332c2",
+        "ts_et": "2026-12-02 07:35:36 ET",
+        "ts_utc": "2026-12-02T12:35:36Z",
+        "category": "SEC",
+        "symbols": [
+          "SIGA"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] SIGA (score=65.0): 8-K - SIGA TECHNOLOGIES INC (0001010086) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1010086/000114036126046463/0001140361-26-046463-index.htm"
+      },
+      {
+        "id": "sec-1796215642-0adfd409eb6c",
+        "ts_et": "2026-12-02 07:47:22 ET",
+        "ts_utc": "2026-12-02T12:47:22Z",
+        "category": "SEC",
+        "symbols": [
+          "VDTA"
+        ],
+        "summary": "SEC S-1 [HARD_VETO: DILUTION_S-1_OFFERING] VDTA (score=0.0): S-1 - Vertical Data Inc. (0002033264) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 flags=[DILUTION_S-1_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm"
+      },
+      {
+        "id": "sec-1796215887-9729fb6c180f",
+        "ts_et": "2026-12-02 07:51:27 ET",
+        "ts_utc": "2026-12-02T12:51:27Z",
+        "category": "SEC",
+        "symbols": [
+          "OEC"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] OEC (score=15.0): 8-K - Orion S.A. (0001609804) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1609804/000149315226054908/0001493152-26-054908-index.htm"
+      },
+      {
+        "id": "sec-1796216417-cbc780cf86c4",
+        "ts_et": "2026-12-02 08:00:17 ET",
+        "ts_utc": "2026-12-02T13:00:17Z",
+        "category": "SEC",
+        "symbols": [
+          "DLX"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] DLX (score=15.0): 8-K - DELUXE CORP (0000027996) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/27996/000002799626000141/0000027996-26-000141-index.htm"
+      },
+      {
+        "id": "sec-1796216417-e7444433ea44",
+        "ts_et": "2026-12-02 08:00:17 ET",
+        "ts_utc": "2026-12-02T13:00:17Z",
+        "category": "SEC",
+        "symbols": [
+          "SLE"
+        ],
+        "summary": "SEC 8-K [HARD_VETO: DILUTION_ITEM_302_UNREGISTERED] SLE (score=0.0): 8-K - Superplanet, Inc. (0001621672) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,2.01,3.02,3.03,5.01,5.02] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1621672/000143774926038615/0001437749-26-038615-index.htm"
+      },
+      {
+        "id": "sec-1796216423-4cdb8acebfa9",
+        "ts_et": "2026-12-02 08:00:23 ET",
+        "ts_utc": "2026-12-02T13:00:23Z",
+        "category": "SEC",
+        "symbols": [
+          "NTRP"
+        ],
+        "summary": "SEC 8-K [HARD_VETO: DILUTION_ITEM_302_UNREGISTERED] NTRP (score=0.0): 8-K - NextTrip, Inc. (0000788611) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,3.02,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/788611/000149315226054912/0001493152-26-054912-index.htm"
+      },
+      {
+        "id": "sec-1796216423-9e17446b621b",
+        "ts_et": "2026-12-02 08:00:23 ET",
+        "ts_utc": "2026-12-02T13:00:23Z",
+        "category": "SEC",
+        "symbols": [
+          "EXOZ"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] EXOZ (score=15.0): 8-K - EXOZYMES INC. (0002010788) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2010788/000149315226054910/0001493152-26-054910-index.htm"
+      },
+      {
+        "id": "sec-1796216430-1b1f50d2873e",
+        "ts_et": "2026-12-02 08:00:30 ET",
+        "ts_utc": "2026-12-02T13:00:30Z",
+        "category": "SEC",
+        "symbols": [
+          "BSIN"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] BSIN (score=15.0): 8-K - BIG SKY INDUSTRIAL INC. (0000101594) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/101594/000143774926038616/0001437749-26-038616-index.htm"
+      },
+      {
+        "id": "sec-1796216434-8d5fb4a1e7f9",
+        "ts_et": "2026-12-02 08:00:34 ET",
+        "ts_utc": "2026-12-02T13:00:34Z",
+        "category": "SEC",
+        "symbols": [
+          "SFD"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] SFD (score=15.0): 8-K - SMITHFIELD FOODS INC (0000091388) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/91388/000009138826000073/0000091388-26-000073-index.htm"
+      },
+      {
+        "id": "sec-1796216867-d21644e16784",
+        "ts_et": "2026-12-02 08:07:47 ET",
+        "ts_utc": "2026-12-02T13:07:47Z",
+        "category": "SEC",
+        "symbols": [
+          "ACHR"
+        ],
+        "summary": "SEC 8-K [HARD_VETO: DILUTION_ITEM_302_UNREGISTERED] ACHR (score=0.0): 8-K - Archer Aviation Inc. (0001824502) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,2.01,3.02,5.02,7.01,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/0001104659-26-133615-index.htm"
+      },
+      {
+        "id": "sec-1796216980-9d8bb3327d08",
+        "ts_et": "2026-12-02 08:09:40 ET",
+        "ts_utc": "2026-12-02T13:09:40Z",
+        "category": "SEC",
+        "symbols": [
+          "SLXN"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] SLXN (score=15.0): 8-K - Silexion Therapeutics Corp (0002022416) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/0001178913-26-005458-index.htm"
+      },
+      {
+        "id": "sec-1796217287-b92a9c742d47",
+        "ts_et": "2026-12-02 08:14:47 ET",
+        "ts_utc": "2026-12-02T13:14:47Z",
+        "category": "SEC",
+        "symbols": [
+          "ARE"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] ARE (score=15.0): 8-K - ALEXANDRIA REAL ESTATE EQUITIES, INC. (0001035443) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/0001035443-26-000084-index.htm"
+      },
+      {
+        "id": "sec-1796218051-6ebcee4b50c6",
+        "ts_et": "2026-12-02 08:27:31 ET",
+        "ts_utc": "2026-12-02T13:27:31Z",
+        "category": "SEC",
+        "symbols": [
+          "PEW"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] PEW (score=15.0): 8-K - GrabAGun Digital Holdings Inc. (0002051380) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2051380/000121390026125722/0001213900-26-125722-index.htm"
+      },
+      {
+        "id": "sec-1796218221-20c45aadf39a",
+        "ts_et": "2026-12-02 08:30:21 ET",
+        "ts_utc": "2026-12-02T13:30:21Z",
+        "category": "SEC",
+        "symbols": [
+          "THRY"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] THRY (score=15.0): 8-K - Thryv Holdings, Inc. (0001556739) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1556739/000114036126046470/0001140361-26-046470-index.htm"
+      },
+      {
+        "id": "sec-1796218235-60764ecd7894",
+        "ts_et": "2026-12-02 08:30:35 ET",
+        "ts_utc": "2026-12-02T13:30:35Z",
+        "category": "SEC",
+        "symbols": [
+          "NHP"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] NHP (score=15.0): 8-K - National Healthcare Properties, Inc. (0001561032) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1561032/000114036126046471/0001140361-26-046471-index.htm"
+      },
+      {
+        "id": "sec-1796218766-cd88662627d7",
+        "ts_et": "2026-12-02 08:39:26 ET",
+        "ts_utc": "2026-12-02T13:39:26Z",
+        "category": "SEC",
+        "symbols": [
+          "SOWG"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] SOWG (score=15.0): 8-K - Sow Good Inc. (0001490161) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1490161/000182912626013013/0001829126-26-013013-index.htm"
+      },
+      {
+        "id": "sec-1796220007-4fef72ad3f06",
+        "ts_et": "2026-12-02 09:00:07 ET",
+        "ts_utc": "2026-12-02T14:00:07Z",
+        "category": "SEC",
+        "symbols": [
+          "CPBI"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] CPBI (score=65.0): 8-K - Central Plains Bancshares, Inc. (0001979332) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1979332/000119312526484422/0001193125-26-484422-index.htm"
+      },
+      {
+        "id": "sec-1796220019-7bd28e0247a4",
+        "ts_et": "2026-12-02 09:00:19 ET",
+        "ts_utc": "2026-12-02T14:00:19Z",
+        "category": "SEC",
+        "symbols": [
+          "BOXL"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] BOXL (score=15.0): 8-K - Boxlight Corp (0001624512) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/0001437749-26-038618-index.htm"
+      },
+      {
+        "id": "sec-1796220051-63f2be6c20e1",
+        "ts_et": "2026-12-02 09:00:51 ET",
+        "ts_utc": "2026-12-02T14:00:51Z",
+        "category": "SEC",
+        "symbols": [
+          "PBT"
+        ],
+        "summary": "SEC 8-K [HARD_VETO: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] PBT (score=0.0): 8-K - PERMIAN BASIN ROYALTY TRUST (0000319654) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[2.01,3.01,7.01,9.01] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] \u00b7 https://www.sec.gov/Archives/edgar/data/319654/000119312526484423/0001193125-26-484423-index.htm"
+      },
+      {
+        "id": "sec-1796220149-43b38e8aa528",
+        "ts_et": "2026-12-02 09:02:29 ET",
+        "ts_utc": "2026-12-02T14:02:29Z",
+        "category": "SEC",
+        "symbols": [
+          "UMEW"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] UMEW (score=65.0): 8-K - UMeWorld Inc. (0001114936) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1114936/000147793226007361/0001477932-26-007361-index.htm"
+      },
+      {
+        "id": "sec-1796220811-f83fb6e719d9",
+        "ts_et": "2026-12-02 09:13:31 ET",
+        "ts_utc": "2026-12-02T14:13:31Z",
+        "category": "SEC",
+        "symbols": [
+          "NNN"
+        ],
+        "summary": "SEC 424B5 [HARD_VETO: DILUTION_424B5_OFFERING] NNN (score=0.0): 424B5 - NNN REIT, INC. (0000751364) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 flags=[DILUTION_424B5_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/751364/000119312526484433/0001193125-26-484433-index.htm"
+      },
+      {
+        "id": "sec-1796221221-241fde6f0cca",
+        "ts_et": "2026-12-02 09:20:21 ET",
+        "ts_utc": "2026-12-02T14:20:21Z",
+        "category": "SEC",
+        "symbols": [
+          "SWAG"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] SWAG (score=65.0): 8-K - Stran & Company, Inc. (0001872525) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1872525/000121390026125742/0001213900-26-125742-index.htm"
+      },
+      {
+        "id": "sec-1796221394-0c4f5e86a43c",
+        "ts_et": "2026-12-02 09:23:14 ET",
+        "ts_utc": "2026-12-02T14:23:14Z",
+        "category": "SEC",
+        "symbols": [
+          "CSL"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] CSL (score=15.0): 8-K - CARLISLE COMPANIES INC (0000790051) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/790051/000079005126000059/0000790051-26-000059-index.htm"
+      },
+      {
+        "id": "sec-1796221451-6eb69494ee35",
+        "ts_et": "2026-12-02 09:24:11 ET",
+        "ts_utc": "2026-12-02T14:24:11Z",
+        "category": "SEC",
+        "symbols": [
+          "CHRS"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] CHRS (score=65.0): 8-K - Coherus Oncology, Inc. (0001512762) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1512762/000110465926133632/0001104659-26-133632-index.htm"
+      },
+      {
+        "id": "sec-1796223637-04d7cf797e79",
+        "ts_et": "2026-12-02 10:00:37 ET",
+        "ts_utc": "2026-12-02T15:00:37Z",
+        "category": "SEC",
+        "symbols": [
+          "CRMZ"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] CRMZ (score=15.0): 8-K/A - CREDITRISKMONITOR COM INC (0000315958) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/315958/000114036126046476/0001140361-26-046476-index.htm"
+      },
+      {
+        "id": "sec-1796223763-ff1acdd012c0",
+        "ts_et": "2026-12-02 10:02:43 ET",
+        "ts_utc": "2026-12-02T15:02:43Z",
+        "category": "SEC",
+        "symbols": [
+          "UKSK"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] UKSK (score=15.0): 8-K - United KSK Corp (0001439264) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1439264/000168316826009227/0001683168-26-009227-index.htm"
+      },
+      {
+        "id": "sec-1796224479-4318a70deab8",
+        "ts_et": "2026-12-02 10:14:39 ET",
+        "ts_utc": "2026-12-02T15:14:39Z",
+        "category": "SEC",
+        "symbols": [
+          "SOBR"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] SOBR (score=65.0): 8-K - SOBR Safe, Inc. (0001425627) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,4.01,5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/0001477932-26-007363-index.htm"
+      },
+      {
+        "id": "sec-1796226274-0c0686f4e6cc",
+        "ts_et": "2026-12-02 10:44:34 ET",
+        "ts_utc": "2026-12-02T15:44:34Z",
+        "category": "SEC",
+        "symbols": [
+          "DXR"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] DXR (score=15.0): 8-K - DAXOR CORP (0000027367) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/27367/000149315226054918/0001493152-26-054918-index.htm"
+      },
+      {
+        "id": "sec-1796226595-579ae5d513c0",
+        "ts_et": "2026-12-02 10:49:55 ET",
+        "ts_utc": "2026-12-02T15:49:55Z",
+        "category": "SEC",
+        "symbols": [
+          "BIXT"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] BIXT (score=15.0): 8-K - BIOXYTRAN, INC (0001445815) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1445815/000149315226054920/0001493152-26-054920-index.htm"
+      },
+      {
+        "id": "sec-1796226805-e39ac0ab72cf",
+        "ts_et": "2026-12-02 10:53:25 ET",
+        "ts_utc": "2026-12-02T15:53:25Z",
+        "category": "SEC",
+        "symbols": [
+          "AES"
+        ],
+        "summary": "SEC 8-K [HARD_VETO: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT,MA_BUYOUT_CAP_D006] AES (score=0.0): 8-K - AES CORP (0000874761) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[2.01,3.01,3.03,5.01,5.02,5.03] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT,MA_BUYOUT_CAP_D006] \u00b7 https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/0001140361-26-046489-index.htm"
+      },
+      {
+        "id": "sec-1796228219-8e1998314435",
+        "ts_et": "2026-12-02 11:16:59 ET",
+        "ts_utc": "2026-12-02T16:16:59Z",
+        "category": "SEC",
+        "symbols": [
+          "NXNT"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] NXNT (score=15.0): 8-K - Nexscient, Inc. (0001976663) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1976663/000147793226007366/0001477932-26-007366-index.htm"
+      },
+      {
+        "id": "sec-1796228730-04bb9aabe430",
+        "ts_et": "2026-12-02 11:25:30 ET",
+        "ts_utc": "2026-12-02T16:25:30Z",
+        "category": "SEC",
+        "symbols": [
+          "TECH"
+        ],
+        "summary": "SEC 8-K [HARD_VETO: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT,ITEM_102_AGREEMENT_TERMINATED] TECH (score=0.0): 8-K - BIO-TECHNE Corp (0000842023) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.02,2.01,3.01,3.03,5.01,5.02] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT,ITEM_102_AGREEMENT_TERMINATED] \u00b7 https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/0001140361-26-046493-index.htm"
+      },
+      {
+        "id": "sec-1796229304-43240dbd9ac6",
+        "ts_et": "2026-12-02 11:35:04 ET",
+        "ts_utc": "2026-12-02T16:35:04Z",
+        "category": "SEC",
+        "symbols": [
+          "FUL"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] FUL (score=15.0): 8-K - FULLER H B CO (0000039368) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/39368/000143774926038626/0001437749-26-038626-index.htm"
+      },
+      {
+        "id": "sec-1796229560-0a0bf8330d04",
+        "ts_et": "2026-12-02 11:39:20 ET",
+        "ts_utc": "2026-12-02T16:39:20Z",
+        "category": "SEC",
+        "symbols": [
+          "DE"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] DE (score=15.0): 8-K - DEERE & CO (0000315189) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/0001104659-26-133683-index.htm"
+      },
+      {
+        "id": "sec-1796230546-49d45eea329c",
+        "ts_et": "2026-12-02 11:55:46 ET",
+        "ts_utc": "2026-12-02T16:55:46Z",
+        "category": "SEC",
+        "symbols": [
+          "NSIT"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] NSIT (score=15.0): 8-K - INSIGHT ENTERPRISES INC (0000932696) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/932696/000093269626000093/0000932696-26-000093-index.htm"
+      },
+      {
+        "id": "sec-1796231828-9fc4bf84238e",
+        "ts_et": "2026-12-02 12:17:08 ET",
+        "ts_utc": "2026-12-02T17:17:08Z",
+        "category": "SEC",
+        "symbols": [
+          "GLW"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] GLW (score=15.0): 8-K - CORNING INC /NY (0000024741) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/0001206774-26-000621-index.htm"
+      },
+      {
+        "id": "sec-1796232833-768027c4dbbf",
+        "ts_et": "2026-12-02 12:33:53 ET",
+        "ts_utc": "2026-12-02T17:33:53Z",
+        "category": "SEC",
+        "symbols": [
+          "GBR"
+        ],
+        "summary": "SEC 8-K [CONFIRMED_CATALYST] GBR (score=65.0): 8-K - New Concept Energy, Inc. (0000105744) (Filer)",
+        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/105744/000121465926014997/0001214659-26-014997-index.htm"
+      },
+      {
+        "id": "sec-1796236205-20ce557dae8d",
+        "ts_et": "2026-12-02 13:30:05 ET",
+        "ts_utc": "2026-12-02T18:30:05Z",
+        "category": "SEC",
+        "symbols": [
+          "AERA"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] AERA (score=15.0): 8-K - AI Era Corp. (0001605331) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1605331/000166357726000375/0001663577-26-000375-index.htm"
+      },
+      {
+        "id": "cat-1796238100-a18572c136a2",
+        "ts_et": "2026-12-02 14:01:40 ET",
+        "ts_utc": "2026-12-02T19:01:40Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "LITE"
+        ],
+        "summary": "HARD_VETO [BENZINGA] LITE: BofA Securities Highlights Dilution and Integration Risks in Marvell's Planned Acquisition of Lumentum",
+        "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-1796238106-b8ffb9ccdd86",
+        "ts_et": "2026-12-02 14:01:46 ET",
+        "ts_utc": "2026-12-02T19:01:46Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "RJF"
+        ],
+        "summary": "HARD_VETO [BENZINGA] RJF: Raymond James Acts as Co-Manager for Summit Hotel Properties Public Offering",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-1796238113-3fb097f9a8b3",
+        "ts_et": "2026-12-02 14:01:53 ET",
+        "ts_utc": "2026-12-02T19:01:53Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AES"
+        ],
+        "summary": "HARD_VETO [BENZINGA] AES: The AES Corporation Completes Take-Private Acquisition by Consortium Led by Global Infrastructure Partners and",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-1796238113-902568b5d40f",
+        "ts_et": "2026-12-02 14:01:53 ET",
+        "ts_utc": "2026-12-02T19:01:53Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "SF"
+        ],
+        "summary": "HARD_VETO [BENZINGA] SF: Stifel Europe Acts as Sole Global Coordinator for Carvolix Private Placement",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-1796238113-c2fc16e378c4",
+        "ts_et": "2026-12-02 14:01:53 ET",
+        "ts_utc": "2026-12-02T19:01:53Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AES"
+        ],
+        "summary": "HARD_VETO [BENZINGA] AES: AES Appoints Ricardo Manuel Falu as CEO Following Take-Private Completion",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "cat-1796238122-fd3a11246357",
+        "ts_et": "2026-12-02 14:02:02 ET",
+        "ts_utc": "2026-12-02T19:02:02Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "NP"
+        ],
+        "summary": "HARD_VETO [BENZINGA] NP: Neptune Insurance Holdings Inc. Announces Pricing of Upsized Public Offering",
+        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
+      },
+      {
+        "id": "sec-1796242231-bca935ba3e96",
         "ts_et": "2026-12-02 15:10:31 ET",
         "ts_utc": "2026-12-02T20:10:31Z",
         "category": "SEC",
@@ -2197,81 +2490,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,3.02,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1872292/000149315226054967/0001493152-26-054967-index.htm"
       },
       {
-        "id": "fr-adm-432-1796242235",
-        "ts_et": "2026-12-02 15:10:35 ET",
-        "ts_utc": "2026-12-02T20:10:35Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "DHR",
-          "ELV",
-          "EME"
-        ],
-        "summary": "ADMITTED 3 candidate(s): ELV, EME, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | EME (lead PWR) score=88.0 [ADMITTED] | DHR (lead TMO) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-432-1796242235",
-        "ts_et": "2026-12-02 15:10:35 ET",
-        "ts_utc": "2026-12-02T20:10:35Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CEG",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 7 BELOW_INTRADAY_VWAP, 3 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=91.0, ROOT_ALREADY_HELD); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-433-1796242308",
-        "ts_et": "2026-12-02 15:11:48 ET",
-        "ts_utc": "2026-12-02T20:11:48Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-adm-434-1796242379",
-        "ts_et": "2026-12-02 15:12:59 ET",
-        "ts_utc": "2026-12-02T20:12:59Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 3 candidate(s): BMY, ELV, DHR",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=89.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-434-1796242379",
-        "ts_et": "2026-12-02 15:12:59 ET",
-        "ts_utc": "2026-12-02T20:12:59Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "CCJ",
-          "CEG",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 14 UNQUALIFIED, 7 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=91.0, ROOT_ALREADY_HELD); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED); VST->CEG (sc=49.0, UNQUALIFIED)"
-      },
-      {
-        "id": "sec-97-1796242449",
+        "id": "sec-1796242449-d45369edd163",
         "ts_et": "2026-12-02 15:14:09 ET",
         "ts_utc": "2026-12-02T20:14:09Z",
         "category": "SEC",
@@ -2282,129 +2501,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1039828/000103982826000024/0001039828-26-000024-index.htm"
       },
       {
-        "id": "fr-adm-435-1796242476",
-        "ts_et": "2026-12-02 15:14:36 ET",
-        "ts_utc": "2026-12-02T20:14:36Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "DHR",
-          "ELV",
-          "EME"
-        ],
-        "summary": "ADMITTED 4 candidate(s): BMY, ELV, EME, DHR",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] | EME (lead PWR) score=94.0 [ADMITTED] | DHR (lead TMO) score=89.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-435-1796242476",
-        "ts_et": "2026-12-02 15:14:36 ET",
-        "ts_utc": "2026-12-02T20:14:36Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "CCJ",
-          "CEG",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 13 UNQUALIFIED, 8 BELOW_INTRADAY_VWAP, 3 BELOW_930_INTRADAY_OPEN, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=82.0, STAGED_REVIEW); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); VST->CEG (sc=49.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-436-1796242564",
-        "ts_et": "2026-12-02 15:16:04 ET",
-        "ts_utc": "2026-12-02T20:16:04Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=89.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-436-1796242564",
-        "ts_et": "2026-12-02 15:16:04 ET",
-        "ts_utc": "2026-12-02T20:16:04Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "DXCM",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 14 UNQUALIFIED, 8 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=95.0, ROOT_ALREADY_HELD); LLY->DXCM (sc=84.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-adm-437-1796242636",
-        "ts_et": "2026-12-02 15:17:16 ET",
-        "ts_utc": "2026-12-02T20:17:16Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=86.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-437-1796242636",
-        "ts_et": "2026-12-02 15:17:16 ET",
-        "ts_utc": "2026-12-02T20:17:16Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 14 UNQUALIFIED, 8 BELOW_INTRADAY_VWAP, 3 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=92.0, ROOT_ALREADY_HELD); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-438-1796242700",
-        "ts_et": "2026-12-02 15:18:20 ET",
-        "ts_utc": "2026-12-02T20:18:20Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=89.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-438-1796242700",
-        "ts_et": "2026-12-02 15:18:20 ET",
-        "ts_utc": "2026-12-02T20:18:20Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 7 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=92.0, ROOT_ALREADY_HELD); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "sec-91-1796242722",
+        "id": "sec-1796242722-7ac57a029420",
         "ts_et": "2026-12-02 15:18:42 ET",
         "ts_utc": "2026-12-02T20:18:42Z",
         "category": "SEC",
@@ -2415,7 +2512,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.07,7.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2102713/000119312526485078/0001193125-26-485078-index.htm"
       },
       {
-        "id": "sec-88-1796242768",
+        "id": "sec-1796242768-428f21b3ca94",
         "ts_et": "2026-12-02 15:19:28 ET",
         "ts_utc": "2026-12-02T20:19:28Z",
         "category": "SEC",
@@ -2426,426 +2523,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[3.01,5.07,8.01] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] \u00b7 https://www.sec.gov/Archives/edgar/data/798528/000119312526485080/0001193125-26-485080-index.htm"
       },
       {
-        "id": "fr-adm-439-1796242780",
-        "ts_et": "2026-12-02 15:19:40 ET",
-        "ts_utc": "2026-12-02T20:19:40Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "ELV"
-        ],
-        "summary": "ADMITTED 1 candidate(s): ELV",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-439-1796242780",
-        "ts_et": "2026-12-02 15:19:40 ET",
-        "ts_utc": "2026-12-02T20:19:40Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "DHR",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 16 UNQUALIFIED, 8 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=95.0, ROOT_ALREADY_HELD); TMO->DHR (sc=82.5, STAGED_REVIEW); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-adm-440-1796242843",
-        "ts_et": "2026-12-02 15:20:43 ET",
-        "ts_utc": "2026-12-02T20:20:43Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=89.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-440-1796242843",
-        "ts_et": "2026-12-02 15:20:43 ET",
-        "ts_utc": "2026-12-02T20:20:43Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 14 UNQUALIFIED, 9 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=95.0, ROOT_ALREADY_HELD); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-441-1796242910",
-        "ts_et": "2026-12-02 15:21:50 ET",
-        "ts_utc": "2026-12-02T20:21:50Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 14 UNQUALIFIED, 10 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=92.0, ROOT_ALREADY_HELD); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-442-1796242989",
-        "ts_et": "2026-12-02 15:23:09 ET",
-        "ts_utc": "2026-12-02T20:23:09Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 10 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=92.0, ROOT_ALREADY_HELD); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-443-1796243087",
-        "ts_et": "2026-12-02 15:24:47 ET",
-        "ts_utc": "2026-12-02T20:24:47Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "NVO",
-          "REGN",
-          "VRTX",
-          "WST"
-        ],
-        "summary": "BLOCKED gate summary: 16 UNQUALIFIED, 11 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=86.0, ROOT_ALREADY_HELD); CEG->CCJ (sc=54.0, UNQUALIFIED); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-444-1796243152",
-        "ts_et": "2026-12-02 15:25:52 ET",
-        "ts_utc": "2026-12-02T20:25:52Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=86.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-adm-445-1796243216",
-        "ts_et": "2026-12-02 15:26:56 ET",
-        "ts_utc": "2026-12-02T20:26:56Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 3 candidate(s): BMY, ELV, DHR",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=86.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-445-1796243216",
-        "ts_et": "2026-12-02 15:26:56 ET",
-        "ts_utc": "2026-12-02T20:26:56Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN",
-          "VRTX",
-          "WST"
-        ],
-        "summary": "BLOCKED gate summary: 16 UNQUALIFIED, 10 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=92.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); REGN->VRTX (sc=48.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-446-1796243281",
-        "ts_et": "2026-12-02 15:28:01 ET",
-        "ts_utc": "2026-12-02T20:28:01Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN",
-          "VRTX",
-          "WST"
-        ],
-        "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 10 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=92.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); REGN->VRTX (sc=48.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-447-1796243387",
-        "ts_et": "2026-12-02 15:29:47 ET",
-        "ts_utc": "2026-12-02T20:29:47Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): BMY, ELV",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-447-1796243387",
-        "ts_et": "2026-12-02 15:29:47 ET",
-        "ts_utc": "2026-12-02T20:29:47Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CCJ",
-          "CI",
-          "CRML",
-          "DHR",
-          "NVO",
-          "REGN",
-          "VRTX",
-          "WST"
-        ],
-        "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 10 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=92.0, ROOT_ALREADY_HELD); TMO->DHR (sc=76.5, STAGED_REVIEW); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-448-1796243468",
-        "ts_et": "2026-12-02 15:31:08 ET",
-        "ts_utc": "2026-12-02T20:31:08Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 3 candidate(s): ELV, BMY, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | BMY (lead AMGN) score=99.0 [ADMITTED] | DHR (lead TMO) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-448-1796243468",
-        "ts_et": "2026-12-02 15:31:08 ET",
-        "ts_utc": "2026-12-02T20:31:08Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "A",
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 12 UNQUALIFIED, 8 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=88.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); WDC->STX (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-adm-449-1796243539",
-        "ts_et": "2026-12-02 15:32:19 ET",
-        "ts_utc": "2026-12-02T20:32:19Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 3 candidate(s): BMY, ELV, DHR",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=88.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-449-1796243539",
-        "ts_et": "2026-12-02 15:32:19 ET",
-        "ts_utc": "2026-12-02T20:32:19Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CCJ",
-          "CRML",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX",
-          "VRTX",
-          "WST"
-        ],
-        "summary": "BLOCKED gate summary: 13 UNQUALIFIED, 12 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=88.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); WDC->STX (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-adm-450-1796243608",
-        "ts_et": "2026-12-02 15:33:28 ET",
-        "ts_utc": "2026-12-02T20:33:28Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 3 candidate(s): BMY, ELV, DHR",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-450-1796243608",
-        "ts_et": "2026-12-02 15:33:28 ET",
-        "ts_utc": "2026-12-02T20:33:28Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CI",
-          "CRML",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX",
-          "VRTX",
-          "WST"
-        ],
-        "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 12 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=94.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); WDC->STX (sc=50.0, BELOW_INTRADAY_VWAP); ZS->PANW (sc=49.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-451-1796243699",
-        "ts_et": "2026-12-02 15:34:59 ET",
-        "ts_utc": "2026-12-02T20:34:59Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, BMY",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | BMY (lead AMGN) score=94.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-451-1796243699",
-        "ts_et": "2026-12-02 15:34:59 ET",
-        "ts_utc": "2026-12-02T20:34:59Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CI",
-          "CRML",
-          "DHR",
-          "HUM",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 14 BELOW_INTRADAY_VWAP, 12 UNQUALIFIED, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=92.0, ROOT_ALREADY_HELD); TMO->DHR (sc=79.5, BELOW_INTRADAY_VWAP); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); WDC->STX (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-adm-452-1796243761",
-        "ts_et": "2026-12-02 15:36:01 ET",
-        "ts_utc": "2026-12-02T20:36:01Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 3 candidate(s): BMY, ELV, DHR",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=93.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-452-1796243761",
-        "ts_et": "2026-12-02 15:36:01 ET",
-        "ts_utc": "2026-12-02T20:36:01Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 12 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); WDC->STX (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-adm-453-1796243823",
-        "ts_et": "2026-12-02 15:37:03 ET",
-        "ts_utc": "2026-12-02T20:37:03Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): BMY, ELV",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-453-1796243823",
-        "ts_et": "2026-12-02 15:37:03 ET",
-        "ts_utc": "2026-12-02T20:37:03Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CCJ",
-          "CI",
-          "CRML",
-          "DHR",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 17 UNQUALIFIED, 12 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=98.0, ROOT_ALREADY_HELD); TMO->DHR (sc=84.5, BELOW_INTRADAY_VWAP); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-454-1796243898",
-        "ts_et": "2026-12-02 15:38:18 ET",
-        "ts_utc": "2026-12-02T20:38:18Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 3 candidate(s): BMY, ELV, DHR",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-454-1796243898",
-        "ts_et": "2026-12-02 15:38:18 ET",
-        "ts_utc": "2026-12-02T20:38:18Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CCJ",
-          "CI",
-          "CRML",
-          "HUM",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 15 UNQUALIFIED, 12 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=98.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); WDC->STX (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-69-1796243981",
+        "id": "sec-1796243981-bbe5c70c53ba",
         "ts_et": "2026-12-02 15:39:41 ET",
         "ts_utc": "2026-12-02T20:39:41Z",
         "category": "SEC",
@@ -2856,282 +2534,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/880242/000143774926038657/0001437749-26-038657-index.htm"
       },
       {
-        "id": "fr-adm-455-1796243993",
-        "ts_et": "2026-12-02 15:39:53 ET",
-        "ts_utc": "2026-12-02T20:39:53Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "DHR",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, DHR",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] | DHR (lead TMO) score=85.5 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-455-1796243993",
-        "ts_et": "2026-12-02 15:39:53 ET",
-        "ts_utc": "2026-12-02T20:39:53Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 14 BELOW_INTRADAY_VWAP, 13 UNQUALIFIED, 4 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=98.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-adm-456-1796244055",
-        "ts_et": "2026-12-02 15:40:55 ET",
-        "ts_utc": "2026-12-02T20:40:55Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "ELV"
-        ],
-        "summary": "ADMITTED 1 candidate(s): ELV",
-        "detail": "ELV (lead HUM) score=100.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
-      {
-        "id": "fr-blk-456-1796244055",
-        "ts_et": "2026-12-02 15:40:55 ET",
-        "ts_utc": "2026-12-02T20:40:55Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "DHR",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 15 BELOW_INTRADAY_VWAP, 13 UNQUALIFIED, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=98.0, ROOT_ALREADY_HELD); TMO->DHR (sc=84.5, BELOW_INTRADAY_VWAP); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-457-1796244117",
-        "ts_et": "2026-12-02 15:41:57 ET",
-        "ts_utc": "2026-12-02T20:41:57Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 16 BELOW_INTRADAY_VWAP, 13 UNQUALIFIED, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=98.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-458-1796244183",
-        "ts_et": "2026-12-02 15:43:03 ET",
-        "ts_utc": "2026-12-02T20:43:03Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CI",
-          "CRML",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 15 BELOW_INTRADAY_VWAP, 13 UNQUALIFIED, 5 BELOW_930_INTRADAY_OPEN, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: LLY->NVO (sc=98.0, ROOT_ALREADY_HELD); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED); AMGN->BMY (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-459-1796244313",
-        "ts_et": "2026-12-02 15:45:13 ET",
-        "ts_utc": "2026-12-02T20:45:13Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 13 BELOW_INTRADAY_VWAP, 13 UNQUALIFIED, 5 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); AMGN->BMY (sc=94.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=88.0, ROOT_ALREADY_HELD+1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-460-1796244380",
-        "ts_et": "2026-12-02 15:46:20 ET",
-        "ts_utc": "2026-12-02T20:46:20Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "CRWD",
-          "ELV",
-          "NVO",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 16 UNQUALIFIED, 14 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=94.0, ROOT_ALREADY_HELD+1545_ET_LATE_ENTRY_CUTOFF); AMGN->BMY (sc=94.0, 1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-461-1796244449",
-        "ts_et": "2026-12-02 15:47:29 ET",
-        "ts_utc": "2026-12-02T20:47:29Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "REGN",
-          "STX",
-          "UHS"
-        ],
-        "summary": "BLOCKED gate summary: 17 UNQUALIFIED, 13 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=88.0, ROOT_ALREADY_HELD+1545_ET_LATE_ENTRY_CUTOFF); AMGN->BMY (sc=88.0, 1545_ET_LATE_ENTRY_CUTOFF); HCA->UHS (sc=81.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-462-1796244519",
-        "ts_et": "2026-12-02 15:48:39 ET",
-        "ts_utc": "2026-12-02T20:48:39Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "REGN",
-          "STX",
-          "UHS"
-        ],
-        "summary": "BLOCKED gate summary: 16 UNQUALIFIED, 14 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=94.0, ROOT_ALREADY_HELD+1545_ET_LATE_ENTRY_CUTOFF); AMGN->BMY (sc=94.0, 1545_ET_LATE_ENTRY_CUTOFF); HCA->UHS (sc=81.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-463-1796244582",
-        "ts_et": "2026-12-02 15:49:42 ET",
-        "ts_utc": "2026-12-02T20:49:42Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "REGN",
-          "STX",
-          "UHS"
-        ],
-        "summary": "BLOCKED gate summary: 18 UNQUALIFIED, 13 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF, 1 ROOT_ALREADY_HELD",
-        "detail": "Examples: AMGN->BMY (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=94.0, ROOT_ALREADY_HELD+1545_ET_LATE_ENTRY_CUTOFF); HCA->UHS (sc=81.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-464-1796244650",
-        "ts_et": "2026-12-02 15:50:50 ET",
-        "ts_utc": "2026-12-02T20:50:50Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 18 UNQUALIFIED, 15 BELOW_INTRADAY_VWAP, 6 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF",
-        "detail": "Examples: AMGN->BMY (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=97.0, 1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-465-1796244714",
-        "ts_et": "2026-12-02 15:51:54 ET",
-        "ts_utc": "2026-12-02T20:51:54Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 17 UNQUALIFIED, 13 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=97.0, 1545_ET_LATE_ENTRY_CUTOFF); AMGN->BMY (sc=97.0, 1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-466-1796244787",
-        "ts_et": "2026-12-02 15:53:07 ET",
-        "ts_utc": "2026-12-02T20:53:07Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 17 UNQUALIFIED, 14 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=97.0, 1545_ET_LATE_ENTRY_CUTOFF); AMGN->BMY (sc=94.0, 1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-467-1796244854",
-        "ts_et": "2026-12-02 15:54:14 ET",
-        "ts_utc": "2026-12-02T20:54:14Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "PANW",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 18 UNQUALIFIED, 14 BELOW_INTRADAY_VWAP, 5 BELOW_930_INTRADAY_OPEN, 2 1545_ET_LATE_ENTRY_CUTOFF",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=88.0, 1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, UNQUALIFIED); CEG->CCJ (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-468-1796244915",
-        "ts_et": "2026-12-02 15:55:15 ET",
-        "ts_utc": "2026-12-02T20:55:15Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 17 BELOW_INTRADAY_VWAP, 16 UNQUALIFIED, 10 BELOW_930_INTRADAY_OPEN, 2 1545_ET_LATE_ENTRY_CUTOFF",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=94.0, 1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, UNQUALIFIED)"
-      },
-      {
-        "id": "sec-51-1796244926",
+        "id": "sec-1796244926-cc2546668984",
         "ts_et": "2026-12-02 15:55:26 ET",
         "ts_utc": "2026-12-02T20:55:26Z",
         "category": "SEC",
@@ -3142,79 +2545,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/0000753308-26-000090-index.htm"
       },
       {
-        "id": "fr-blk-469-1796244993",
-        "ts_et": "2026-12-02 15:56:33 ET",
-        "ts_utc": "2026-12-02T20:56:33Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "BMY",
-          "CCJ",
-          "CRML",
-          "ELV",
-          "NVO",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 18 UNQUALIFIED, 15 BELOW_INTRADAY_VWAP, 8 BELOW_930_INTRADAY_OPEN, 2 1545_ET_LATE_ENTRY_CUTOFF",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=94.0, 1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-470-1796245055",
-        "ts_et": "2026-12-02 15:57:35 ET",
-        "ts_utc": "2026-12-02T20:57:35Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "DHR",
-          "ELV",
-          "NVO",
-          "REGN",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 18 UNQUALIFIED, 17 BELOW_INTRADAY_VWAP, 9 BELOW_930_INTRADAY_OPEN, 2 1545_ET_LATE_ENTRY_CUTOFF",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=94.0, 1545_ET_LATE_ENTRY_CUTOFF); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); CEG->CCJ (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-471-1796245117",
-        "ts_et": "2026-12-02 15:58:37 ET",
-        "ts_utc": "2026-12-02T20:58:37Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "ANET",
-          "AVGO",
-          "COHR",
-          "DHR",
-          "ELV",
-          "LITE",
-          "MCK",
-          "NVO"
-        ],
-        "summary": "BLOCKED gate summary: 22 UNQUALIFIED, 14 BELOW_INTRADAY_VWAP, 9 BELOW_930_INTRADAY_OPEN, 3 1545_ET_LATE_ENTRY_CUTOFF, 1 STAGED_REVIEW",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); TMO->DHR (sc=98.5, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=94.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->MCK (sc=81.0, STAGED_REVIEW); NVDA->LITE (sc=58.0, UNQUALIFIED)"
-      },
-      {
-        "id": "fr-blk-472-1796245177",
-        "ts_et": "2026-12-02 15:59:37 ET",
-        "ts_utc": "2026-12-02T20:59:37Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "BMY",
-          "CCJ",
-          "CRML",
-          "DHR",
-          "ELV",
-          "MCK",
-          "NVO",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 16 BELOW_INTRADAY_VWAP, 16 UNQUALIFIED, 8 BELOW_930_INTRADAY_OPEN, 2 1545_ET_LATE_ENTRY_CUTOFF, 1 STAGED_REVIEW",
-        "detail": "Examples: HUM->ELV (sc=100.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->NVO (sc=88.0, 1545_ET_LATE_ENTRY_CUTOFF); LLY->MCK (sc=81.0, STAGED_REVIEW); VRTX->REGN (sc=53.0, BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-49-1796245215",
+        "id": "sec-1796245215-0ee87520b178",
         "ts_et": "2026-12-02 16:00:15 ET",
         "ts_utc": "2026-12-02T21:00:15Z",
         "category": "SEC",
@@ -3225,37 +2556,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2018145/000121390026125981/0001213900-26-125981-index.htm"
       },
       {
-        "id": "fr-adm-473-1796245244",
-        "ts_et": "2026-12-02 16:00:44 ET",
-        "ts_utc": "2026-12-02T21:00:44Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "ELV",
-          "NVO"
-        ],
-        "summary": "ADMITTED 2 candidate(s): ELV, NVO",
-        "detail": "ELV (lead HUM) score=91.5 [ADMITTED] | NVO (lead LLY) score=91.0 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-473-1796245244",
-        "ts_et": "2026-12-02 16:00:44 ET",
-        "ts_utc": "2026-12-02T21:00:44Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMGN",
-          "ANET",
-          "AVGO",
-          "COHR",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "REGN"
-        ],
-        "summary": "BLOCKED gate summary: 22 BELOW_INTRADAY_VWAP, 16 UNQUALIFIED, 12 BELOW_930_INTRADAY_OPEN",
-        "detail": "Examples: NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->AVGO (sc=58.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->COHR (sc=48.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=48.0, UNQUALIFIED)"
-      },
-      {
-        "id": "cat-46-1796245291",
+        "id": "cat-1796245291-9ef2dd2be4b8",
         "ts_et": "2026-12-02 16:01:31 ET",
         "ts_utc": "2026-12-02T21:01:31Z",
         "category": "SHOCKWAVE",
@@ -3266,7 +2567,7 @@
         "detail": "source=ALPACA_BENZINGA_WS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "sec-40-1796245308",
+        "id": "sec-1796245308-021aeeb25f62",
         "ts_et": "2026-12-02 16:01:48 ET",
         "ts_utc": "2026-12-02T21:01:48Z",
         "category": "SEC",
@@ -3277,37 +2578,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1604191/000110465926133766/0001104659-26-133766-index.htm"
       },
       {
-        "id": "fr-adm-474-1796245317",
-        "ts_et": "2026-12-02 16:01:57 ET",
-        "ts_utc": "2026-12-02T21:01:57Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "ELV",
-          "NVO"
-        ],
-        "summary": "ADMITTED 2 candidate(s): NVO, ELV",
-        "detail": "NVO (lead LLY) score=94.0 [ADMITTED] | ELV (lead HUM) score=90.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-474-1796245317",
-        "ts_et": "2026-12-02 16:01:57 ET",
-        "ts_utc": "2026-12-02T21:01:57Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "ANET",
-          "AVGO",
-          "COHR",
-          "CRWD",
-          "LITE",
-          "LRCX",
-          "NOW",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 22 BELOW_INTRADAY_VWAP, 17 UNQUALIFIED, 13 BELOW_930_INTRADAY_OPEN",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP); NVDA->AVGO (sc=58.0, BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-39-1796245321",
+        "id": "sec-1796245321-f61285657228",
         "ts_et": "2026-12-02 16:02:01 ET",
         "ts_utc": "2026-12-02T21:02:01Z",
         "category": "SEC",
@@ -3318,7 +2589,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1020569/000102056926000090/0001020569-26-000090-index.htm"
       },
       {
-        "id": "sec-34-1796245377",
+        "id": "sec-1796245377-c5759a0a9891",
         "ts_et": "2026-12-02 16:02:57 ET",
         "ts_utc": "2026-12-02T21:02:57Z",
         "category": "SEC",
@@ -3329,37 +2600,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 flags=[DILUTION_424B5_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/1253689/000162828026076717/0001628280-26-076717-index.htm"
       },
       {
-        "id": "fr-adm-475-1796245387",
-        "ts_et": "2026-12-02 16:03:07 ET",
-        "ts_utc": "2026-12-02T21:03:07Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "ELV",
-          "NVO"
-        ],
-        "summary": "ADMITTED 2 candidate(s): NVO, ELV",
-        "detail": "NVO (lead LLY) score=94.0 [ADMITTED] | ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-475-1796245387",
-        "ts_et": "2026-12-02 16:03:07 ET",
-        "ts_utc": "2026-12-02T21:03:07Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "CCJ",
-          "CRM",
-          "CRML",
-          "CRWD",
-          "NOW",
-          "PANW",
-          "STX",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 21 BELOW_INTRADAY_VWAP, 13 BELOW_930_INTRADAY_OPEN, 13 UNQUALIFIED",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->PANW (sc=49.0, UNQUALIFIED); ZS->CRWD (sc=45.0, UNQUALIFIED); STX->WDC (sc=45.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NOW->CRM (sc=45.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-31-1796245391",
+        "id": "sec-1796245391-501d37cbf04a",
         "ts_et": "2026-12-02 16:03:11 ET",
         "ts_utc": "2026-12-02T21:03:11Z",
         "category": "SEC",
@@ -3370,7 +2611,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1844971/000162828026076718/0001628280-26-076718-index.htm"
       },
       {
-        "id": "sec-30-1796245442",
+        "id": "sec-1796245442-7c6c52ba67fb",
         "ts_et": "2026-12-02 16:04:02 ET",
         "ts_utc": "2026-12-02T21:04:02Z",
         "category": "SEC",
@@ -3381,25 +2622,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[8.01] \u00b7 flags=[DILUTION_424B5_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/1253689/000162828026076719/0001628280-26-076719-index.htm"
       },
       {
-        "id": "fr-blk-476-1796245449",
-        "ts_et": "2026-12-02 16:04:09 ET",
-        "ts_utc": "2026-12-02T21:04:09Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "CCJ",
-          "CRM",
-          "CRML",
-          "CRWD",
-          "LRCX",
-          "NOW",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 21 BELOW_INTRADAY_VWAP, 14 UNQUALIFIED, 13 BELOW_930_INTRADAY_OPEN",
-        "detail": "Examples: CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->CRWD (sc=45.0, UNQUALIFIED); STX->WDC (sc=45.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-29-1796245514",
+        "id": "sec-1796245514-9aafadc375eb",
         "ts_et": "2026-12-02 16:05:14 ET",
         "ts_utc": "2026-12-02T21:05:14Z",
         "category": "SEC",
@@ -3410,7 +2633,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[3.02,7.01,8.01,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1851003/000119312526485185/0001193125-26-485185-index.htm"
       },
       {
-        "id": "sec-28-1796245516",
+        "id": "sec-1796245516-eeb43c76f779",
         "ts_et": "2026-12-02 16:05:16 ET",
         "ts_utc": "2026-12-02T21:05:16Z",
         "category": "SEC",
@@ -3421,7 +2644,7 @@
         "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[3.01] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] \u00b7 https://www.sec.gov/Archives/edgar/data/1314102/000119312526485186/0001193125-26-485186-index.htm"
       },
       {
-        "id": "sec-25-1796245517",
+        "id": "sec-1796245517-47401d82af81",
         "ts_et": "2026-12-02 16:05:17 ET",
         "ts_utc": "2026-12-02T21:05:17Z",
         "category": "SEC",
@@ -3432,18 +2655,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1504619/000117184326007854/0001171843-26-007854-index.htm"
       },
       {
-        "id": "sec-26-1796245517",
-        "ts_et": "2026-12-02 16:05:17 ET",
-        "ts_utc": "2026-12-02T21:05:17Z",
-        "category": "SEC",
-        "symbols": [
-          "PNNT"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] PNNT (score=15.0): 8-K - PENNANTPARK INVESTMENT CORP (0001383414) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1383414/000117184326007853/0001171843-26-007853-index.htm"
-      },
-      {
-        "id": "sec-27-1796245517",
+        "id": "sec-1796245517-5ab8259fed26",
         "ts_et": "2026-12-02 16:05:17 ET",
         "ts_utc": "2026-12-02T21:05:17Z",
         "category": "SEC",
@@ -3454,37 +2666,18 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/883107/000117184326007855/0001171843-26-007855-index.htm"
       },
       {
-        "id": "fr-adm-477-1796245518",
-        "ts_et": "2026-12-02 16:05:18 ET",
-        "ts_utc": "2026-12-02T21:05:18Z",
-        "category": "ADMITTED",
+        "id": "sec-1796245517-955824f3f382",
+        "ts_et": "2026-12-02 16:05:17 ET",
+        "ts_utc": "2026-12-02T21:05:17Z",
+        "category": "SEC",
         "symbols": [
-          "AVGO",
-          "ELV"
+          "PNNT"
         ],
-        "summary": "ADMITTED 2 candidate(s): AVGO, ELV",
-        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] PNNT (score=15.0): 8-K - PENNANTPARK INVESTMENT CORP (0001383414) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1383414/000117184326007853/0001171843-26-007853-index.htm"
       },
       {
-        "id": "fr-blk-477-1796245518",
-        "ts_et": "2026-12-02 16:05:18 ET",
-        "ts_utc": "2026-12-02T21:05:18Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "ANET",
-          "COHR",
-          "KLAC",
-          "LITE",
-          "NOW",
-          "NVO",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 15 BELOW_930_INTRADAY_OPEN, 13 UNQUALIFIED, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-24-1796245532",
+        "id": "sec-1796245532-1bfb25a60e83",
         "ts_et": "2026-12-02 16:05:32 ET",
         "ts_utc": "2026-12-02T21:05:32Z",
         "category": "SEC",
@@ -3495,7 +2688,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/752642/000149315226054990/0001493152-26-054990-index.htm"
       },
       {
-        "id": "sec-23-1796245538",
+        "id": "sec-1796245538-750b49c4ae9e",
         "ts_et": "2026-12-02 16:05:38 ET",
         "ts_utc": "2026-12-02T21:05:38Z",
         "category": "SEC",
@@ -3506,7 +2699,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm"
       },
       {
-        "id": "sec-22-1796245563",
+        "id": "sec-1796245563-3a6f62f7b59b",
         "ts_et": "2026-12-02 16:06:03 ET",
         "ts_utc": "2026-12-02T21:06:03Z",
         "category": "SEC",
@@ -3517,36 +2710,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2080019/000119312526485189/0001193125-26-485189-index.htm"
       },
       {
-        "id": "fr-adm-478-1796245587",
-        "ts_et": "2026-12-02 16:06:27 ET",
-        "ts_utc": "2026-12-02T21:06:27Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "ELV"
-        ],
-        "summary": "ADMITTED 1 candidate(s): ELV",
-        "detail": "ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-478-1796245587",
-        "ts_et": "2026-12-02 16:06:27 ET",
-        "ts_utc": "2026-12-02T21:06:27Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "ANET",
-          "AVGO",
-          "COHR",
-          "CRML",
-          "KLAC",
-          "LITE",
-          "NOW",
-          "NVO"
-        ],
-        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 14 UNQUALIFIED, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-21-1796245597",
+        "id": "sec-1796245597-8bfc217aed19",
         "ts_et": "2026-12-02 16:06:37 ET",
         "ts_utc": "2026-12-02T21:06:37Z",
         "category": "SEC",
@@ -3557,7 +2721,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/0001108524-26-000258-index.htm"
       },
       {
-        "id": "sec-20-1796245599",
+        "id": "sec-1796245599-12c4c37b937f",
         "ts_et": "2026-12-02 16:06:39 ET",
         "ts_utc": "2026-12-02T21:06:39Z",
         "category": "SEC",
@@ -3568,37 +2732,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/0001640147-26-000046-index.htm"
       },
       {
-        "id": "fr-adm-479-1796245653",
-        "ts_et": "2026-12-02 16:07:33 ET",
-        "ts_utc": "2026-12-02T21:07:33Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "BMY",
-          "ELV"
-        ],
-        "summary": "ADMITTED 2 candidate(s): BMY, ELV",
-        "detail": "BMY (lead AMGN) score=87.0 [ADMITTED] | ELV (lead HUM) score=86.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-479-1796245653",
-        "ts_et": "2026-12-02 16:07:33 ET",
-        "ts_utc": "2026-12-02T21:07:33Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "CRML",
-          "CRWD",
-          "LRCX",
-          "NOW",
-          "NVO",
-          "PANW",
-          "STX"
-        ],
-        "summary": "BLOCKED gate summary: 22 BELOW_INTRADAY_VWAP, 12 BELOW_930_INTRADAY_OPEN, 10 UNQUALIFIED, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->PANW (sc=49.0, UNQUALIFIED)"
-      },
-      {
-        "id": "sec-17-1796245671",
+        "id": "sec-1796245671-4a754e29de90",
         "ts_et": "2026-12-02 16:07:51 ET",
         "ts_utc": "2026-12-02T21:07:51Z",
         "category": "SEC",
@@ -3609,7 +2743,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/317540/000162828026076724/0001628280-26-076724-index.htm"
       },
       {
-        "id": "sec-16-1796245699",
+        "id": "sec-1796245699-f25e583ad286",
         "ts_et": "2026-12-02 16:08:19 ET",
         "ts_utc": "2026-12-02T21:08:19Z",
         "category": "SEC",
@@ -3620,7 +2754,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1524025/000162828026076730/0001628280-26-076730-index.htm"
       },
       {
-        "id": "sec-15-1796245700",
+        "id": "sec-1796245700-1c92c17b9c34",
         "ts_et": "2026-12-02 16:08:20 ET",
         "ts_utc": "2026-12-02T21:08:20Z",
         "category": "SEC",
@@ -3631,25 +2765,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/0001412408-26-000269-index.htm"
       },
       {
-        "id": "fr-blk-480-1796245720",
-        "ts_et": "2026-12-02 16:08:40 ET",
-        "ts_utc": "2026-12-02T21:08:40Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "CRM",
-          "CRWD",
-          "LRCX",
-          "NOW",
-          "NVO",
-          "PANW",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 22 BELOW_INTRADAY_VWAP, 13 BELOW_930_INTRADAY_OPEN, 12 UNQUALIFIED, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->PANW (sc=49.0, UNQUALIFIED)"
-      },
-      {
-        "id": "sec-14-1796245753",
+        "id": "sec-1796245753-d798081efdb0",
         "ts_et": "2026-12-02 16:09:13 ET",
         "ts_utc": "2026-12-02T21:09:13Z",
         "category": "SEC",
@@ -3660,7 +2776,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1043277/000114036126046624/0001140361-26-046624-index.htm"
       },
       {
-        "id": "sec-13-1796245777",
+        "id": "sec-1796245777-2f82ac7ecd56",
         "ts_et": "2026-12-02 16:09:37 ET",
         "ts_utc": "2026-12-02T21:09:37Z",
         "category": "SEC",
@@ -3671,25 +2787,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/0001177609-26-000083-index.htm"
       },
       {
-        "id": "fr-blk-481-1796245781",
-        "ts_et": "2026-12-02 16:09:41 ET",
-        "ts_utc": "2026-12-02T21:09:41Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "CRM",
-          "CRWD",
-          "LRCX",
-          "NOW",
-          "NVO",
-          "PANW",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 21 BELOW_INTRADAY_VWAP, 14 BELOW_930_INTRADAY_OPEN, 13 UNQUALIFIED, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ZS->PANW (sc=49.0, UNQUALIFIED)"
-      },
-      {
-        "id": "sec-10-1796245815",
+        "id": "sec-1796245815-a0b8b55e1866",
         "ts_et": "2026-12-02 16:10:15 ET",
         "ts_utc": "2026-12-02T21:10:15Z",
         "category": "SEC",
@@ -3700,7 +2798,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,5.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/0001193125-26-485197-index.htm"
       },
       {
-        "id": "sec-9-1796245827",
+        "id": "sec-1796245827-fc5abf0d2bcd",
         "ts_et": "2026-12-02 16:10:27 ET",
         "ts_utc": "2026-12-02T21:10:27Z",
         "category": "SEC",
@@ -3711,36 +2809,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02] \u00b7 https://www.sec.gov/Archives/edgar/data/924396/000149315226055000/0001493152-26-055000-index.htm"
       },
       {
-        "id": "fr-adm-482-1796245851",
-        "ts_et": "2026-12-02 16:10:51 ET",
-        "ts_utc": "2026-12-02T21:10:51Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "ELV"
-        ],
-        "summary": "ADMITTED 1 candidate(s): ELV",
-        "detail": "ELV (lead HUM) score=92.5 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
-      },
-      {
-        "id": "fr-blk-482-1796245851",
-        "ts_et": "2026-12-02 16:10:51 ET",
-        "ts_utc": "2026-12-02T21:10:51Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "BMY",
-          "CI",
-          "LRCX",
-          "NOW",
-          "NVO",
-          "STX",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 22 BELOW_INTRADAY_VWAP, 14 BELOW_930_INTRADAY_OPEN, 11 UNQUALIFIED, 1 STAGED_REVIEW",
-        "detail": "Examples: LLY->NVO (sc=84.0, STAGED_REVIEW); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); STX->WDC (sc=45.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-8-1796245897",
+        "id": "sec-1796245897-d9f9c8191aae",
         "ts_et": "2026-12-02 16:11:37 ET",
         "ts_utc": "2026-12-02T21:11:37Z",
         "category": "SEC",
@@ -3751,7 +2820,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/919012/000119312526485200/0001193125-26-485200-index.htm"
       },
       {
-        "id": "sec-6-1796245905",
+        "id": "sec-1796245905-23de863ab899",
         "ts_et": "2026-12-02 16:11:45 ET",
         "ts_utc": "2026-12-02T21:11:45Z",
         "category": "SEC",
@@ -3762,7 +2831,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/0001577526-26-000186-index.htm"
       },
       {
-        "id": "sec-7-1796245905",
+        "id": "sec-1796245905-498be7ef5664",
         "ts_et": "2026-12-02 16:11:45 ET",
         "ts_utc": "2026-12-02T21:11:45Z",
         "category": "SEC",
@@ -3773,25 +2842,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/0001577526-26-000186-index.htm"
       },
       {
-        "id": "fr-blk-483-1796245916",
-        "ts_et": "2026-12-02 16:11:56 ET",
-        "ts_utc": "2026-12-02T21:11:56Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "BMY",
-          "CRM",
-          "CRML",
-          "KLAC",
-          "NOW",
-          "NVO",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 23 BELOW_INTRADAY_VWAP, 13 BELOW_930_INTRADAY_OPEN, 11 UNQUALIFIED",
-        "detail": "Examples: AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); LLY->NVO (sc=78.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); STX->WDC (sc=45.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-5-1796245947",
+        "id": "sec-1796245947-12d0c8044327",
         "ts_et": "2026-12-02 16:12:27 ET",
         "ts_utc": "2026-12-02T21:12:27Z",
         "category": "SEC",
@@ -3802,43 +2853,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03] \u00b7 https://www.sec.gov/Archives/edgar/data/1163609/000116360926000030/0001163609-26-000030-index.htm"
       },
       {
-        "id": "fr-blk-484-1796245978",
-        "ts_et": "2026-12-02 16:12:58 ET",
-        "ts_utc": "2026-12-02T21:12:58Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "CRML",
-          "CRWD",
-          "LRCX",
-          "NOW",
-          "NVO",
-          "PANW",
-          "WDC"
-        ],
-        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 15 BELOW_930_INTRADAY_OPEN, 13 UNQUALIFIED",
-        "detail": "Examples: LLY->NVO (sc=78.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "fr-blk-485-1796246046",
-        "ts_et": "2026-12-02 16:14:06 ET",
-        "ts_utc": "2026-12-02T21:14:06Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "CRM",
-          "CRML",
-          "KLAC",
-          "LRCX",
-          "NOW",
-          "NVO",
-          "PANW"
-        ],
-        "summary": "BLOCKED gate summary: 26 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 13 UNQUALIFIED",
-        "detail": "Examples: AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); LLY->NVO (sc=78.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-4-1796246047",
+        "id": "sec-1796246047-de3ff4c3ec0f",
         "ts_et": "2026-12-02 16:14:07 ET",
         "ts_utc": "2026-12-02T21:14:07Z",
         "category": "SEC",
@@ -3849,7 +2864,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1625297/000162529726000038/0001625297-26-000038-index.htm"
       },
       {
-        "id": "sec-3-1796246100",
+        "id": "sec-1796246100-38bbb4c7c821",
         "ts_et": "2026-12-02 16:15:00 ET",
         "ts_utc": "2026-12-02T21:15:00Z",
         "category": "SEC",
@@ -3860,25 +2875,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/0001589526-26-000068-index.htm"
       },
       {
-        "id": "fr-blk-486-1796246109",
-        "ts_et": "2026-12-02 16:15:09 ET",
-        "ts_utc": "2026-12-02T21:15:09Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "AMAT",
-          "CRM",
-          "CRML",
-          "CRWD",
-          "KLAC",
-          "LRCX",
-          "NOW",
-          "NVO"
-        ],
-        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 14 UNQUALIFIED",
-        "detail": "Examples: AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); LLY->NVO (sc=78.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=56.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=50.0, BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
-      },
-      {
-        "id": "sec-2-1796246114",
+        "id": "sec-1796246114-8d4936c59251",
         "ts_et": "2026-12-02 16:15:14 ET",
         "ts_utc": "2026-12-02T21:15:14Z",
         "category": "SEC",
@@ -3889,7 +2886,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1687932/000119312526485217/0001193125-26-485217-index.htm"
       },
       {
-        "id": "sec-1-1796246118",
+        "id": "sec-1796246118-944be081182f",
         "ts_et": "2026-12-02 16:15:18 ET",
         "ts_utc": "2026-12-02T21:15:18Z",
         "category": "SEC",
@@ -3900,7 +2897,7 @@
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1785056/000119312526485221/0001193125-26-485221-index.htm"
       },
       {
-        "id": "sec-0-1796246128",
+        "id": "sec-1796246128-2c1586ed577a",
         "ts_et": "2026-12-02 16:15:28 ET",
         "ts_utc": "2026-12-02T21:15:28Z",
         "category": "SEC",
@@ -3909,6 +2906,17 @@
         ],
         "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] AMPG (score=15.0): 8-K - AmpliTech Group, Inc. (0001518461) (Filer)",
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.07,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1518461/000149315226055011/0001493152-26-055011-index.htm"
+      },
+      {
+        "id": "sec-1796246130-d59df72887f9",
+        "ts_et": "2026-12-02 16:15:30 ET",
+        "ts_utc": "2026-12-02T21:15:30Z",
+        "category": "SEC",
+        "symbols": [
+          "SPXC"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] SPXC (score=15.0): 8-K - SPX Technologies, Inc. (0000088205) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/88205/000110465926133783/0001104659-26-133783-index.htm"
       }
     ]
   },
@@ -3953,8 +2961,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:16:06.392190+00:00",
-      "observed_at_et": "2026-12-02 16:16:06 ET",
+      "observed_at": "2026-12-02T21:17:35.571404+00:00",
+      "observed_at_et": "2026-12-02 16:17:35 ET",
       "fill_count": 3,
       "realized_gross": "9.00",
       "realized_net": null,
@@ -4029,8 +3037,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:16:06.588401+00:00",
-      "observed_at_et": "2026-12-02 16:16:06 ET",
+      "observed_at": "2026-12-02T21:17:35.769063+00:00",
+      "observed_at_et": "2026-12-02 16:17:35 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4319,8 +3327,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:16:06.797140+00:00",
-      "observed_at_et": "2026-12-02 16:16:06 ET",
+      "observed_at": "2026-12-02T21:17:35.967773+00:00",
+      "observed_at_et": "2026-12-02 16:17:35 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4553,8 +3561,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:16:06.993839+00:00",
-      "observed_at_et": "2026-12-02 16:16:06 ET",
+      "observed_at": "2026-12-02T21:17:36.162993+00:00",
+      "observed_at_et": "2026-12-02 16:17:36 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4615,8 +3623,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:16:07.259703+00:00",
-      "observed_at_et": "2026-12-02 16:16:07 ET",
+      "observed_at": "2026-12-02T21:17:36.421311+00:00",
+      "observed_at_et": "2026-12-02 16:17:36 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5671,8 +4679,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:16:07.457285+00:00",
-      "observed_at_et": "2026-12-02 16:16:07 ET",
+      "observed_at": "2026-12-02T21:17:36.620765+00:00",
+      "observed_at_et": "2026-12-02 16:17:36 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
