@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796247653.3081386,
-  "generated_at_iso": "2026-12-02T21:40:53.308139+00:00",
-  "generated_at_et": "2026-12-02 16:40:53 ET",
+  "generated_at": 1796247736.6651921,
+  "generated_at_iso": "2026-12-02T21:42:16.665192+00:00",
+  "generated_at_et": "2026-12-02 16:42:16 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796247635.5459857,
-    "observed_at_et": "2026-12-02 16:40:35 ET",
-    "reconciliation_at": 1796247635.5455186,
-    "reconciliation_at_et": "2026-12-02 16:40:35 ET",
-    "heartbeat_age_seconds": 18.1,
-    "reconciliation_age_seconds": 18.1,
+    "observed_at": 1796247717.8976982,
+    "observed_at_et": "2026-12-02 16:41:57 ET",
+    "reconciliation_at": 1796247717.8973267,
+    "reconciliation_at_et": "2026-12-02 16:41:57 ET",
+    "heartbeat_age_seconds": 19.2,
+    "reconciliation_age_seconds": 19.2,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T21:39:46.023821+00:00",
-    "timestamp_et": "2026-12-02 16:39:46 ET",
-    "observed_at": 1796247586.023821,
+    "timestamp_utc": "2026-12-02T21:40:58.161515+00:00",
+    "timestamp_et": "2026-12-02 16:40:58 ET",
+    "observed_at": 1796247658.161515,
     "gate_phase": "POST_CLOSE_AUDIT",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -698,7 +698,7 @@
       {
         "lead": "LLY",
         "symbol": "NVO",
-        "lead_chg_pct": 2.55,
+        "lead_chg_pct": 2.52,
         "down_chg_pct": 0.54,
         "score": 78.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -709,8 +709,8 @@
       {
         "lead": "CRM",
         "symbol": "NOW",
-        "lead_chg_pct": -9.96,
-        "down_chg_pct": -2.91,
+        "lead_chg_pct": -9.98,
+        "down_chg_pct": -2.89,
         "score": 60.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -755,6 +755,18 @@
         ]
       },
       {
+        "lead": "AMAT",
+        "symbol": "KLAC",
+        "lead_chg_pct": -4.34,
+        "down_chg_pct": -4.03,
+        "score": 50.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
         "lead": "VST",
         "symbol": "CEG",
         "lead_chg_pct": 2.09,
@@ -780,12 +792,23 @@
       {
         "lead": "NOW",
         "symbol": "CRM",
-        "lead_chg_pct": -2.91,
-        "down_chg_pct": -9.96,
+        "lead_chg_pct": -2.89,
+        "down_chg_pct": -9.98,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "MP",
+        "symbol": "CRML",
+        "lead_chg_pct": 3.75,
+        "down_chg_pct": 11.95,
+        "score": 40.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
           "BELOW_INTRADAY_VWAP"
         ]
       },
@@ -798,18 +821,6 @@
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "UNQUALIFIED"
-        ]
-      },
-      {
-        "lead": "AMAT",
-        "symbol": "KLAC",
-        "lead_chg_pct": -4.34,
-        "down_chg_pct": -4.03,
-        "score": 40.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
         ]
       },
       {
@@ -856,21 +867,10 @@
         "blockers": [
           "BELOW_INTRADAY_VWAP"
         ]
-      },
-      {
-        "lead": "ROST",
-        "symbol": "TJX",
-        "lead_chg_pct": -2.52,
-        "down_chg_pct": 1.78,
-        "score": 35.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "UNQUALIFIED"
-        ]
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 24,
+      "BELOW_INTRADAY_VWAP": 25,
       "BELOW_930_INTRADAY_OPEN": 16,
       "UNQUALIFIED": 10
     },
@@ -915,7 +915,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 16:40:42 ET",
+    "updated_at_et": "2026-12-02 16:42:00 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -939,21 +939,50 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-12-02T21:40:42.198380+00:00",
-        "last_published_utc": "2026-12-02T21:40:01+00:00"
+        "last_received_utc": "2026-12-02T21:41:20.112805+00:00",
+        "last_published_utc": "2026-12-02T21:40:19+00:00"
       }
     },
     "summary": {
       "total_items": 351,
-      "new_ingested_this_call": 1,
-      "recycled_suppressed_this_call": 0,
+      "new_ingested_this_call": 22,
+      "recycled_suppressed_this_call": 47,
       "rejected_pit_this_call": 0,
-      "confirmed_catalysts": 30,
-      "hard_vetoed": 24,
-      "recycled_suppressed_total": 1296999,
-      "rejected_pit_total": 18817
+      "confirmed_catalysts": 29,
+      "hard_vetoed": 25,
+      "recycled_suppressed_total": 1297371,
+      "rejected_pit_total": 18827
     },
     "items": [
+      {
+        "id": "ext-sec_edgar-ce72e22aac",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "WNW",
+        "headline": "424B5 - Meiwu Technology Co Ltd (0001787803) (Filer)",
+        "body_text": "Form 424B5 \u00b7 Veto flags: DILUTION_424B5_OFFERING",
+        "evidence_sha256": "b3165b3aef8a05985d4890cb5790e0bd88deb547cb4663d97e75975a64b552a9",
+        "url": "https://www.sec.gov/Archives/edgar/data/1787803/000149315226055033/0001493152-26-055033-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T21:40:19+00:00",
+        "received_at_utc": "2026-12-02T21:41:20.112805+00:00",
+        "fingerprint": "fbaa46f618161f90",
+        "form_hint": "424B5",
+        "clarity_tier": "HARD_VETO",
+        "catalyst_score": 0.0,
+        "action": "HARD_VETO_BLOCK_LONG",
+        "confirmed_catalyst": false,
+        "is_hard_veto": true,
+        "hard_veto_flags": [
+          "DILUTION_424B5_OFFERING"
+        ],
+        "ibkr_fee_rate_pct": 238.0223,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false
+      },
       {
         "id": "ext-sec_edgar-1cefc2a6f2",
         "channel": "sec_edgar",
@@ -1772,37 +1801,6 @@
         ]
       },
       {
-        "id": "ext-sec_edgar-a60e1a0e70",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "ENB",
-        "headline": "8-K/A - ENBRIDGE INC (0000895728) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001104659-26-133808  Size:  546 KB\n Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "df05bc1e6c425d097762566e234bc3b2e914ef8a1fb7083096518f3b82b01fc1",
-        "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926133808/0001104659-26-133808-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:28:31+00:00",
-        "received_at_utc": "2026-12-02T21:29:04.393086+00:00",
-        "fingerprint": "d797e209869cb0c8",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.2708,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "5.02",
-          "9.01"
-        ]
-      },
-      {
         "id": "ext-chatgpt-bc37910e26",
         "channel": "chatgpt",
         "source": "AGY_GITHUB_BRIDGE",
@@ -2196,27 +2194,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 16:40:55 ET",
-    "total_events": 111,
+    "updated_at_et": "2026-12-02 16:42:18 ET",
+    "total_events": 112,
     "counts_by_category": {
       "SEC": 80,
-      "BLOCKED": 23,
+      "BLOCKED": 24,
       "SHOCKWAVE": 2,
       "ADMITTED": 5,
       "HEARTBEAT": 1
     },
     "entries": [
-      {
-        "id": "sec-1796221451-6eb69494ee35",
-        "ts_et": "2026-12-02 09:24:11 ET",
-        "ts_utc": "2026-12-02T14:24:11Z",
-        "category": "SEC",
-        "symbols": [
-          "CHRS"
-        ],
-        "summary": "SEC 8-K [CONFIRMED_CATALYST] CHRS (score=65.0): 8-K - Coherus Oncology, Inc. (0001512762) (Filer)",
-        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1512762/000110465926133632/0001104659-26-133632-index.htm"
-      },
       {
         "id": "sec-1796223637-04d7cf797e79",
         "ts_et": "2026-12-02 10:00:37 ET",
@@ -3547,6 +3534,35 @@
         ],
         "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] ARVN (score=15.0): 8-K - ARVINAS, INC. (0001655759) (Filer)",
         "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.02] \u00b7 https://www.sec.gov/Archives/edgar/data/1655759/000162828026076824/0001628280-26-076824-index.htm"
+      },
+      {
+        "id": "sec-1796247619-56b3b5170a11",
+        "ts_et": "2026-12-02 16:40:19 ET",
+        "ts_utc": "2026-12-02T21:40:19Z",
+        "category": "SEC",
+        "symbols": [
+          "WNW"
+        ],
+        "summary": "SEC 424B5 [HARD_VETO: DILUTION_424B5_OFFERING] WNW (score=0.0): 424B5 - Meiwu Technology Co Ltd (0001787803) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 flags=[DILUTION_424B5_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/1787803/000149315226055033/0001493152-26-055033-index.htm"
+      },
+      {
+        "id": "fr-blk-1796247658-d92e6d25477d",
+        "ts_et": "2026-12-02 16:40:58 ET",
+        "ts_utc": "2026-12-02T21:40:58Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "CEG",
+          "CI",
+          "KLAC",
+          "NOW",
+          "NVO",
+          "STX",
+          "WDC"
+        ],
+        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 10 UNQUALIFIED",
+        "detail": "Examples: LLY->NVO (sc=78.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); UNH->CI (sc=52.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); WDC->STX (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -3591,8 +3607,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:40:53.959240+00:00",
-      "observed_at_et": "2026-12-02 16:40:53 ET",
+      "observed_at": "2026-12-02T21:42:17.322580+00:00",
+      "observed_at_et": "2026-12-02 16:42:17 ET",
       "fill_count": 3,
       "realized_gross": "9.00",
       "realized_net": null,
@@ -3667,8 +3683,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:40:54.157555+00:00",
-      "observed_at_et": "2026-12-02 16:40:54 ET",
+      "observed_at": "2026-12-02T21:42:17.523020+00:00",
+      "observed_at_et": "2026-12-02 16:42:17 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -3957,8 +3973,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:40:54.352673+00:00",
-      "observed_at_et": "2026-12-02 16:40:54 ET",
+      "observed_at": "2026-12-02T21:42:17.720399+00:00",
+      "observed_at_et": "2026-12-02 16:42:17 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4191,8 +4207,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:40:54.549513+00:00",
-      "observed_at_et": "2026-12-02 16:40:54 ET",
+      "observed_at": "2026-12-02T21:42:17.917415+00:00",
+      "observed_at_et": "2026-12-02 16:42:17 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4253,8 +4269,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:40:54.804892+00:00",
-      "observed_at_et": "2026-12-02 16:40:54 ET",
+      "observed_at": "2026-12-02T21:42:18.175224+00:00",
+      "observed_at_et": "2026-12-02 16:42:18 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5309,8 +5325,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T21:40:55.003907+00:00",
-      "observed_at_et": "2026-12-02 16:40:55 ET",
+      "observed_at": "2026-12-02T21:42:18.376899+00:00",
+      "observed_at_et": "2026-12-02 16:42:18 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
