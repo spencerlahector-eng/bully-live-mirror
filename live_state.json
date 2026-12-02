@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796228260.4024835,
-  "generated_at_iso": "2026-12-02T16:17:40.402483+00:00",
-  "generated_at_et": "2026-12-02 11:17:40 ET",
+  "generated_at": 1796228345.1835532,
+  "generated_at_iso": "2026-12-02T16:19:05.183553+00:00",
+  "generated_at_et": "2026-12-02 11:19:05 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796228257.6661701,
-    "observed_at_et": "2026-12-02 11:17:37 ET",
-    "reconciliation_at": 1796228255.5003562,
-    "reconciliation_at_et": "2026-12-02 11:17:35 ET",
+    "observed_at": 1796228342.4662576,
+    "observed_at_et": "2026-12-02 11:19:02 ET",
+    "reconciliation_at": 1796228340.6471384,
+    "reconciliation_at_et": "2026-12-02 11:19:00 ET",
     "heartbeat_age_seconds": 3.1,
-    "reconciliation_age_seconds": 5.3,
+    "reconciliation_age_seconds": 4.9,
     "session_window": "REGULAR_SESSION_OPEN",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 56,
       "EXIT": 59,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 43670
+      "RECONCILE": 43681
     },
     "latest_reconcile": {
-      "id": "reconcile-1796228255-9e425e",
-      "timestamp_sec": 1796228255,
-      "time_et": "2026-12-02 11:17:35 ET",
+      "id": "reconcile-1796228340-0119db",
+      "timestamp_sec": 1796228340,
+      "time_et": "2026-12-02 11:19:00 ET",
       "free_cash": 75466.14,
       "position_value": 1107.0,
       "total_equity": 76573.14,
@@ -944,7 +944,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 11:17:05 ET",
+    "updated_at_et": "2026-12-02 11:18:56 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -968,21 +968,52 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-12-02T15:53:57.264550+00:00",
-        "last_published_utc": "2026-12-02T15:53:25+00:00"
+        "last_received_utc": "2026-12-02T16:17:49.046350+00:00",
+        "last_published_utc": "2026-12-02T16:16:59+00:00"
       }
     },
     "summary": {
       "total_items": 350,
-      "new_ingested_this_call": 21,
-      "recycled_suppressed_this_call": 40,
-      "rejected_pit_this_call": 7,
+      "new_ingested_this_call": 18,
+      "recycled_suppressed_this_call": 50,
+      "rejected_pit_this_call": 0,
       "confirmed_catalysts": 13,
-      "hard_vetoed": 48,
-      "recycled_suppressed_total": 1138558,
+      "hard_vetoed": 46,
+      "recycled_suppressed_total": 1139211,
       "rejected_pit_total": 16422
     },
     "items": [
+      {
+        "id": "ext-sec_edgar-55c256621f",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "NXNT",
+        "headline": "8-K - Nexscient, Inc. (0001976663) (Filer)",
+        "body_text": "Form 8-K \u00b7 Items: Item 7.01, Item 9.01",
+        "evidence_sha256": "4e439dd02fb11c553911ce9118eef2a27002055ce722aa296ef5e525154a5037",
+        "url": "https://www.sec.gov/Archives/edgar/data/1976663/000147793226007366/0001477932-26-007366-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T16:16:59+00:00",
+        "received_at_utc": "2026-12-02T16:17:49.046350+00:00",
+        "fingerprint": "a61fbc066f63ece3",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.25,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "7.01",
+          "9.01"
+        ]
+      },
       {
         "id": "ext-benzinga-d9fed8453b",
         "channel": "benzinga",
@@ -1797,37 +1828,6 @@
         ]
       },
       {
-        "id": "ext-sec_edgar-fe45f1a331",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "PEW",
-        "headline": "8-K - GrabAGun Digital Holdings Inc. (0002051380) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001213900-26-125722  Size:  279 KB\n Item 7.01: Regulation FD Disclosure\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "25cee4c388cb2d18aa481e51549e77f5623406ef26888eb0554d93897513520d",
-        "url": "https://www.sec.gov/Archives/edgar/data/2051380/000121390026125722/0001213900-26-125722-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T13:27:31+00:00",
-        "received_at_utc": "2026-12-02T13:28:03.927356+00:00",
-        "fingerprint": "0c97c451b3a0dd58",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 1.3025,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "7.01",
-          "9.01"
-        ]
-      },
-      {
         "id": "ext-chatgpt-7ee5b6519e",
         "channel": "chatgpt",
         "source": "AGY_GITHUB_BRIDGE",
@@ -2220,29 +2220,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 11:17:42 ET",
-    "total_events": 407,
+    "updated_at_et": "2026-12-02 11:19:06 ET",
+    "total_events": 406,
     "counts_by_category": {
-      "BLOCKED": 240,
-      "SEC": 47,
+      "BLOCKED": 238,
+      "SEC": 48,
       "HEARTBEAT": 35,
       "ADMITTED": 73,
       "RATCHET": 12
     },
     "entries": [
-      {
-        "id": "fr-adm-200-1796224474",
-        "ts_et": "2026-12-02 10:14:34 ET",
-        "ts_utc": "2026-12-02T15:14:34Z",
-        "category": "ADMITTED",
-        "symbols": [
-          "AVGO",
-          "BMY",
-          "DXCM"
-        ],
-        "summary": "ADMITTED 3 candidate(s): BMY, AVGO, DXCM",
-        "detail": "BMY (lead AMGN) score=100.0 [ADMITTED] | AVGO (lead NVDA) score=100.0 [ADMITTED] | DXCM (lead LLY) score=90.0 [ADMITTED] \u00b7 phase=RTH_ACTIVE_ENTRY_AND_RATCHET"
-      },
       {
         "id": "fr-blk-200-1796224474",
         "ts_et": "2026-12-02 10:14:34 ET",
@@ -2273,7 +2260,7 @@
         "detail": "NVO261218C00041000 (-0.85%, stop=$0.97) -> CUT_RED_OR_FLAT_OPTION_EOD: Option gain -0.85% <= 0%: eliminate overnight theta & gap risk."
       },
       {
-        "id": "sec-127-1796224479",
+        "id": "sec-134-1796224479",
         "ts_et": "2026-12-02 10:14:39 ET",
         "ts_utc": "2026-12-02T15:14:39Z",
         "category": "SEC",
@@ -2284,7 +2271,7 @@
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,4.01,5.02,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/0001477932-26-007363-index.htm"
       },
       {
-        "id": "cat-126-1796224485",
+        "id": "cat-133-1796224485",
         "ts_et": "2026-12-02 10:14:45 ET",
         "ts_utc": "2026-12-02T15:14:45Z",
         "category": "BLOCKED",
@@ -2295,7 +2282,7 @@
         "detail": "source=YAHOO_FINANCE_RSS \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-123-1796224512",
+        "id": "cat-130-1796224512",
         "ts_et": "2026-12-02 10:15:12 ET",
         "ts_utc": "2026-12-02T15:15:12Z",
         "category": "BLOCKED",
@@ -2338,7 +2325,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); KLAC->ONTO (sc=66.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=57.0, UNQUALIFIED); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-118-1796224603",
+        "id": "cat-125-1796224603",
         "ts_et": "2026-12-02 10:16:43 ET",
         "ts_utc": "2026-12-02T15:16:43Z",
         "category": "BLOCKED",
@@ -2679,7 +2666,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); AMAT->KLAC (sc=62.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); TSM->LRCX (sc=57.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-108-1796225349",
+        "id": "cat-115-1796225349",
         "ts_et": "2026-12-02 10:29:09 ET",
         "ts_utc": "2026-12-02T15:29:09Z",
         "category": "BLOCKED",
@@ -3077,7 +3064,7 @@
         "detail": "Examples: LLY->NVO (sc=96.0, ROOT_ALREADY_HELD); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=52.0, BELOW_INTRADAY_VWAP); NVDA->ANET (sc=52.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-76-1796226274",
+        "id": "sec-83-1796226274",
         "ts_et": "2026-12-02 10:44:34 ET",
         "ts_utc": "2026-12-02T15:44:34Z",
         "category": "SEC",
@@ -3273,7 +3260,7 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); LLY->MCK (sc=81.0, STAGED_REVIEW); HUM->ELV (sc=79.5, STAGED_REVIEW); LLY->DXCM (sc=78.0, STAGED_REVIEW); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "sec-60-1796226595",
+        "id": "sec-67-1796226595",
         "ts_et": "2026-12-02 10:49:55 ET",
         "ts_utc": "2026-12-02T15:49:55Z",
         "category": "SEC",
@@ -3360,7 +3347,7 @@
         "detail": "NVO261218C00041000 (+11.02%, stop=$0.97) -> BANK_50PCT_OPT_CARRY_HOUSE_RUNNER: Option +11.02% (>=8.0%, 16 DTE): bank 5 into cash, trail 4 house-money runner."
       },
       {
-        "id": "sec-58-1796226805",
+        "id": "sec-65-1796226805",
         "ts_et": "2026-12-02 10:53:25 ET",
         "ts_utc": "2026-12-02T15:53:25Z",
         "category": "SEC",
@@ -3604,7 +3591,7 @@
         "detail": "Examples: LLY->NVO (sc=94.0, ROOT_ALREADY_HELD); LLY->MCK (sc=75.0, STAGED_REVIEW); MP->CRML (sc=57.0, BELOW_INTRADAY_VWAP); NVDA->LITE (sc=57.0, UNQUALIFIED); NVDA->COHR (sc=57.0, BELOW_INTRADAY_VWAP)"
       },
       {
-        "id": "cat-36-1796227314",
+        "id": "cat-43-1796227314",
         "ts_et": "2026-12-02 11:01:54 ET",
         "ts_utc": "2026-12-02T16:01:54Z",
         "category": "BLOCKED",
@@ -3615,7 +3602,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-20-1796227337",
+        "id": "cat-27-1796227337",
         "ts_et": "2026-12-02 11:02:17 ET",
         "ts_utc": "2026-12-02T16:02:17Z",
         "category": "BLOCKED",
@@ -3626,7 +3613,7 @@
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
       },
       {
-        "id": "cat-21-1796227337",
+        "id": "cat-28-1796227337",
         "ts_et": "2026-12-02 11:02:17 ET",
         "ts_utc": "2026-12-02T16:02:17Z",
         "category": "BLOCKED",
@@ -4013,6 +4000,17 @@
         "detail": "Examples: LLY->NVO (sc=100.0, ROOT_ALREADY_HELD); TMO->DHR (sc=84.5, STAGED_REVIEW); MP->CRML (sc=53.0, BELOW_INTRADAY_VWAP); REGN->VRTX (sc=46.0, UNQUALIFIED); BMY->AMGN (sc=43.0, UNQUALIFIED)"
       },
       {
+        "id": "sec-0-1796228219",
+        "ts_et": "2026-12-02 11:16:59 ET",
+        "ts_utc": "2026-12-02T16:16:59Z",
+        "category": "SEC",
+        "symbols": [
+          "NXNT"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] NXNT (score=15.0): 8-K - Nexscient, Inc. (0001976663) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1976663/000147793226007366/0001477932-26-007366-index.htm"
+      },
+      {
         "id": "fr-adm-250-1796228248",
         "ts_et": "2026-12-02 11:17:28 ET",
         "ts_utc": "2026-12-02T16:17:28Z",
@@ -4105,8 +4103,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:17:41.074585+00:00",
-      "observed_at_et": "2026-12-02 11:17:41 ET",
+      "observed_at": "2026-12-02T16:19:05.866867+00:00",
+      "observed_at_et": "2026-12-02 11:19:05 ET",
       "fill_count": 1,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -4153,8 +4151,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:17:41.276854+00:00",
-      "observed_at_et": "2026-12-02 11:17:41 ET",
+      "observed_at": "2026-12-02T16:19:06.069089+00:00",
+      "observed_at_et": "2026-12-02 11:19:06 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4443,8 +4441,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:17:41.476096+00:00",
-      "observed_at_et": "2026-12-02 11:17:41 ET",
+      "observed_at": "2026-12-02T16:19:06.267464+00:00",
+      "observed_at_et": "2026-12-02 11:19:06 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4677,8 +4675,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:17:41.673939+00:00",
-      "observed_at_et": "2026-12-02 11:17:41 ET",
+      "observed_at": "2026-12-02T16:19:06.467458+00:00",
+      "observed_at_et": "2026-12-02 11:19:06 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4739,8 +4737,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:17:41.935371+00:00",
-      "observed_at_et": "2026-12-02 11:17:41 ET",
+      "observed_at": "2026-12-02T16:19:06.730251+00:00",
+      "observed_at_et": "2026-12-02 11:19:06 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5795,8 +5793,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T16:17:42.145150+00:00",
-      "observed_at_et": "2026-12-02 11:17:42 ET",
+      "observed_at": "2026-12-02T16:19:06.930919+00:00",
+      "observed_at_et": "2026-12-02 11:19:06 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
