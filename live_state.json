@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796171189.6208365,
-  "generated_at_iso": "2026-12-02T00:26:29.620836+00:00",
-  "generated_at_et": "2026-12-01 19:26:29 ET",
+  "generated_at": 1796171273.415983,
+  "generated_at_iso": "2026-12-02T00:27:53.415983+00:00",
+  "generated_at_et": "2026-12-01 19:27:53 ET",
   "today_date": "2026-12-01",
   "default_active_date": "2026-12-01",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796171183.8807878,
-    "observed_at_et": "2026-12-01 19:26:23 ET",
-    "reconciliation_at": 1796171183.8804002,
-    "reconciliation_at_et": "2026-12-01 19:26:23 ET",
-    "heartbeat_age_seconds": 6.2,
-    "reconciliation_age_seconds": 6.2,
+    "observed_at": 1796171266.5465493,
+    "observed_at_et": "2026-12-01 19:27:46 ET",
+    "reconciliation_at": 1796171266.5462186,
+    "reconciliation_at_et": "2026-12-01 19:27:46 ET",
+    "heartbeat_age_seconds": 7.3,
+    "reconciliation_age_seconds": 7.3,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T00:25:57.852770+00:00",
-    "timestamp_et": "2026-12-01 19:25:57 ET",
-    "observed_at": 1796171157.85277,
+    "timestamp_utc": "2026-12-02T00:27:21.646908+00:00",
+    "timestamp_et": "2026-12-01 19:27:21 ET",
+    "observed_at": 1796171241.646908,
     "gate_phase": "POST_CLOSE_AUDIT",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -681,6 +681,29 @@
     "admitted_count": 0,
     "admitted_candidates": [],
     "blocked_candidates_sample": [
+      {
+        "lead": "COHR",
+        "symbol": "FN",
+        "lead_chg_pct": -2.19,
+        "down_chg_pct": 0.0,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "COHR",
+        "symbol": "LITE",
+        "lead_chg_pct": -2.19,
+        "down_chg_pct": 0.0,
+        "score": 33.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
       {
         "lead": "ISRG",
         "symbol": "BSX",
@@ -719,8 +742,8 @@
       }
     ],
     "blocker_counts": {
-      "BELOW_930_INTRADAY_OPEN": 3,
-      "BELOW_INTRADAY_VWAP": 3
+      "BELOW_INTRADAY_VWAP": 5,
+      "BELOW_930_INTRADAY_OPEN": 4
     },
     "app_health": {
       "backend_50425": {
@@ -763,7 +786,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-01 19:26:06 ET",
+    "updated_at_et": "2026-12-01 19:27:53 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -798,8 +821,8 @@
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 20,
       "hard_vetoed": 22,
-      "recycled_suppressed_total": 950066,
-      "rejected_pit_total": 15002
+      "recycled_suppressed_total": 950443,
+      "rejected_pit_total": 15005
     },
     "items": [
       {
@@ -2020,27 +2043,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-01 19:26:31 ET",
-    "total_events": 154,
+    "updated_at_et": "2026-12-01 19:27:55 ET",
+    "total_events": 155,
     "counts_by_category": {
       "SEC": 80,
       "SHOCKWAVE": 8,
       "ADMITTED": 8,
-      "BLOCKED": 34,
+      "BLOCKED": 35,
       "HEARTBEAT": 24
     },
     "entries": [
-      {
-        "id": "sec-280-1796160867",
-        "ts_et": "2026-12-01 16:34:27 ET",
-        "ts_utc": "2026-12-01T21:34:27Z",
-        "category": "SEC",
-        "symbols": [
-          "INN"
-        ],
-        "summary": "SEC 424B5 [HARD_VETO: DILUTION_424B5_OFFERING] INN (score=0.0): 424B5 - Summit Hotel Properties, Inc. (0001497645) (Filer)",
-        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 flags=[DILUTION_424B5_OFFERING] \u00b7 https://www.sec.gov/Archives/edgar/data/1497645/000110465926133382/0001104659-26-133382-index.htm"
-      },
       {
         "id": "sec-275-1796160933",
         "ts_et": "2026-12-01 16:35:33 ET",
@@ -3526,6 +3538,21 @@
         "symbols": [],
         "summary": "Scanning (POST_CLOSE_AUDIT) \u00b7 0 open pos \u00b7 0 admitted \u00b7 6 blocked",
         "detail": "Policy=bs7-educated-exit-v3 \u00b7 late_cutoff=False \u00b7 trading_enabled=False"
+      },
+      {
+        "id": "fr-blk-58-1796171241",
+        "ts_et": "2026-12-01 19:27:21 ET",
+        "ts_utc": "2026-12-02T00:27:21Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "BSX",
+          "FN",
+          "LITE",
+          "SONY",
+          "SYK"
+        ],
+        "summary": "BLOCKED gate summary: 5 BELOW_INTRADAY_VWAP, 4 BELOW_930_INTRADAY_OPEN",
+        "detail": "Examples: COHR->FN (sc=45.0, BELOW_INTRADAY_VWAP); COHR->LITE (sc=33.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ISRG->BSX (sc=15.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TTWO->SONY (sc=15.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ISRG->SYK (sc=15.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -3570,8 +3597,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:26:30.324338+00:00",
-      "observed_at_et": "2026-12-01 19:26:30 ET",
+      "observed_at": "2026-12-02T00:27:54.084607+00:00",
+      "observed_at_et": "2026-12-01 19:27:54 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -3860,8 +3887,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:26:30.526224+00:00",
-      "observed_at_et": "2026-12-01 19:26:30 ET",
+      "observed_at": "2026-12-02T00:27:54.283334+00:00",
+      "observed_at_et": "2026-12-01 19:27:54 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4094,8 +4121,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:26:30.723810+00:00",
-      "observed_at_et": "2026-12-01 19:26:30 ET",
+      "observed_at": "2026-12-02T00:27:54.485391+00:00",
+      "observed_at_et": "2026-12-01 19:27:54 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4156,8 +4183,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:26:30.988423+00:00",
-      "observed_at_et": "2026-12-01 19:26:30 ET",
+      "observed_at": "2026-12-02T00:27:54.755229+00:00",
+      "observed_at_et": "2026-12-01 19:27:54 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5212,8 +5239,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:26:31.190247+00:00",
-      "observed_at_et": "2026-12-01 19:26:31 ET",
+      "observed_at": "2026-12-02T00:27:54.956084+00:00",
+      "observed_at_et": "2026-12-01 19:27:54 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
@@ -5557,8 +5584,8 @@
       "date": "2026-11-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T00:26:31.397403+00:00",
-      "observed_at_et": "2026-12-01 19:26:31 ET",
+      "observed_at": "2026-12-02T00:27:55.154617+00:00",
+      "observed_at_et": "2026-12-01 19:27:55 ET",
       "fill_count": 9,
       "realized_gross": "-166.94",
       "realized_net": null,
