@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796249008.39662,
-  "generated_at_iso": "2026-12-02T22:03:28.396620+00:00",
-  "generated_at_et": "2026-12-02 17:03:28 ET",
+  "generated_at": 1796249091.4336128,
+  "generated_at_iso": "2026-12-02T22:04:51.433613+00:00",
+  "generated_at_et": "2026-12-02 17:04:51 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796248995.2204366,
-    "observed_at_et": "2026-12-02 17:03:15 ET",
-    "reconciliation_at": 1796248995.2201703,
-    "reconciliation_at_et": "2026-12-02 17:03:15 ET",
-    "heartbeat_age_seconds": 13.6,
-    "reconciliation_age_seconds": 13.6,
+    "observed_at": 1796249077.5622919,
+    "observed_at_et": "2026-12-02 17:04:37 ET",
+    "reconciliation_at": 1796249077.5619414,
+    "reconciliation_at_et": "2026-12-02 17:04:37 ET",
+    "heartbeat_age_seconds": 14.3,
+    "reconciliation_age_seconds": 14.3,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T22:02:20.247346+00:00",
-    "timestamp_et": "2026-12-02 17:02:20 ET",
-    "observed_at": 1796248940.247346,
+    "timestamp_utc": "2026-12-02T22:03:33.134749+00:00",
+    "timestamp_et": "2026-12-02 17:03:33 ET",
+    "observed_at": 1796249013.134749,
     "gate_phase": "POST_CLOSE_AUDIT",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -700,7 +700,7 @@
         "symbol": "NVO",
         "lead_chg_pct": 2.55,
         "down_chg_pct": 0.62,
-        "score": 78.0,
+        "score": 79.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_INTRADAY_VWAP"
@@ -709,8 +709,8 @@
       {
         "lead": "CRM",
         "symbol": "NOW",
-        "lead_chg_pct": -11.28,
-        "down_chg_pct": -2.85,
+        "lead_chg_pct": -11.27,
+        "down_chg_pct": -2.89,
         "score": 60.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -754,22 +754,32 @@
         ]
       },
       {
-        "lead": "STX",
-        "symbol": "WDC",
-        "lead_chg_pct": -2.72,
-        "down_chg_pct": -4.39,
+        "lead": "ZS",
+        "symbol": "CRWD",
+        "lead_chg_pct": 2.02,
+        "down_chg_pct": 2.35,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "ZS",
+        "symbol": "PANW",
+        "lead_chg_pct": 2.02,
+        "down_chg_pct": 1.37,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
         ]
       },
       {
         "lead": "NOW",
         "symbol": "CRM",
-        "lead_chg_pct": -2.85,
-        "down_chg_pct": -11.28,
+        "lead_chg_pct": -2.89,
+        "down_chg_pct": -11.27,
         "score": 45.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
@@ -854,23 +864,12 @@
         "blockers": [
           "BELOW_INTRADAY_VWAP"
         ]
-      },
-      {
-        "lead": "VRTX",
-        "symbol": "REGN",
-        "lead_chg_pct": 3.9,
-        "down_chg_pct": 2.13,
-        "score": 35.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "BELOW_INTRADAY_VWAP"
-        ]
       }
     ],
     "blocker_counts": {
       "BELOW_INTRADAY_VWAP": 24,
       "BELOW_930_INTRADAY_OPEN": 16,
-      "UNQUALIFIED": 9
+      "UNQUALIFIED": 12
     },
     "app_health": {
       "backend_50425": {
@@ -913,7 +912,7 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 17:03:13 ET",
+    "updated_at_et": "2026-12-02 17:04:45 ET",
     "channels": {
       "yahoo": {
         "count": 130,
@@ -937,21 +936,51 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-12-02T22:02:24.846436+00:00",
-        "last_published_utc": "2026-12-02T22:01:21+00:00"
+        "last_received_utc": "2026-12-02T22:04:45.484563+00:00",
+        "last_published_utc": "2026-12-02T22:04:06+00:00"
       }
     },
     "summary": {
       "total_items": 351,
-      "new_ingested_this_call": 24,
-      "recycled_suppressed_this_call": 46,
+      "new_ingested_this_call": 1,
+      "recycled_suppressed_this_call": 0,
       "rejected_pit_this_call": 0,
       "confirmed_catalysts": 29,
       "hard_vetoed": 26,
-      "recycled_suppressed_total": 1302633,
-      "rejected_pit_total": 19006
+      "recycled_suppressed_total": 1302883,
+      "rejected_pit_total": 19017
     },
     "items": [
+      {
+        "id": "ext-sec_edgar-f24222ce14",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "BUSE",
+        "headline": "8-K - FIRST BUSEY CORP /NV/ (0000314489) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0000314489-26-000079  Size:  316 KB\n Item 8.01: Other Events",
+        "evidence_sha256": "c49b32b19b53ad367d6b876526b12dfc8bb7338738bcde181e9f31ba08cc323a",
+        "url": "https://www.sec.gov/Archives/edgar/data/314489/000031448926000079/0000314489-26-000079-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T22:04:06+00:00",
+        "received_at_utc": "2026-12-02T22:04:45.484563+00:00",
+        "fingerprint": "f00f1178caaf3b06",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.25,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "8.01"
+        ]
+      },
       {
         "id": "ext-benzinga-22eba0809f",
         "channel": "benzinga",
@@ -1623,37 +1652,6 @@
         ]
       },
       {
-        "id": "ext-sec_edgar-3450f744cc",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "DTI",
-        "headline": "8-K - Drilling Tools International Corp (0001884516) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001213900-26-126020  Size:  253 KB\n Item 7.01: Regulation FD Disclosure\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "b6669870522609f961186eb504306bd1028817cd053d0d6fd6c86b72d02ec170",
-        "url": "https://www.sec.gov/Archives/edgar/data/1884516/000121390026126020/0001213900-26-126020-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:33:11+00:00",
-        "received_at_utc": "2026-12-02T21:33:53.093865+00:00",
-        "fingerprint": "16413d7307805091",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 1.0513,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "7.01",
-          "9.01"
-        ]
-      },
-      {
         "id": "ext-benzinga-f7c264f9b8",
         "channel": "benzinga",
         "source": "ALPACA_BENZINGA_WS",
@@ -2184,38 +2182,16 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 17:03:30 ET",
-    "total_events": 129,
+    "updated_at_et": "2026-12-02 17:04:53 ET",
+    "total_events": 130,
     "counts_by_category": {
       "SEC": 80,
-      "BLOCKED": 38,
+      "BLOCKED": 39,
       "SHOCKWAVE": 2,
       "ADMITTED": 5,
       "HEARTBEAT": 4
     },
     "entries": [
-      {
-        "id": "cat-1796238122-fd3a11246357",
-        "ts_et": "2026-12-02 14:02:02 ET",
-        "ts_utc": "2026-12-02T19:02:02Z",
-        "category": "BLOCKED",
-        "symbols": [
-          "NP"
-        ],
-        "summary": "HARD_VETO [BENZINGA] NP: Neptune Insurance Holdings Inc. Announces Pricing of Upsized Public Offering",
-        "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
-      },
-      {
-        "id": "sec-1796242231-bca935ba3e96",
-        "ts_et": "2026-12-02 15:10:31 ET",
-        "ts_utc": "2026-12-02T20:10:31Z",
-        "category": "SEC",
-        "symbols": [
-          "RAKR"
-        ],
-        "summary": "SEC 8-K [HARD_VETO: DILUTION_ITEM_302_UNREGISTERED] RAKR (score=0.0): 8-K - Rainmaker Worldwide Inc. (0001872292) (Filer)",
-        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,3.02,9.01] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1872292/000149315226054967/0001493152-26-054967-index.htm"
-      },
       {
         "id": "sec-1796242449-d45369edd163",
         "ts_et": "2026-12-02 15:14:09 ET",
@@ -3733,6 +3709,35 @@
         ],
         "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 9 UNQUALIFIED",
         "detail": "Examples: LLY->NVO (sc=78.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ROST->TJX (sc=45.0, UNQUALIFIED)"
+      },
+      {
+        "id": "fr-blk-1796249013-58c0fe3d1462",
+        "ts_et": "2026-12-02 17:03:33 ET",
+        "ts_utc": "2026-12-02T22:03:33Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "CRM",
+          "CRWD",
+          "LRCX",
+          "NOW",
+          "NVO",
+          "PANW",
+          "TJX"
+        ],
+        "summary": "BLOCKED gate summary: 24 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 12 UNQUALIFIED",
+        "detail": "Examples: LLY->NVO (sc=79.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); KLAC->AMAT (sc=50.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); TSM->LRCX (sc=49.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); ROST->TJX (sc=45.0, UNQUALIFIED)"
+      },
+      {
+        "id": "sec-1796249046-6fec39f0c83d",
+        "ts_et": "2026-12-02 17:04:06 ET",
+        "ts_utc": "2026-12-02T22:04:06Z",
+        "category": "SEC",
+        "symbols": [
+          "BUSE"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] BUSE (score=15.0): 8-K - FIRST BUSEY CORP /NV/ (0000314489) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01] \u00b7 https://www.sec.gov/Archives/edgar/data/314489/000031448926000079/0000314489-26-000079-index.htm"
       }
     ]
   },
@@ -3777,8 +3782,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:03:29.111974+00:00",
-      "observed_at_et": "2026-12-02 17:03:29 ET",
+      "observed_at": "2026-12-02T22:04:52.097334+00:00",
+      "observed_at_et": "2026-12-02 17:04:52 ET",
       "fill_count": 3,
       "realized_gross": "9.00",
       "realized_net": null,
@@ -3853,8 +3858,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:03:29.307678+00:00",
-      "observed_at_et": "2026-12-02 17:03:29 ET",
+      "observed_at": "2026-12-02T22:04:52.298258+00:00",
+      "observed_at_et": "2026-12-02 17:04:52 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -4143,8 +4148,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:03:29.508135+00:00",
-      "observed_at_et": "2026-12-02 17:03:29 ET",
+      "observed_at": "2026-12-02T22:04:52.498827+00:00",
+      "observed_at_et": "2026-12-02 17:04:52 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -4377,8 +4382,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:03:29.708272+00:00",
-      "observed_at_et": "2026-12-02 17:03:29 ET",
+      "observed_at": "2026-12-02T22:04:52.698329+00:00",
+      "observed_at_et": "2026-12-02 17:04:52 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -4439,8 +4444,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:03:29.972946+00:00",
-      "observed_at_et": "2026-12-02 17:03:29 ET",
+      "observed_at": "2026-12-02T22:04:52.959768+00:00",
+      "observed_at_et": "2026-12-02 17:04:52 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -5495,8 +5500,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:03:30.172099+00:00",
-      "observed_at_et": "2026-12-02 17:03:30 ET",
+      "observed_at": "2026-12-02T22:04:53.159441+00:00",
+      "observed_at_et": "2026-12-02 17:04:53 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
