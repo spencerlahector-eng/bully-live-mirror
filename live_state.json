@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796209239.3749151,
-  "generated_at_iso": "2026-12-02T11:00:39.374915+00:00",
-  "generated_at_et": "2026-12-02 06:00:39 ET",
+  "generated_at": 1796209322.487587,
+  "generated_at_iso": "2026-12-02T11:02:02.487587+00:00",
+  "generated_at_et": "2026-12-02 06:02:02 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-01",
   "available_dates": [
@@ -41,12 +41,12 @@
     "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
-    "observed_at": 1796209235.4778051,
-    "observed_at_et": "2026-12-02 06:00:35 ET",
-    "reconciliation_at": 1796209232.7672422,
-    "reconciliation_at_et": "2026-12-02 06:00:32 ET",
-    "heartbeat_age_seconds": 4.3,
-    "reconciliation_age_seconds": 7.0,
+    "observed_at": 1796209315.905804,
+    "observed_at_et": "2026-12-02 06:01:55 ET",
+    "reconciliation_at": 1796209312.1580822,
+    "reconciliation_at_et": "2026-12-02 06:01:52 ET",
+    "heartbeat_age_seconds": 7.0,
+    "reconciliation_age_seconds": 10.7,
     "session_window": "PRE_MARKET_SURVEILLANCE",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -59,12 +59,12 @@
       "CASH_PROTECT": 56,
       "EXIT": 59,
       "ORDER_SUBMITTED": 19,
-      "RECONCILE": 41930
+      "RECONCILE": 41937
     },
     "latest_reconcile": {
-      "id": "reconcile-1796209232-8b646d",
-      "timestamp_sec": 1796209232,
-      "time_et": "2026-12-02 06:00:32 ET",
+      "id": "reconcile-1796209312-47cfd6",
+      "timestamp_sec": 1796209312,
+      "time_et": "2026-12-02 06:01:52 ET",
       "free_cash": 76528.37,
       "position_value": 0.0,
       "total_equity": 76528.37,
@@ -665,9 +665,9 @@
   "flight_recorder": {
     "schema": "bully.flight-recorder.v1",
     "trading_enabled": false,
-    "timestamp_utc": "2026-12-02T11:00:07.508974+00:00",
-    "timestamp_et": "2026-12-02 06:00:07 ET",
-    "observed_at": 1796209207.508974,
+    "timestamp_utc": "2026-12-02T11:01:30.576963+00:00",
+    "timestamp_et": "2026-12-02 06:01:30 ET",
+    "observed_at": 1796209290.576963,
     "gate_phase": "PRE_MARKET_SURVEILLANCE",
     "late_entry_cutoff_active": false,
     "policy_id": "bs7-educated-exit-v3",
@@ -682,9 +682,21 @@
     "admitted_candidates": [],
     "blocked_candidates_sample": [
       {
+        "lead": "PANW",
+        "symbol": "CRWD",
+        "lead_chg_pct": -2.0,
+        "down_chg_pct": 0.0,
+        "score": 71.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
         "lead": "NVDA",
         "symbol": "AVGO",
-        "lead_chg_pct": -2.52,
+        "lead_chg_pct": -2.72,
         "down_chg_pct": 0.0,
         "score": 69.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -706,7 +718,7 @@
       {
         "lead": "COHR",
         "symbol": "FN",
-        "lead_chg_pct": -6.02,
+        "lead_chg_pct": -6.03,
         "down_chg_pct": 0.0,
         "score": 64.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -727,9 +739,21 @@
         ]
       },
       {
-        "lead": "CRWD",
+        "lead": "PANW",
+        "symbol": "FTNT",
+        "lead_chg_pct": -2.0,
+        "down_chg_pct": 0.0,
+        "score": 61.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "ZS",
         "symbol": "PANW",
-        "lead_chg_pct": -2.82,
+        "lead_chg_pct": -2.28,
         "down_chg_pct": 0.0,
         "score": 61.5,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -751,38 +775,26 @@
         ]
       },
       {
-        "lead": "ZS",
-        "symbol": "CRWD",
-        "lead_chg_pct": -2.28,
+        "lead": "NVDA",
+        "symbol": "ANET",
+        "lead_chg_pct": -2.72,
         "down_chg_pct": 0.0,
-        "score": 57.5,
+        "score": 56.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
-          "BELOW_930_INTRADAY_OPEN",
           "BELOW_INTRADAY_VWAP"
         ]
       },
       {
-        "lead": "CRWD",
-        "symbol": "FTNT",
-        "lead_chg_pct": -2.82,
+        "lead": "PANW",
+        "symbol": "ZS",
+        "lead_chg_pct": -2.0,
         "down_chg_pct": 0.0,
-        "score": 57.5,
+        "score": 56.5,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_930_INTRADAY_OPEN",
           "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "XOM",
-        "symbol": "VLO",
-        "lead_chg_pct": 1.8,
-        "down_chg_pct": 0.0,
-        "score": 52.0,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
-          "LEAD_BELOW_2PCT_BREAKOUT"
         ]
       },
       {
@@ -800,23 +812,12 @@
       {
         "lead": "MU",
         "symbol": "ONTO",
-        "lead_chg_pct": -3.67,
+        "lead_chg_pct": -3.84,
         "down_chg_pct": 0.0,
         "score": 49.0,
         "stage": "SIGNAL_GATE_BLOCKED",
         "blockers": [
           "BELOW_930_INTRADAY_OPEN",
-          "BELOW_INTRADAY_VWAP"
-        ]
-      },
-      {
-        "lead": "NVDA",
-        "symbol": "ANET",
-        "lead_chg_pct": -2.52,
-        "down_chg_pct": 0.0,
-        "score": 46.5,
-        "stage": "SIGNAL_GATE_BLOCKED",
-        "blockers": [
           "BELOW_INTRADAY_VWAP"
         ]
       },
@@ -845,7 +846,7 @@
       {
         "lead": "COHR",
         "symbol": "LITE",
-        "lead_chg_pct": -6.02,
+        "lead_chg_pct": -6.03,
         "down_chg_pct": 0.0,
         "score": 40.0,
         "stage": "SIGNAL_GATE_BLOCKED",
@@ -856,9 +857,8 @@
       }
     ],
     "blocker_counts": {
-      "BELOW_INTRADAY_VWAP": 28,
-      "BELOW_930_INTRADAY_OPEN": 18,
-      "LEAD_BELOW_2PCT_BREAKOUT": 1,
+      "BELOW_INTRADAY_VWAP": 30,
+      "BELOW_930_INTRADAY_OPEN": 21,
       "UNQUALIFIED": 1
     },
     "app_health": {
@@ -902,12 +902,12 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 06:00:04 ET",
+    "updated_at_et": "2026-12-02 06:01:37 ET",
     "channels": {
       "yahoo": {
         "count": 130,
-        "last_received_utc": "2026-12-02T10:48:53.105756+00:00",
-        "last_published_utc": "2026-12-02T10:45:00+00:00"
+        "last_received_utc": "2026-12-02T11:01:24.217830+00:00",
+        "last_published_utc": "2026-12-02T11:00:00+00:00"
       },
       "chatgpt": {
         "count": 20,
@@ -926,19 +926,19 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-12-01T22:30:55.967005+00:00",
-        "last_published_utc": "2026-12-01T22:30:11+00:00"
+        "last_received_utc": "2026-12-02T11:01:34.769466+00:00",
+        "last_published_utc": "2026-12-01T22:59:37+00:00"
       }
     },
     "summary": {
       "total_items": 350,
-      "new_ingested_this_call": 26,
-      "recycled_suppressed_this_call": 45,
+      "new_ingested_this_call": 27,
+      "recycled_suppressed_this_call": 44,
       "rejected_pit_this_call": 0,
-      "confirmed_catalysts": 13,
-      "hard_vetoed": 23,
-      "recycled_suppressed_total": 1026304,
-      "rejected_pit_total": 15384
+      "confirmed_catalysts": 12,
+      "hard_vetoed": 25,
+      "recycled_suppressed_total": 1026686,
+      "rejected_pit_total": 15387
     },
     "items": [
       {
@@ -1210,6 +1210,132 @@
         "shadow_only": true,
         "trading_enabled": false,
         "promotion_allowed": false
+      },
+      {
+        "id": "ext-sec_edgar-d23befd243",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "NWSA",
+        "headline": "8-K - NEWS CORP (0001564708) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001564708-26-000273  Size:  396 KB\n Item 8.01: Other Events\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "a079521b4e386c8a2bf7439a0554f7080ea2eed1407c9926800de7d5d1670c22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000273/0001564708-26-000273-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-01T22:59:37+00:00",
+        "received_at_utc": "2026-12-02T11:01:34.769466+00:00",
+        "fingerprint": "ca005eed9781eef1",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 9.75,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.5138,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "8.01",
+          "9.01"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-c5f0d6de7f",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "BACC",
+        "headline": "8-K - Blue Acquisition Corp/Cayman (0002059654) (Filer)",
+        "body_text": "Form 8-K \u00b7 Items: Item 1.02 \u00b7 Veto flags: ITEM_102_AGREEMENT_TERMINATED",
+        "evidence_sha256": "fe83ee8cb639abb73068db04faf1a7053225610b6e0c9ffd6d9489b3e98a6fe4",
+        "url": "https://www.sec.gov/Archives/edgar/data/2059654/000118518526005717/0001185185-26-005717-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-01T22:53:12+00:00",
+        "received_at_utc": "2026-12-02T11:01:34.769466+00:00",
+        "fingerprint": "d4cbb8ca2d407340",
+        "form_hint": "8-K",
+        "clarity_tier": "HARD_VETO",
+        "catalyst_score": 0.0,
+        "action": "HARD_VETO_BLOCK_LONG",
+        "confirmed_catalyst": false,
+        "is_hard_veto": true,
+        "hard_veto_flags": [
+          "ITEM_102_AGREEMENT_TERMINATED"
+        ],
+        "ibkr_fee_rate_pct": 24.3386,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "1.02"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-f0553978c3",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "DCI",
+        "headline": "8-K - DONALDSON Co INC (0000029644) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0000029644-26-000130  Size:  560 KB\n Item 2.02: Results of Operations and Financial Condition\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "8cc02718d67d90eb0cd2b4eeeb084c288a99b7ff0b81762d29109c44005dbf7e",
+        "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-01T22:39:27+00:00",
+        "received_at_utc": "2026-12-02T11:01:14.810889+00:00",
+        "fingerprint": "32cb6d8e0a18ebe8",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_1_BINDING",
+        "catalyst_score": 42.25,
+        "action": "CATALYST_WATCH_STOCK_OR_SMALL",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.3039,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "2.02",
+          "9.01"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-b3eaf6eb2c",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "CETY",
+        "headline": "8-K - Clean Energy Technologies, Inc. (0001329606) (Filer)",
+        "body_text": "Form 8-K \u00b7 Items: Item 3.01 \u00b7 Veto flags: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT",
+        "evidence_sha256": "560b8345d90e8f99a463e29ace50a5dea5392296ba2aca55fc7fa1c1f711c728",
+        "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226054872/0001493152-26-054872-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-01T22:38:36+00:00",
+        "received_at_utc": "2026-12-02T11:01:14.810889+00:00",
+        "fingerprint": "06f02220ef85e1a4",
+        "form_hint": "8-K",
+        "clarity_tier": "HARD_VETO",
+        "catalyst_score": 0.0,
+        "action": "HARD_VETO_BLOCK_LONG",
+        "confirmed_catalyst": false,
+        "is_hard_veto": true,
+        "hard_veto_flags": [
+          "DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT"
+        ],
+        "ibkr_fee_rate_pct": 35.1904,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "3.01"
+        ]
       },
       {
         "id": "ext-sec_edgar-ff51b7a0b3",
@@ -1645,128 +1771,6 @@
         "evidence_sha256": "560b8345d90e8f99a463e29ace50a5dea5392296ba2aca55fc7fa1c1f711c728"
       },
       {
-        "id": "ext-sec_edgar-6197cef7c2",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "RYAM",
-        "headline": "8-K - RAYONIER ADVANCED MATERIALS INC. (0001597672) (Filer)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1597672/000114036126046395/0001140361-26-046395-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-01T22:13:16+00:00",
-        "received_at_utc": "2026-12-01T22:13:43.514448+00:00",
-        "fingerprint": "ad2f71da31557b1c",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.5325,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "1.01",
-          "7.01",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-dbdc703228",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "HNRG",
-        "headline": "8-K - HALLADOR ENERGY CO (0000788965) (Filer)",
-        "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026076529/0001628280-26-076529-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-01T22:10:30+00:00",
-        "received_at_utc": "2026-12-01T22:11:12.589511+00:00",
-        "fingerprint": "98d03f739e214663",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_1_BINDING",
-        "catalyst_score": 65.0,
-        "action": "CATALYST_CONFIRMED_ROUTE_TO_L0_L1",
-        "confirmed_catalyst": true,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4199,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "1.01",
-          "2.03",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-6aee3ba3fe",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "KVYO",
-        "headline": "8-K - Klaviyo, Inc. (0001835830) (Filer)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1835830/000183583026000049/0001835830-26-000049-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-01T22:07:12+00:00",
-        "received_at_utc": "2026-12-01T22:07:41.760394+00:00",
-        "fingerprint": "a885d939e1d19a20",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.2619,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "7.01",
-          "9.01"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-660365693f",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "LUCY",
-        "headline": "8-K - Innovative Eyewear Inc (0001808377) (Filer)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/0001829126-26-013006-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-01T22:05:43+00:00",
-        "received_at_utc": "2026-12-01T22:06:13.289935+00:00",
-        "fingerprint": "9fcbd797f53658e4",
-        "form_hint": "8-K",
-        "clarity_tier": "HARD_VETO",
-        "catalyst_score": 0.0,
-        "action": "HARD_VETO_BLOCK_LONG",
-        "confirmed_catalyst": false,
-        "is_hard_veto": true,
-        "hard_veto_flags": [
-          "DILUTION_424B5_OFFERING"
-        ],
-        "ibkr_fee_rate_pct": 39.2663,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "8.01",
-          "9.01"
-        ],
-        "body_text": "Form 8-K \u00b7 Items: Item 8.01, Item 9.01 \u00b7 Veto flags: DILUTION_424B5_OFFERING",
-        "evidence_sha256": "57fd34e4b3744505bed47a5efb7947e3abc715b34ad4ed20649b60b181960675"
-      },
-      {
         "id": "ext-chatgpt-7ee5b6519e",
         "channel": "chatgpt",
         "source": "AGY_GITHUB_BRIDGE",
@@ -2159,14 +2163,14 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 06:00:41 ET",
-    "total_events": 2,
+    "updated_at_et": "2026-12-02 06:02:04 ET",
+    "total_events": 3,
     "counts_by_category": {
-      "BLOCKED": 2
+      "BLOCKED": 3
     },
     "entries": [
       {
-        "id": "cat-130-1796202114",
+        "id": "cat-132-1796202114",
         "ts_et": "2026-12-02 04:01:54 ET",
         "ts_utc": "2026-12-02T09:01:54Z",
         "category": "BLOCKED",
@@ -2193,6 +2197,24 @@
         ],
         "summary": "BLOCKED gate summary: 28 BELOW_INTRADAY_VWAP, 18 BELOW_930_INTRADAY_OPEN, 1 LEAD_BELOW_2PCT_BREAKOUT, 1 UNQUALIFIED",
         "detail": "Examples: NVDA->AVGO (sc=69.0, BELOW_INTRADAY_VWAP); ETN->PWR (sc=67.5, BELOW_INTRADAY_VWAP); COHR->FN (sc=64.0, BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=62.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); CRWD->PANW (sc=61.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
+      },
+      {
+        "id": "fr-blk-1-1796209290",
+        "ts_et": "2026-12-02 06:01:30 ET",
+        "ts_utc": "2026-12-02T11:01:30Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AVGO",
+          "CRWD",
+          "FN",
+          "FTNT",
+          "KLAC",
+          "PANW",
+          "PWR",
+          "STX"
+        ],
+        "summary": "BLOCKED gate summary: 30 BELOW_INTRADAY_VWAP, 21 BELOW_930_INTRADAY_OPEN, 1 UNQUALIFIED",
+        "detail": "Examples: PANW->CRWD (sc=71.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->AVGO (sc=69.0, BELOW_INTRADAY_VWAP); ETN->PWR (sc=67.5, BELOW_INTRADAY_VWAP); COHR->FN (sc=64.0, BELOW_INTRADAY_VWAP); AMAT->KLAC (sc=62.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -2206,7 +2228,7 @@
     "untested_ready": 0,
     "untested_data_gap": 1,
     "covid_leak_count": 0,
-    "registry_updated_utc": "2026-12-01T23:00:35.250401+00:00",
+    "registry_updated_utc": "2026-12-02T11:00:52.726151+00:00",
     "newest_papers": [
       {
         "card_id": "RC-20261120-06",
@@ -2237,8 +2259,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T11:00:40.071311+00:00",
-      "observed_at_et": "2026-12-02 06:00:40 ET",
+      "observed_at": "2026-12-02T11:02:03.172956+00:00",
+      "observed_at_et": "2026-12-02 06:02:03 ET",
       "fill_count": 0,
       "realized_gross": "0.00",
       "realized_net": null,
@@ -2254,8 +2276,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T11:00:40.267717+00:00",
-      "observed_at_et": "2026-12-02 06:00:40 ET",
+      "observed_at": "2026-12-02T11:02:03.374380+00:00",
+      "observed_at_et": "2026-12-02 06:02:03 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -2544,8 +2566,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T11:00:40.464047+00:00",
-      "observed_at_et": "2026-12-02 06:00:40 ET",
+      "observed_at": "2026-12-02T11:02:03.573550+00:00",
+      "observed_at_et": "2026-12-02 06:02:03 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -2778,8 +2800,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T11:00:40.664587+00:00",
-      "observed_at_et": "2026-12-02 06:00:40 ET",
+      "observed_at": "2026-12-02T11:02:03.769206+00:00",
+      "observed_at_et": "2026-12-02 06:02:03 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -2840,8 +2862,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T11:00:40.920613+00:00",
-      "observed_at_et": "2026-12-02 06:00:40 ET",
+      "observed_at": "2026-12-02T11:02:04.027426+00:00",
+      "observed_at_et": "2026-12-02 06:02:04 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -3896,8 +3918,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T11:00:41.118860+00:00",
-      "observed_at_et": "2026-12-02 06:00:41 ET",
+      "observed_at": "2026-12-02T11:02:04.228829+00:00",
+      "observed_at_et": "2026-12-02 06:02:04 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
