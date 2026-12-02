@@ -2,9 +2,9 @@
   "schema": "bully.live-mirror.v1",
   "trading_enabled": false,
   "publisher_host": "render_cloud",
-  "generated_at": 1796249762.3976219,
-  "generated_at_iso": "2026-12-02T22:16:02.397622+00:00",
-  "generated_at_et": "2026-12-02 17:16:02 ET",
+  "generated_at": 1796249808.609861,
+  "generated_at_iso": "2026-12-02T22:16:48.609861+00:00",
+  "generated_at_et": "2026-12-02 17:16:48 ET",
   "today_date": "2026-12-02",
   "default_active_date": "2026-12-02",
   "available_dates": [
@@ -37,16 +37,16 @@
   "runtime": {
     "execution_owner": "render",
     "status": "available",
-    "state": "RENDER_PRIMARY_EXECUTION",
-    "enabled": false,
+    "state": "RECONCILED",
+    "enabled": true,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
-    "policy_sha256": null,
-    "observed_at": 1796249763.380709,
-    "observed_at_et": "2026-12-02 17:16:03 ET",
-    "reconciliation_at": null,
-    "reconciliation_at_et": null,
-    "heartbeat_age_seconds": null,
-    "reconciliation_age_seconds": null,
+    "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
+    "observed_at": 1796249805.4995685,
+    "observed_at_et": "2026-12-02 17:16:45 ET",
+    "reconciliation_at": 1796249805.4993215,
+    "reconciliation_at_et": "2026-12-02 17:16:45 ET",
+    "heartbeat_age_seconds": 3.5,
+    "reconciliation_age_seconds": 3.5,
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3): Cut <=0% \u00b7 100% Bank <+1.5% \u00b7 50% Bank + House Runner >=+1.5%",
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 8.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
@@ -662,7 +662,240 @@
     "live_candidates": [],
     "admitted_count": 0
   },
-  "flight_recorder": null,
+  "flight_recorder": {
+    "schema": "bully.flight-recorder.v1",
+    "trading_enabled": false,
+    "timestamp_utc": "2026-12-02T22:16:16.671039+00:00",
+    "timestamp_et": "2026-12-02 17:16:16 ET",
+    "observed_at": 1796249776.671039,
+    "gate_phase": "POST_CLOSE_AUDIT",
+    "late_entry_cutoff_active": false,
+    "policy_id": "bs7-educated-exit-v3",
+    "account": {
+      "status": "ACTIVE",
+      "equity": 76536.92,
+      "cash": 76536.92,
+      "last_equity": 76528.37
+    },
+    "position_projections": [],
+    "admitted_count": 2,
+    "admitted_candidates": [
+      {
+        "lead": "NVDA",
+        "symbol": "AVGO",
+        "lead_chg_pct": -3.46,
+        "down_chg_pct": -0.57,
+        "score": 100.0,
+        "reasons": [
+          "Lead NVDA -3.5% (|chg|>=2.0%, dir=SHORT, sign=+1)",
+          "MODERATE_LEAD_SHOCK (>= 3.0%)",
+          "CATALYST_CONFIRMED(BENZINGA_NEWS,TIER_1_WIRE)",
+          "V7_HIGH_CATCHUP_CONVEXITY_GAP(+5.0)"
+        ]
+      },
+      {
+        "lead": "HUM",
+        "symbol": "ELV",
+        "lead_chg_pct": 5.25,
+        "down_chg_pct": 1.98,
+        "score": 100.0,
+        "reasons": [
+          "Lead HUM +5.2% (|chg|>=2.0%, dir=LONG, sign=+1)",
+          "HIGH_CONVICTION_LEAD_SHOCK (>= 5.0%)",
+          "SW_STALE_MULTIDAY_CATALYST_IGNORED(age=3.2h,rule=INTRADAY_GT_2H)",
+          "V7_GARMAN_KLASS_HIGH_EFFICIENCY_RUNNER(+6.0,gk=0.55)"
+        ]
+      }
+    ],
+    "blocked_candidates_sample": [
+      {
+        "lead": "AMAT",
+        "symbol": "KLAC",
+        "lead_chg_pct": -4.38,
+        "down_chg_pct": -3.74,
+        "score": 82.5,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "LLY",
+        "symbol": "NVO",
+        "lead_chg_pct": 2.47,
+        "down_chg_pct": 0.62,
+        "score": 79.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "CRM",
+        "symbol": "NOW",
+        "lead_chg_pct": -11.2,
+        "down_chg_pct": -2.65,
+        "score": 60.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "NVDA",
+        "symbol": "LITE",
+        "lead_chg_pct": -3.46,
+        "down_chg_pct": 0.28,
+        "score": 58.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "NVDA",
+        "symbol": "COHR",
+        "lead_chg_pct": -3.46,
+        "down_chg_pct": -3.14,
+        "score": 58.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "KLAC",
+        "symbol": "AMAT",
+        "lead_chg_pct": -3.74,
+        "down_chg_pct": -4.38,
+        "score": 50.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "TSM",
+        "symbol": "LRCX",
+        "lead_chg_pct": -2.33,
+        "down_chg_pct": -4.22,
+        "score": 49.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "NVDA",
+        "symbol": "ANET",
+        "lead_chg_pct": -3.46,
+        "down_chg_pct": 0.96,
+        "score": 48.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "CRWD",
+        "symbol": "PANW",
+        "lead_chg_pct": 2.7,
+        "down_chg_pct": 1.3,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "ROST",
+        "symbol": "TJX",
+        "lead_chg_pct": -2.95,
+        "down_chg_pct": 0.56,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "CRWD",
+        "symbol": "FTNT",
+        "lead_chg_pct": 2.7,
+        "down_chg_pct": 1.61,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "STX",
+        "symbol": "WDC",
+        "lead_chg_pct": -2.8,
+        "down_chg_pct": -4.16,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "NOW",
+        "symbol": "CRM",
+        "lead_chg_pct": -2.65,
+        "down_chg_pct": -11.2,
+        "score": 45.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_930_INTRADAY_OPEN",
+          "BELOW_INTRADAY_VWAP"
+        ]
+      },
+      {
+        "lead": "MP",
+        "symbol": "CRML",
+        "lead_chg_pct": 3.87,
+        "down_chg_pct": 12.26,
+        "score": 40.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "UNQUALIFIED"
+        ]
+      },
+      {
+        "lead": "CEG",
+        "symbol": "CCJ",
+        "lead_chg_pct": 3.08,
+        "down_chg_pct": 1.16,
+        "score": 40.0,
+        "stage": "SIGNAL_GATE_BLOCKED",
+        "blockers": [
+          "BELOW_INTRADAY_VWAP"
+        ]
+      }
+    ],
+    "blocker_counts": {
+      "BELOW_INTRADAY_VWAP": 25,
+      "BELOW_930_INTRADAY_OPEN": 16,
+      "UNQUALIFIED": 16
+    },
+    "app_health": {
+      "backend_50425": {
+        "ok": false,
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "gateway_50426": {
+        "ok": false,
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    }
+  },
   "mobile_overrides": {
     "schema": "bully.mobile-overrides.v1",
     "trading_enabled": false,
@@ -693,12 +926,12 @@
   "notifications_feed": {
     "trading_enabled": false,
     "shadow_only": true,
-    "updated_at_et": "2026-12-02 17:14:16 ET",
+    "updated_at_et": "2026-12-02 17:16:24 ET",
     "channels": {
       "yahoo": {
         "count": 130,
-        "last_received_utc": "2026-12-02T22:14:01.237408+00:00",
-        "last_published_utc": "2026-12-02T22:10:01+00:00"
+        "last_received_utc": "2026-12-02T22:16:08.388054+00:00",
+        "last_published_utc": "2026-12-02T22:13:00+00:00"
       },
       "chatgpt": {
         "count": 21,
@@ -717,21 +950,116 @@
       },
       "sec_edgar": {
         "count": 80,
-        "last_received_utc": "2026-12-02T22:14:16.783229+00:00",
-        "last_published_utc": "2026-12-02T22:13:32+00:00"
+        "last_received_utc": "2026-12-02T22:16:05.914930+00:00",
+        "last_published_utc": "2026-12-02T22:15:27+00:00"
       }
     },
     "summary": {
       "total_items": 351,
-      "new_ingested_this_call": 2,
-      "recycled_suppressed_this_call": 0,
+      "new_ingested_this_call": 24,
+      "recycled_suppressed_this_call": 44,
       "rejected_pit_this_call": 0,
-      "confirmed_catalysts": 30,
+      "confirmed_catalysts": 29,
       "hard_vetoed": 25,
-      "recycled_suppressed_total": 1304941,
-      "rejected_pit_total": 19083
+      "recycled_suppressed_total": 1305219,
+      "rejected_pit_total": 19094
     },
     "items": [
+      {
+        "id": "ext-sec_edgar-ff61b98282",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "NORD",
+        "headline": "8-K - Nordicus Partners Corp (0001011060) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001493152-26-055059  Size:  10 MB\n Item 7.01: Regulation FD Disclosure\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "f22f5cf3d06210b13d19ce78722dbcf3fa7e9600fe467edc4058f00e3820e195",
+        "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226055059/0001493152-26-055059-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T22:15:27+00:00",
+        "received_at_utc": "2026-12-02T22:16:05.914930+00:00",
+        "fingerprint": "73e07607222c6b83",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 1.8521,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "7.01",
+          "9.01"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-6f3c983b28",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "FOXO",
+        "headline": "8-K - FOXO TECHNOLOGIES INC. (0001812360) (Filer)",
+        "body_text": "Form 8-K \u00b7 Items: Item 1.01, Item 3.02 \u00b7 Veto flags: DILUTION_ITEM_302_UNREGISTERED",
+        "evidence_sha256": "8e19fdaf061b44a237faa3353f49db20a2f336a695edc155c093e5ad9e7d570a",
+        "url": "https://www.sec.gov/Archives/edgar/data/1812360/000149315226055058/0001493152-26-055058-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T22:15:20+00:00",
+        "received_at_utc": "2026-12-02T22:16:05.914930+00:00",
+        "fingerprint": "ebf790bd682622ee",
+        "form_hint": "8-K",
+        "clarity_tier": "HARD_VETO",
+        "catalyst_score": 0.0,
+        "action": "HARD_VETO_BLOCK_LONG",
+        "confirmed_catalyst": false,
+        "is_hard_veto": true,
+        "hard_veto_flags": [
+          "DILUTION_ITEM_302_UNREGISTERED"
+        ],
+        "ibkr_fee_rate_pct": 31.3697,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "1.01",
+          "3.02"
+        ]
+      },
+      {
+        "id": "ext-sec_edgar-e1df97a82e",
+        "channel": "sec_edgar",
+        "source": "SEC_EDGAR_LIVE_ATOM",
+        "symbol": "AVBC",
+        "headline": "8-K - Avidia Bancorp, Inc. (0002058758) (Filer)",
+        "body_text": "Filed:  2026-12-02  AccNo:  0001193125-26-485456  Size:  148 KB\n Item 8.01: Other Events\n Item 9.01: Financial Statements and Exhibits",
+        "evidence_sha256": "e93a1b0ac408dedf40b077628f7d8cb2da23bb2dac11f2a44b45c962c71ba388",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058758/000119312526485456/0001193125-26-485456-index.htm",
+        "publisher": "SEC EDGAR",
+        "published_at_utc": "2026-12-02T22:14:48+00:00",
+        "received_at_utc": "2026-12-02T22:16:05.914930+00:00",
+        "fingerprint": "e0b0ab09014cdce4",
+        "form_hint": "8-K",
+        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
+        "catalyst_score": 15.0,
+        "action": "LOW_CLARITY_CASH_WAIT",
+        "confirmed_catalyst": false,
+        "is_hard_veto": false,
+        "hard_veto_flags": [],
+        "ibkr_fee_rate_pct": 0.4356,
+        "status": "STAGED_REVIEW_SHADOW",
+        "review_required": true,
+        "shadow_only": true,
+        "trading_enabled": false,
+        "promotion_allowed": false,
+        "items_detected": [
+          "8.01",
+          "9.01"
+        ]
+      },
       {
         "id": "ext-sec_edgar-182b48512f",
         "channel": "sec_edgar",
@@ -1334,99 +1662,6 @@
         ]
       },
       {
-        "id": "ext-sec_edgar-ce72e22aac",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "WNW",
-        "headline": "424B5 - Meiwu Technology Co Ltd (0001787803) (Filer)",
-        "body_text": "Form 424B5 \u00b7 Veto flags: DILUTION_424B5_OFFERING",
-        "evidence_sha256": "b3165b3aef8a05985d4890cb5790e0bd88deb547cb4663d97e75975a64b552a9",
-        "url": "https://www.sec.gov/Archives/edgar/data/1787803/000149315226055033/0001493152-26-055033-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:40:19+00:00",
-        "received_at_utc": "2026-12-02T21:41:20.112805+00:00",
-        "fingerprint": "fbaa46f618161f90",
-        "form_hint": "424B5",
-        "clarity_tier": "HARD_VETO",
-        "catalyst_score": 0.0,
-        "action": "HARD_VETO_BLOCK_LONG",
-        "confirmed_catalyst": false,
-        "is_hard_veto": true,
-        "hard_veto_flags": [
-          "DILUTION_424B5_OFFERING"
-        ],
-        "ibkr_fee_rate_pct": 238.0223,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false
-      },
-      {
-        "id": "ext-sec_edgar-1cefc2a6f2",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "ARVN",
-        "headline": "8-K - ARVINAS, INC. (0001655759) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001628280-26-076824  Size:  147 KB\n Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-        "evidence_sha256": "511637598a338480fd45ffcfa9bb48e60e5946e6f51358a1b9c891edd0733a28",
-        "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026076824/0001628280-26-076824-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:40:01+00:00",
-        "received_at_utc": "2026-12-02T21:40:42.198380+00:00",
-        "fingerprint": "5b7a8371211cc590",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 0.4979,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "5.02"
-        ]
-      },
-      {
-        "id": "ext-sec_edgar-49cb8c6788",
-        "channel": "sec_edgar",
-        "source": "SEC_EDGAR_LIVE_ATOM",
-        "symbol": "VIVS",
-        "headline": "8-K - VivoSim Labs, INC. (0001497253) (Filer)",
-        "body_text": "Filed:  2026-12-02  AccNo:  0001193125-26-485318  Size:  227 KB\n Item 3.03: Material Modifications to Rights of Security Holders\n Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year\n Item 7.01: Regulation FD Disclosure\n Item 8.01: Other Events\n Item 9.01: Financial Statements and Exhibits",
-        "evidence_sha256": "cfcff976aa1ba9b6db55ff2ae0375470a965cfb336170a1fbee0f1e0c9a68593",
-        "url": "https://www.sec.gov/Archives/edgar/data/1497253/000119312526485318/0001193125-26-485318-index.htm",
-        "publisher": "SEC EDGAR",
-        "published_at_utc": "2026-12-02T21:36:13+00:00",
-        "received_at_utc": "2026-12-02T21:37:02.176287+00:00",
-        "fingerprint": "cdfafe181701abb4",
-        "form_hint": "8-K",
-        "clarity_tier": "TIER_3_UNPARSED_SEC_STUB",
-        "catalyst_score": 15.0,
-        "action": "LOW_CLARITY_CASH_WAIT",
-        "confirmed_catalyst": false,
-        "is_hard_veto": false,
-        "hard_veto_flags": [],
-        "ibkr_fee_rate_pct": 144.6804,
-        "status": "STAGED_REVIEW_SHADOW",
-        "review_required": true,
-        "shadow_only": true,
-        "trading_enabled": false,
-        "promotion_allowed": false,
-        "items_detected": [
-          "3.03",
-          "5.03",
-          "7.01",
-          "8.01",
-          "9.01"
-        ]
-      },
-      {
         "id": "ext-benzinga-f7c264f9b8",
         "channel": "benzinga",
         "source": "ALPACA_BENZINGA_WS",
@@ -1957,12 +2192,13 @@
       "2026-11-24",
       "2026-11-23"
     ],
-    "updated_at_et": "2026-12-02 17:16:05 ET",
-    "total_events": 88,
+    "updated_at_et": "2026-12-02 17:16:50 ET",
+    "total_events": 90,
     "counts_by_category": {
-      "BLOCKED": 6,
+      "BLOCKED": 7,
       "SEC": 80,
-      "SHOCKWAVE": 2
+      "SHOCKWAVE": 2,
+      "ADMITTED": 1
     },
     "entries": [
       {
@@ -2019,39 +2255,6 @@
         ],
         "summary": "HARD_VETO [BENZINGA] NP: Neptune Insurance Holdings Inc. Announces Pricing of Upsized Public Offering",
         "detail": "source=ALPACA_FISCAL.AI \u00b7 status=STAGED_REVIEW_SHADOW"
-      },
-      {
-        "id": "sec-1796242449-d45369edd163",
-        "ts_et": "2026-12-02 15:14:09 ET",
-        "ts_utc": "2026-12-02T20:14:09Z",
-        "category": "SEC",
-        "symbols": [
-          "ANG-PD"
-        ],
-        "summary": "SEC 8-K [CONFIRMED_CATALYST] ANG-PD (score=65.0): 8-K - American National Group Inc. (0001039828) (Filer)",
-        "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[2.02,7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1039828/000103982826000024/0001039828-26-000024-index.htm"
-      },
-      {
-        "id": "sec-1796242722-7ac57a029420",
-        "ts_et": "2026-12-02 15:18:42 ET",
-        "ts_utc": "2026-12-02T20:18:42Z",
-        "category": "SEC",
-        "symbols": [
-          "KCAC-UN"
-        ],
-        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] KCAC-UN (score=15.0): 8-K - Kensington Capital Acquisition Corp. VI (0002102713) (Filer)",
-        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[5.07,7.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2102713/000119312526485078/0001193125-26-485078-index.htm"
-      },
-      {
-        "id": "sec-1796242768-428f21b3ca94",
-        "ts_et": "2026-12-02 15:19:28 ET",
-        "ts_utc": "2026-12-02T20:19:28Z",
-        "category": "SEC",
-        "symbols": [
-          "OMEX"
-        ],
-        "summary": "SEC 8-K [HARD_VETO: DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] OMEX (score=0.0): 8-K - ODYSSEY MARINE EXPLORATION INC (0000798528) (Filer)",
-        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[3.01,5.07,8.01] \u00b7 flags=[DISTRESS_BANKRUPTCY_DELIST_OR_RESTATEMENT] \u00b7 https://www.sec.gov/Archives/edgar/data/798528/000119312526485080/0001193125-26-485080-index.htm"
       },
       {
         "id": "sec-1796243981-bbe5c70c53ba",
@@ -2932,6 +3135,69 @@
         ],
         "summary": "SEC 8-K [CONFIRMED_CATALYST] DJT (score=65.0): 8-K - Trump Media & Technology Group Corp. (0001849635) (Filer)",
         "detail": "action=CATALYST_CONFIRMED_ROUTE_TO_L0_L1 \u00b7 tier=TIER_1_BINDING \u00b7 items=[1.01,2.03,8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/0001437749-26-038691-index.htm"
+      },
+      {
+        "id": "sec-1796249688-3dff0a8f3e9b",
+        "ts_et": "2026-12-02 17:14:48 ET",
+        "ts_utc": "2026-12-02T22:14:48Z",
+        "category": "SEC",
+        "symbols": [
+          "AVBC"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] AVBC (score=15.0): 8-K - Avidia Bancorp, Inc. (0002058758) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[8.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/2058758/000119312526485456/0001193125-26-485456-index.htm"
+      },
+      {
+        "id": "sec-1796249720-c29b0d327b03",
+        "ts_et": "2026-12-02 17:15:20 ET",
+        "ts_utc": "2026-12-02T22:15:20Z",
+        "category": "SEC",
+        "symbols": [
+          "FOXO"
+        ],
+        "summary": "SEC 8-K [HARD_VETO: DILUTION_ITEM_302_UNREGISTERED] FOXO (score=0.0): 8-K - FOXO TECHNOLOGIES INC. (0001812360) (Filer)",
+        "detail": "action=HARD_VETO_BLOCK_LONG \u00b7 tier=HARD_VETO \u00b7 items=[1.01,3.02] \u00b7 flags=[DILUTION_ITEM_302_UNREGISTERED] \u00b7 https://www.sec.gov/Archives/edgar/data/1812360/000149315226055058/0001493152-26-055058-index.htm"
+      },
+      {
+        "id": "sec-1796249727-9f739e5e6e39",
+        "ts_et": "2026-12-02 17:15:27 ET",
+        "ts_utc": "2026-12-02T22:15:27Z",
+        "category": "SEC",
+        "symbols": [
+          "NORD"
+        ],
+        "summary": "SEC 8-K [TIER_3_UNPARSED_SEC_STUB] NORD (score=15.0): 8-K - Nordicus Partners Corp (0001011060) (Filer)",
+        "detail": "action=LOW_CLARITY_CASH_WAIT \u00b7 tier=TIER_3_UNPARSED_SEC_STUB \u00b7 items=[7.01,9.01] \u00b7 https://www.sec.gov/Archives/edgar/data/1011060/000149315226055059/0001493152-26-055059-index.htm"
+      },
+      {
+        "id": "fr-adm-1796249776-d56d72ce68ab",
+        "ts_et": "2026-12-02 17:16:16 ET",
+        "ts_utc": "2026-12-02T22:16:16Z",
+        "category": "ADMITTED",
+        "symbols": [
+          "AVGO",
+          "ELV"
+        ],
+        "summary": "ADMITTED 2 candidate(s): AVGO, ELV",
+        "detail": "AVGO (lead NVDA) score=100.0 [ADMITTED] | ELV (lead HUM) score=100.0 [ADMITTED] \u00b7 phase=POST_CLOSE_AUDIT"
+      },
+      {
+        "id": "fr-blk-1796249776-3aaa9c8c0661",
+        "ts_et": "2026-12-02 17:16:16 ET",
+        "ts_utc": "2026-12-02T22:16:16Z",
+        "category": "BLOCKED",
+        "symbols": [
+          "AMAT",
+          "ANET",
+          "COHR",
+          "KLAC",
+          "LITE",
+          "LRCX",
+          "NOW",
+          "NVO"
+        ],
+        "summary": "BLOCKED gate summary: 25 BELOW_INTRADAY_VWAP, 16 BELOW_930_INTRADAY_OPEN, 16 UNQUALIFIED",
+        "detail": "Examples: AMAT->KLAC (sc=82.5, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); LLY->NVO (sc=79.0, BELOW_INTRADAY_VWAP); CRM->NOW (sc=60.0, BELOW_930_INTRADAY_OPEN+BELOW_INTRADAY_VWAP); NVDA->LITE (sc=58.0, UNQUALIFIED); NVDA->COHR (sc=58.0, BELOW_INTRADAY_VWAP)"
       }
     ]
   },
@@ -2976,8 +3242,8 @@
       "date": "2026-12-02",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:16:04.189907+00:00",
-      "observed_at_et": "2026-12-02 17:16:04 ET",
+      "observed_at": "2026-12-02T22:16:49.266188+00:00",
+      "observed_at_et": "2026-12-02 17:16:49 ET",
       "fill_count": 3,
       "realized_gross": "9.00",
       "realized_net": null,
@@ -3052,8 +3318,8 @@
       "date": "2026-12-01",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:16:04.384925+00:00",
-      "observed_at_et": "2026-12-02 17:16:04 ET",
+      "observed_at": "2026-12-02T22:16:49.481587+00:00",
+      "observed_at_et": "2026-12-02 17:16:49 ET",
       "fill_count": 14,
       "realized_gross": "-334.00",
       "realized_net": null,
@@ -3342,8 +3608,8 @@
       "date": "2026-11-30",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:16:04.580744+00:00",
-      "observed_at_et": "2026-12-02 17:16:04 ET",
+      "observed_at": "2026-12-02T22:16:49.682993+00:00",
+      "observed_at_et": "2026-12-02 17:16:49 ET",
       "fill_count": 10,
       "realized_gross": "32.00",
       "realized_net": null,
@@ -3576,8 +3842,8 @@
       "date": "2026-11-27",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:16:04.777067+00:00",
-      "observed_at_et": "2026-12-02 17:16:04 ET",
+      "observed_at": "2026-12-02T22:16:49.877553+00:00",
+      "observed_at_et": "2026-12-02 17:16:49 ET",
       "fill_count": 2,
       "realized_gross": "10.00",
       "realized_net": null,
@@ -3638,8 +3904,8 @@
       "date": "2026-11-25",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:16:05.038467+00:00",
-      "observed_at_et": "2026-12-02 17:16:05 ET",
+      "observed_at": "2026-12-02T22:16:50.139323+00:00",
+      "observed_at_et": "2026-12-02 17:16:50 ET",
       "fill_count": 58,
       "realized_gross": "28.59",
       "realized_net": null,
@@ -4694,8 +4960,8 @@
       "date": "2026-11-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-02T22:16:05.234879+00:00",
-      "observed_at_et": "2026-12-02 17:16:05 ET",
+      "observed_at": "2026-12-02T22:16:50.335716+00:00",
+      "observed_at_et": "2026-12-02 17:16:50 ET",
       "fill_count": 19,
       "realized_gross": "3.74",
       "realized_net": null,
