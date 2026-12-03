@@ -358,41 +358,41 @@
     <!-- 5. MOBILE CHATGPT INTAKE & BOUNDED PAPER OVERRIDES -->
     <section class="card" data-section="intake">
       <div class="card-head">
-        <span class="card-title">5 · iPhone ChatGPT Intake &amp; Live Paper Tuning</span>
+        <span class="card-title">5 · Research &amp; Policy Monitor · D-003 Freeze</span>
         <span class="pill pill-ok mono" id="intake-status-pill">PAPER LOCK · REAL $ OFF</span>
       </div>
       <div class="stat-sub">
-        Paste research/catalyst notes from ChatGPT on your phone or adjust bounded Paper AUTO gates during trading hours (syncs to Render &amp; Mac on the next 15s cycle; real-money execution remains locked off).
+        Read-only paper monitor. D-003 freezes policy updates, allocation changes, resume and reset. Real-money execution remains off.
       </div>
 
       <div class="intake-field">
         <label class="stat-label" for="intake-note">Paste ChatGPT Catalyst / Setup Note (Auto-Scores &amp; Stages)</label>
-        <textarea id="intake-note" class="intake-textarea" placeholder="e.g. NVDA breakout on hyperscaler capex raise; watch VRT and POWL call spreads…"></textarea>
+        <textarea id="intake-note" disabled aria-disabled="true" class="intake-textarea" placeholder="e.g. NVDA breakout on hyperscaler capex raise; watch VRT and POWL call spreads…"></textarea>
       </div>
 
       <div class="grid-2">
         <div class="intake-field">
           <label class="stat-label" for="intake-watched">+ Watch Tickers (Comma-Separated)</label>
-          <input id="intake-watched" class="intake-input mono" type="text" autocapitalize="characters" placeholder="NVDA, VRT, POWL">
+          <input id="intake-watched" disabled aria-disabled="true" class="intake-input mono" type="text" autocapitalize="characters" placeholder="NVDA, VRT, POWL">
         </div>
         <div class="intake-field">
           <label class="stat-label" for="intake-blocked">⛔ Block Tickers Today</label>
-          <input id="intake-blocked" class="intake-input mono" type="text" autocapitalize="characters" placeholder="e.g. SMCI">
+          <input id="intake-blocked" disabled aria-disabled="true" class="intake-input mono" type="text" autocapitalize="characters" placeholder="e.g. SMCI">
         </div>
       </div>
 
       <div class="grid-3">
         <div class="intake-field">
           <label class="stat-label" for="intake-spread">Max Option Spread % (1–15%)</label>
-          <input id="intake-spread" class="intake-input mono" type="number" step="0.5" min="1" max="15" value="8.0">
+          <input id="intake-spread" disabled aria-disabled="true" class="intake-input mono" type="number" step="0.5" min="1" max="15" value="8.0">
         </div>
         <div class="intake-field">
           <label class="stat-label" for="intake-alloc">Max Trade Size $ ($100–$1k)</label>
-          <input id="intake-alloc" class="intake-input mono" type="number" step="50" min="100" max="1000" value="350">
+          <input id="intake-alloc" disabled aria-disabled="true" class="intake-input mono" type="number" step="50" min="100" max="1000" value="350">
         </div>
         <div class="intake-field">
           <label class="stat-label" for="intake-pause">New Entries Gate</label>
-          <select id="intake-pause" class="intake-input">
+          <select id="intake-pause" disabled aria-disabled="true" class="intake-input">
             <option value="false">ACTIVE (Allow Admitted)</option>
             <option value="true">PAUSED (Ratchets/Exits Only)</option>
           </select>
@@ -400,8 +400,8 @@
       </div>
 
       <div class="row-between" style="padding-top:4px;">
-        <button type="button" class="btn btn-primary" id="btn-submit-intake">📲 Apply Live Paper Update</button>
-        <button type="button" class="btn" id="btn-reset-intake">↺ Reset Defaults</button>
+        <button type="button" class="btn btn-primary" id="btn-submit-intake" disabled aria-disabled="true">D-003 · Updates Frozen</button>
+        <button type="button" class="btn" id="btn-reset-intake" disabled aria-disabled="true">D-003 · Reset Frozen</button>
       </div>
       <div class="stat-sub mono" id="intake-feedback" style="color:var(--lime);"></div>
 
@@ -430,6 +430,28 @@
     const STORAGE_KEY = 'bully_live_mirror_snapshot_v1';
 
     let currentSnap = null;
+    let snapshotEpoch = 0;
+    let fetchFailed = true;
+
+    function safeRows(value) {
+      return Array.isArray(value) ? value.filter(row => row && typeof row === 'object' && !Array.isArray(row)) : [];
+    }
+    function escHtml(s) {
+      return String(s ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    }
+    function admitsSnapshot(data) {
+      return data?.schema === 'bully.live-mirror.v1' && data.trading_enabled === false
+        && data.paper_trading_only !== false && (data.covid_leak_count == null || data.covid_leak_count === 0)
+        && sourceAgeSeconds(data.generated_at) !== null;
+    }
+    function verifiedPaper(data) {
+      return admitsSnapshot(data) && data.paper_trading_only === true && data.covid_leak_count === 0;
+    }
+    function sourceAgeSeconds(epochSeconds, nowMs = Date.now()) {
+      return typeof epochSeconds === 'number' && Number.isFinite(epochSeconds) && epochSeconds > 0
+        && Number.isFinite(nowMs) && nowMs >= epochSeconds * 1000 ? (nowMs - epochSeconds * 1000) / 1000 : null;
+    }
+
     let selectedDate = null;
     let lastFetchSuccessMs = 0;
     let activeSourceLabel = 'INITIALIZING';
@@ -472,7 +494,7 @@
         const res = await fetch(url + sep + 't=' + Date.now(), { cache: 'no-store', signal: ctrl.signal });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
-        if (data && data.schema === 'bully.live-mirror.v1' && data.trading_enabled === false) {
+        if (admitsSnapshot(data)) {
           return data;
         }
         throw new Error('Invalid schema');
@@ -482,6 +504,7 @@
     }
 
     async function refreshSnapshot() {
+      const epoch = ++snapshotEpoch;
       // Cloud-first priority when running on GitHub Pages / cellular (zero 4.5s Tailscale timeout when Mac sleeps!)
       const isLocalOrTs = location.hostname === '127.0.0.1' || location.hostname === 'localhost' || location.hostname.endsWith('.ts.net');
       const ordered = isLocalOrTs
@@ -492,8 +515,11 @@
         try {
           const data = await tryFetchUrl(u, u.startsWith('/api') ? 5000 : 4500);
           const prevToday = currentSnap?.today_date || null;
+          if (epoch !== snapshotEpoch) return;
+          if (currentSnap && Number(data.generated_at) < Number(currentSnap.generated_at)) continue;
           currentSnap = data;
           lastFetchSuccessMs = Date.now();
+          fetchFailed = false;
           if (u.includes('mirror-snapshot')) {
             activeSourceLabel = 'LIVE MAC STREAM';
           } else if (data.publisher_host === 'render_cloud') {
@@ -509,12 +535,12 @@
           return;
         } catch (_) {}
       }
-      updateConnectionBanner(true);
+      if (epoch === snapshotEpoch) { fetchFailed = true; updateConnectionBanner(true); }
     }
 
-    function updateConnectionBanner(failed = false) {
+    function updateConnectionBanner(failed = fetchFailed) {
       const now = Date.now();
-      const snapAgeSec = currentSnap?.generated_at ? Math.max(0, Math.floor(now / 1000 - currentSnap.generated_at)) : null;
+      const snapAgeSec = sourceAgeSeconds(currentSnap?.generated_at, now);
       const pill = $('conn-pill');
       const txt = $('conn-text');
       const strip = $('status-strip');
@@ -533,7 +559,11 @@
 
       const hbAge = currentSnap.runtime?.heartbeat_age_seconds;
       const reconAge = currentSnap.runtime?.reconciliation_age_seconds;
-      const isFresh = !failed && snapAgeSec !== null && snapAgeSec <= 60;
+      const validAge = value => typeof value === 'number' && Number.isFinite(value) && value >= 0;
+      const isFresh = !failed && lastFetchSuccessMs > 0 && verifiedPaper(currentSnap)
+        && snapAgeSec !== null && snapAgeSec < 5
+        && validAge(hbAge) && hbAge + snapAgeSec < 5
+        && validAge(reconAge) && reconAge + snapAgeSec < 5;
       const sessWin = String(currentSnap.runtime?.session_window || '');
       const isRthStale = snapAgeSec !== null && snapAgeSec > 300 && (sessWin === 'REGULAR_SESSION_OPEN' || sessWin === 'REGULAR_RTH');
 
@@ -557,7 +587,7 @@
         pill.className = 'pill pill-ok';
         txt.textContent = activeSourceLabel + ' · LIVE';
         strip.className = 'status-strip';
-        line.textContent = `Synced ${snapAgeSec}s ago · Engine ${currentSnap.runtime?.state || 'RECONCILED'} · Broker reconcile ${reconAge != null ? reconAge + 's' : 'fresh'} · Trading disabled`;
+        line.textContent = `Synced ${snapAgeSec}s ago · Engine ${currentSnap.runtime?.state || 'UNVERIFIED'} · Broker reconcile ${reconAge != null ? reconAge + 's' : 'Unavailable'} · Trading disabled`;
       } else if (isRthStale) {
         const staleMins = Math.floor(snapAgeSec / 60);
         pill.className = 'pill pill-err';
@@ -566,18 +596,18 @@
         line.textContent = `⚠️ DEAD-MAN'S SWITCH: Render Cloud heartbeat stalled >5 min during RTH (${staleMins}m old · last ${currentSnap.generated_at_et || 'unknown'}) — check Render / Mac failover!`;
       } else {
         pill.className = 'pill pill-warn';
-        txt.textContent = activeSourceLabel + (snapAgeSec != null ? ` (${snapAgeSec}s old)` : '');
+        txt.textContent = (failed ? 'DISCONNECTED · ' : !verifiedPaper(currentSnap) ? 'UNVERIFIED · ' : 'DATED SNAPSHOT · ') + activeSourceLabel + (snapAgeSec != null ? ` (${snapAgeSec}s old)` : '');
         strip.className = 'status-strip aged';
         line.textContent = `Showing latest synced snapshot (${currentSnap.generated_at_et || 'retained'}) · Never interpret aged data as flat positions or zero trades.`;
       }
     }
 
     function render(data) {
-      updateConnectionBanner(false);
+      updateConnectionBanner();
 
       // 1. Account & Performance
       const acct = data.account || {};
-      $('acct-badge').textContent = acct.account_id ? `PAPER · ${acct.account_id.slice(0, 8)}` : 'PAPER ACCOUNT';
+      $('acct-badge').textContent = acct.account_id ? `PAPER · ${String(acct.account_id).slice(0, 8)}` : 'PAPER ACCOUNT';
       $('val-equity').textContent = fmtUsd(acct.equity);
       $('val-cash-bp').textContent = `Cash: ${fmtUsd(acct.cash)} · Buying Power: ${fmtUsd(acct.buying_power)}`;
 
@@ -623,14 +653,14 @@
       // 2. Runtime & AUTO Decisions
       const rt = data.runtime || {};
       $('policy-badge').textContent = rt.policy_version || 'bs7-progressive-gain-ratchet-v2';
-      $('val-engine-state').textContent = rt.enabled ? `AUTO ENABLED · ${rt.state}` : `OBSERVE ONLY · ${rt.state}`;
+      $('val-engine-state').textContent = rt.enabled && verifiedPaper(data) && !fetchFailed && sourceAgeSeconds(data.generated_at) !== null && sourceAgeSeconds(data.generated_at) < 5 ? `PAPER AUTO · ${rt.state || 'UNVERIFIED'} · REAL-MONEY OFF` : `OBSERVE ONLY · ${rt.state}`;
       $('val-engine-state').className = 'stat-val ' + (rt.enabled && rt.state === 'RECONCILED' ? 'pos' : 'neu');
       $('sub-engine-age').textContent = `Heartbeat ${rt.heartbeat_age_seconds ?? '—'}s · Broker reconcile ${rt.reconciliation_age_seconds ?? '—'}s (${rt.reconciliation_at_et || '—'})`;
-      $('val-session-gate').textContent = (rt.session_window || '').replaceAll('_', ' ');
+      $('val-session-gate').textContent = String(rt.session_window || '').replaceAll('_', ' ');
       $('sub-allocation-rule').textContent = rt.allocation_rule || '$1,000 max/trade · Max 10 pos · Flatten 15:50 ET';
 
       const dec = data.auto_decisions || {};
-      const cands = dec.live_candidates || [];
+      const cands = safeRows(dec.live_candidates);
       $('admitted-count-pill').textContent = `${dec.admitted_count || cands.length} Admitted`;
 
       const candList = $('candidates-list');
@@ -638,22 +668,22 @@
       cands.slice(0, 12).forEach(c => {
         const el = document.createElement('div');
         el.className = 'item';
-        const tags = (c.reasons || []).map(r => `<span class="pill pill-cyan" style="font-size:9px;padding:1px 6px;">${r}</span>`).join(' ');
+        const tags = (Array.isArray(c.reasons) ? c.reasons : []).map(r => `<span class="pill pill-cyan" style="font-size:9px;padding:1px 6px;">${escHtml(r)}</span>`).join(' ');
         el.innerHTML = `
           <div class="row-between">
             <div>
-              <span class="sym">${c.symbol}</span>
-              <span class="stat-sub" style="margin-left:6px;">${c.name || ''}</span>
+              <span class="sym">${escHtml(c.symbol)}</span>
+              <span class="stat-sub" style="margin-left:6px;">${escHtml(c.name || '')}</span>
             </div>
             <div style="display:flex;gap:6px;align-items:center;">
-              <span class="pill ${c.action_state === 'ACTIVE_IN_PORTFOLIO' ? 'pill-ok' : 'pill-purple'}">${c.action_state}</span>
-              <span class="mono" style="font-weight:800;font-size:13px;color:var(--lime);">Score ${Number(c.score).toFixed(1)}</span>
+              <span class="pill ${c.action_state === 'ACTIVE_IN_PORTFOLIO' ? 'pill-ok' : 'pill-purple'}">${escHtml(c.action_state)}</span>
+              <span class="mono" style="font-weight:800;font-size:13px;color:var(--lime);">Score ${(Number.isFinite(Number(c.score)) ? Number(c.score).toFixed(1) : 'Unavailable')}</span>
             </div>
           </div>
-          <div class="score-bar-wrap"><div class="score-bar" style="width:${Math.min(100, Math.max(10, Number(c.score)))}%"></div></div>
+          <div class="score-bar-wrap"><div class="score-bar" style="width:${(Number.isFinite(Number(c.score)) ? Math.min(100, Math.max(10, Number(c.score))) : 0)}%"></div></div>
           <div class="row-between">
             <div style="display:flex;gap:4px;flex-wrap:wrap;">${tags}</div>
-            <span class="stat-sub mono">${c.direction}</span>
+            <span class="stat-sub mono">${escHtml(c.direction)}</span>
           </div>
         `;
         candList.append(el);
@@ -664,7 +694,7 @@
 
       const lifeList = $('lifecycle-list');
       lifeList.replaceChildren();
-      (dec.lifecycle_log || []).slice(0, 15).forEach(row => {
+      safeRows(dec.lifecycle_log).slice(0, 15).forEach(row => {
         const el = document.createElement('div');
         el.className = 'item';
         const pillClass = row.event_type === 'ORDER_SUBMITTED' || row.event_type === 'FILL'
@@ -676,13 +706,13 @@
         el.innerHTML = `
           <div class="row-between">
             <div>
-              <span class="sym">${row.symbol || 'PORTFOLIO'}</span>
-              <span class="pill ${pillClass}" style="margin-left:6px;">${row.event_type}</span>
-              <span class="mono stat-sub">${extra}</span>
+              <span class="sym">${escHtml(row.symbol || 'PORTFOLIO')}</span>
+              <span class="pill ${pillClass}" style="margin-left:6px;">${escHtml(row.event_type)}</span>
+              <span class="mono stat-sub">${escHtml(extra)}</span>
             </div>
-            <span class="mono stat-sub">${row.time_et}</span>
+            <span class="mono stat-sub">${escHtml(row.time_et)}</span>
           </div>
-          <div class="stat-sub" style="color:#e2e8f0;">${row.rationale || ''}</div>
+          <div class="stat-sub" style="color:#e2e8f0;">${escHtml(row.rationale || '')}</div>
         `;
         lifeList.append(el);
       });
@@ -690,12 +720,12 @@
       // 3. Open Positions & Ratchet Protection
       const posList = $('positions-list');
       posList.replaceChildren();
-      const openPos = data.open_positions || [];
+      const openPos = safeRows(data.open_positions);
       $('pos-count-pill').textContent = `${openPos.length} Open`;
 
       if (openPos.length === 0) {
         $('pos-summary-line').textContent = `100% Cash Protected (${fmtUsd(acct.cash)} in cash · $0.00 overnight exposure after 15:50 ET mandatory flattening).`;
-        const flat = dec.last_flattened_positions || [];
+        const flat = safeRows(dec.last_flattened_positions);
         if (flat.length > 0) {
           const banner = document.createElement('div');
           banner.className = 'item';
@@ -704,7 +734,7 @@
               <span style="font-weight:700;color:var(--cyan);">Last 15:50 ET Flattened Positions (${flat.length} closed to cash)</span>
               <span class="pill pill-ok">0 OVERNIGHT RISK</span>
             </div>
-            <div class="stat-sub">${flat.map(f => `<strong style="color:#fff;">${f.symbol}</strong> (${f.time_et.slice(11)})`).join(' · ')}</div>
+            <div class="stat-sub">${flat.map(f => `<strong style="color:#fff;">${escHtml(f.symbol)}</strong> (${escHtml(String(f.time_et || '').slice(11))})`).join(' · ')}</div>
           `;
           posList.append(banner);
         }
@@ -718,8 +748,8 @@
           el.innerHTML = `
             <div class="row-between">
               <div>
-                <span class="sym">${p.symbol}</span>
-                <span class="stat-sub mono" style="margin-left:6px;">${p.side.toUpperCase()} · ${p.qty} sh</span>
+                <span class="sym">${escHtml(p.symbol)}</span>
+                <span class="stat-sub mono" style="margin-left:6px;">${escHtml(String(p.side || 'Unavailable').toUpperCase())} · ${escHtml(p.qty)} sh</span>
               </div>
               <span class="mono ${pl >= 0 ? 'pos' : 'neg'}" style="font-weight:800;font-size:14px;">${fmtUsd(pl, true)} (${pl >= 0 ? '+' : ''}${plpc.toFixed(2)}%)</span>
             </div>
@@ -729,8 +759,8 @@
               <div class="stat"><span class="stat-label">Exposure</span><span class="stat-val mono">${fmtUsd(p.market_value)}</span></div>
             </div>
             <div class="row-between" style="padding-top:4px;">
-              <span class="pill pill-cyan mono">${p.ratchet_tier || 'Tier 0'}</span>
-              <span class="mono stat-sub">Locked Stop Floor: <strong style="color:#fff;">${fmtUsd(p.stop_floor)}</strong></span>
+              <span class="pill pill-cyan mono">${escHtml(p.ratchet_tier || 'Tier 0')}</span>
+              <span class="mono stat-sub">Non-Guaranteed Policy Stop: <strong style="color:#fff;">${fmtUsd(p.stop_floor)}</strong></span>
             </div>
           `;
           posList.append(el);
@@ -740,7 +770,7 @@
       // 4. Confirmed Trades & Multi-Day History
       const tabsEl = $('date-tabs');
       tabsEl.replaceChildren();
-      (data.available_dates || []).forEach(d => {
+      (Array.isArray(data.available_dates) ? data.available_dates : []).filter(d => typeof d === 'string').forEach(d => {
         const s = (data.sessions && data.sessions[d]) || {};
         const btn = document.createElement('button');
         btn.type = 'button';
@@ -769,7 +799,7 @@
 
       const symList = $('symbols-summary-list');
       symList.replaceChildren();
-      const symSummaries = activeSession.symbols_summary || [];
+      const symSummaries = safeRows(activeSession.symbols_summary);
       if (symSummaries.length === 0) {
         const empty = document.createElement('div');
         empty.className = 'item stat-sub';
@@ -784,13 +814,13 @@
           el.innerHTML = `
             <div class="row-between">
               <div>
-                <span class="sym">${s.symbol}</span>
-                <span class="pill ${s.state === 'OPEN' ? 'pill-ok' : 'pill-cyan'}" style="margin-left:6px;">${s.state} · ${s.fill_count} fills</span>
+                <span class="sym">${escHtml(s.symbol)}</span>
+                <span class="pill ${s.state === 'OPEN' ? 'pill-ok' : 'pill-cyan'}" style="margin-left:6px;">${escHtml(s.state)} · ${escHtml(s.fill_count)} fills</span>
               </div>
               <span class="mono ${rgClass}" style="font-weight:800;font-size:13px;">Gross: ${rg != null ? fmtUsd(rg, true) : 'No closing sell'}</span>
             </div>
             <div class="stat-sub mono">
-              Bought: ${s.buy_qty} sh (avg ${fmtUsd(s.avg_buy_price)}) · Sold: ${s.sell_qty} sh (avg ${fmtUsd(s.avg_sell_price)}) · Net: Unavailable (fees unknown)
+              Bought: ${escHtml(s.buy_qty)} sh (avg ${fmtUsd(s.avg_buy_price)}) · Sold: ${escHtml(s.sell_qty)} sh (avg ${fmtUsd(s.avg_sell_price)}) · Net: Unavailable (fees unknown)
             </div>
           `;
           symList.append(el);
@@ -799,7 +829,7 @@
 
       const fillsList = $('fills-list');
       fillsList.replaceChildren();
-      const fills = activeSession.fills || [];
+      const fills = safeRows(activeSession.fills);
       if (fills.length === 0) {
         const empty = document.createElement('div');
         empty.className = 'item stat-sub';
@@ -814,18 +844,18 @@
           el.innerHTML = `
             <div class="row-between">
               <div>
-                <span class="sym">${f.symbol}</span>
-                <span class="${f.side === 'buy' ? 'buy-tag' : 'sell-tag'}" style="margin-left:6px;">${f.side.toUpperCase()}</span>
-                <span class="mono" style="margin-left:6px;font-weight:700;">${f.qty} @ ${fmtUsd(f.price)}</span>
+                <span class="sym">${escHtml(f.symbol)}</span>
+                <span class="${f.side === 'buy' ? 'buy-tag' : 'sell-tag'}" style="margin-left:6px;">${escHtml(String(f.side || 'Unavailable').toUpperCase())}</span>
+                <span class="mono" style="margin-left:6px;font-weight:700;">${escHtml(f.qty)} @ ${fmtUsd(f.price)}</span>
                 <span class="stat-sub mono">(${fmtUsd(f.notional)})</span>
               </div>
-              <span class="mono stat-sub">${f.time_et}</span>
+              <span class="mono stat-sub">${escHtml(f.time_et)}</span>
             </div>
             <div class="row-between">
-              <span class="mono stat-sub">Matched Gross P/L: <strong style="color:#fff;">${fgText}</strong> · Fee: ${f.fee != null ? fmtUsd(f.fee) : 'Unavailable'}</span>
+              <span class="mono stat-sub">Matched Gross P/L: <strong style="color:#fff;">${escHtml(fgText)}</strong> · Fee: ${f.fee != null ? fmtUsd(f.fee) : 'Unavailable'}</span>
             </div>
             <div class="mono stat-sub" style="font-size:10px;word-break:break-all;">
-              Order ID: ${f.order_id} · Activity ID: ${f.id}
+              Order ID: ${escHtml(f.order_id)} · Activity ID: ${escHtml(f.id)}
             </div>
           `;
           fillsList.append(el);
@@ -856,7 +886,7 @@
       }
       sum.textContent = `Accepted: ${rd.total_accepted_cards ?? 0} · Coverage: ${Number(rd.coverage_pct ?? 0).toFixed(1)}% (${Number(rd.testable_coverage_pct ?? 0).toFixed(1)}% testable) · Ready: ${rd.untested_ready ?? 0} · Gaps: ${rd.untested_data_gap ?? 0}`;
       plist.replaceChildren();
-      const papers = Array.isArray(rd.newest_papers) ? rd.newest_papers : [];
+      const papers = safeRows(rd.newest_papers);
       papers.slice(0, 3).forEach(p => {
         const el = document.createElement('div');
         el.className = 'stat-sub';
@@ -866,14 +896,21 @@
       });
     }
 
+    function isHardVeto(entry) {
+      return entry?.is_hard_veto === true || entry?.verdict === 'HARD_VETO'
+        || entry?.action === 'HARD_VETO_BLOCK_LONG'
+        || /(?:^| · )action=HARD_VETO_BLOCK_LONG(?: · |$)/.test(String(entry?.detail || ''));
+    }
+
     function renderDecisionStream(ds) {
       const box = $('mirror-ds-log');
       const pill = $('stream-count-pill');
       const foot = $('mirror-ds-foot');
       if (!box) return;
-      const entries = Array.isArray(ds?.entries) ? ds.entries : [];
+      const blocked = streamCatFilter === 'BLOCKED';
+      const entries = safeRows(blocked && Array.isArray(ds?.blocked_entries) ? ds.blocked_entries : ds?.entries);
       const filtered = entries.filter(e => {
-        if (streamCatFilter !== 'ALL' && String(e.category || '').toUpperCase() !== streamCatFilter) return false;
+        if (streamCatFilter === 'BLOCKED' ? !(e.category === 'BLOCKED' || isHardVeto(e)) : streamCatFilter !== 'ALL' && String(e.category || '').toUpperCase() !== streamCatFilter) return false;
         if (streamSymFilter) {
           const syms = Array.isArray(e.symbols) ? e.symbols.join(' ').toUpperCase() : '';
           const txt = (String(e.summary || '') + ' ' + String(e.detail || '')).toUpperCase();
@@ -881,8 +918,8 @@
         }
         return true;
       });
-      if (pill) pill.textContent = `${filtered.length} / ${ds?.total_events ?? entries.length} EVENTS`;
-      if (foot) foot.textContent = `Session: ${ds?.session_date_et || '—'} · Updated: ${ds?.updated_at_et || '—'} · Read-only (0% execution)`;
+      if (pill) pill.textContent = `${filtered.length} / ${(blocked ? ds?.blocked_total_events : ds?.total_events) ?? entries.length} EVENTS`;
+      if (foot) foot.textContent = `Session: ${ds?.session_date_et || '—'} · Updated: ${ds?.updated_at_et || '—'} · Read-only (0% execution) · Coverage: ${blocked ? ds?.blocked_coverage || 'embedded subset only' : ds?.coverage || 'embedded subset only'}`;
       syncPopoutTranscriptWindow(ds);
       box.replaceChildren();
       if (!filtered.length) {
@@ -900,7 +937,7 @@
         const cat = String(e.category || 'HEARTBEAT').toUpperCase();
         row.innerHTML = `
           <span style="color:#64748b;font-size:10px;">${escHtml(shortT)}</span>
-          <span class="ds-cat ds-cat-${escHtml(cat)}">${escHtml(cat)}</span>
+          <span class="ds-cat ds-cat-${escHtml(cat)}">${escHtml(cat)}${isHardVeto(e) ? " · HARD VETO" : ""}</span>
           <div style="min-width:0;overflow-wrap:anywhere;">
             <div style="color:#f1f5f9;font-weight:600;">${escHtml(e.summary || '')}</div>
             ${e.detail ? `<div style="color:#94a3b8;font-size:10px;">${escHtml(e.detail)}</div>` : ''}
@@ -918,7 +955,7 @@
       if (counts) {
         counts.textContent = `SEC: ${ch.sec_edgar?.count ?? 0} · AGY / Research: ${ch.chatgpt?.count ?? 0} · Shockwave: ${ch.shockwave_watch?.count ?? 0} · Benzinga: ${ch.benzinga?.count ?? 0}`;
       }
-      const items = Array.isArray(nf?.items) ? nf.items : [];
+      const items = safeRows(nf?.items);
       const filtered = items.filter(it => alertChannelFilter === 'ALL' || String(it.channel || '').toLowerCase() === alertChannelFilter);
       list.replaceChildren();
       if (!filtered.length) {
@@ -1089,9 +1126,6 @@
       if (el) el.addEventListener('input', () => { intakeFormDirty = true; });
     });
 
-    function escHtml(s) {
-      return String(s ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-    }
 
     function renderMobileOverrides(ov, syncInputs = false) {
       if (!ov || typeof ov !== 'object') return;
@@ -1116,7 +1150,7 @@
 
       const notesList = $('intake-notes-list');
       notesList.replaceChildren();
-      const notes = Array.isArray(ov.recent_notes) ? ov.recent_notes : [];
+      const notes = safeRows(ov.recent_notes);
       if (!notes.length) {
         const empty = document.createElement('div');
         empty.className = 'item stat-sub';
@@ -1144,28 +1178,9 @@
 
     async function submitMobileIntake(payload) {
       const fb = $('intake-feedback');
-      fb.style.color = 'var(--cyan)';
-      fb.textContent = 'Syncing mobile Paper update to local engine & Render Cloud…';
-      try {
-        const res = await fetch('/api/mobile-intake', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        });
-        const data = await res.json();
-        if (!res.ok) throw new Error(data.error || ('HTTP ' + res.status));
-        intakeFormDirty = false;
-        $('intake-note').value = '';
-        renderMobileOverrides(data, true);
-        fb.style.color = 'var(--lime)';
-        const noteMsg = data.last_ingested_notification
-          ? ` · Scored ${data.last_ingested_notification.symbol} (${data.last_ingested_notification.sentiment}, ${data.last_ingested_notification.confluence_score})`
-          : '';
-        fb.textContent = `✓ Live Paper overrides saved (${data.updated_at_et}) & queued for Render sync${noteMsg}`;
-      } catch (err) {
-        fb.style.color = 'var(--amber)';
-        fb.textContent = `Direct POST unavailable on static mirror (${err.message}). Open Mobile Server (:8888) on Wi-Fi/Tailscale or commit to data/mobile_live_overrides.json via ChatGPT Codex on your phone.`;
-      }
+      fb.style.color = 'var(--amber)';
+      fb.textContent = 'D-003 freeze · read-only paper monitor · no update submitted.';
+      return false;
     }
 
     $('btn-submit-intake').onclick = () => {
@@ -1218,7 +1233,7 @@
     // Load cached snapshot immediately so the page renders in <10ms without any blank flash
     try {
       const cached = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-      if (cached && cached.schema === 'bully.live-mirror.v1') {
+      if (admitsSnapshot(cached)) {
         currentSnap = cached;
         selectedDate = cached.default_active_date || cached.today_date;
         activeSourceLabel = 'CACHED SNAPSHOT';
@@ -1229,7 +1244,7 @@
     void refreshSnapshot();
     void refreshIntakeDirect();
     setInterval(() => { if (!document.hidden) void refreshSnapshot(); }, 6000);
-    setInterval(() => updateConnectionBanner(false), 1000);
+    setInterval(() => updateConnectionBanner(), 1000);
   </script>
 </body>
 </html>
