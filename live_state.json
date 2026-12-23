@@ -1,7 +1,7 @@
 {
-  "generated_at": 1798061208.0381632,
-  "generated_at_iso": "2026-12-23T21:26:48.038163+00:00",
-  "generated_at_et": "2026-12-23 16:26:48 ET",
+  "generated_at": 1798061279.0701804,
+  "generated_at_iso": "2026-12-23T21:27:59.070180+00:00",
+  "generated_at_et": "2026-12-23 16:27:59 ET",
   "today_date": "2026-12-23",
   "default_active_date": "2026-12-22",
   "publisher_host": "render_cloud",
@@ -41,8 +41,8 @@
     "disclosure": "BALANCES_WITHHELD"
   },
   "runtime": {
-    "observed_at": 1798061196.8312132,
-    "reconciliation_at": 1798061196.8309608,
+    "observed_at": 1798061279.4589462,
+    "reconciliation_at": null,
     "heartbeat_age_seconds": null,
     "reconciliation_age_seconds": null,
     "github_token_days_remaining": 87.0,
@@ -50,18 +50,18 @@
     "max_option_entry_spread_pct": 4.0,
     "execution_owner": "render",
     "configured_execution_owner": "render",
-    "status": "available",
-    "state": "RECONCILED",
+    "status": "unavailable",
+    "state": "NO_RUNTIME_OBSERVATION",
     "session_window": "AFTER_HOURS_CASH_PROTECTED",
     "session_phase": "AFTERHOURS",
     "active_session_date_et": "2026-12-23",
-    "observed_at_et": "2026-12-23 16:26:36 ET",
-    "reconciliation_at_et": "2026-12-23 16:26:36 ET",
+    "observed_at_et": "2026-12-23 16:27:59 ET",
+    "reconciliation_at_et": null,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
-    "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
+    "policy_sha256": null,
     "github_token_expires_on": "2027-03-20",
     "github_token_status": "OK",
-    "enabled": true,
+    "enabled": false,
     "configuration_safety_verified": true,
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 4.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3)",
@@ -360,15 +360,15 @@
     "live_candidates": []
   },
   "flight_recorder": {
-    "observed_at": 1798061176.409944,
+    "observed_at": 1798061247.440738,
     "admitted_count": 0.0,
     "admitted_candidates_total": 0.0,
     "blocked_candidates_total": 20.0,
     "schema": "bully.flight-recorder.v1",
-    "capture_id": "9fa375ceeaf444c7af0322513dcfb7b4",
-    "captured_at_utc": "2026-12-23T21:26:16.409944+00:00",
-    "timestamp_utc": "2026-12-23T21:26:16.409944+00:00",
-    "timestamp_et": "2026-12-23 16:26:16 ET",
+    "capture_id": "543d498a20ad4a3484e391f8569c92a2",
+    "captured_at_utc": "2026-12-23T21:27:27.440738+00:00",
+    "timestamp_utc": "2026-12-23T21:27:27.440738+00:00",
+    "timestamp_et": "2026-12-23 16:27:27 ET",
     "gate_phase": "POST_CLOSE_AUDIT",
     "input_scope": "LIVE_OBSERVATION",
     "research_partition": "LIVE_FORWARD_2026",
@@ -381,8 +381,8 @@
     "paper_trading_only": true,
     "covid_leak_count": 0,
     "persistence": {
-      "journal_bytes": 2721606.0,
-      "journal_mtime_epoch": 1798061177.5211134,
+      "journal_bytes": 2728843.0,
+      "journal_mtime_epoch": 1798061248.553453,
       "archive_file_count": 19.0,
       "status": "COMMITTED",
       "storage_tier": "PERSISTENT_RENDER_DISK",
@@ -426,6 +426,20 @@
     "channels": {},
     "summary": {},
     "items": [
+      {
+        "catalyst_score": 15.0,
+        "symbol": "WYFI",
+        "leader_ticker": null,
+        "follower_ticker": null,
+        "channel": "sec_edgar",
+        "published_at_utc": "2026-12-23T21:26:45+00:00",
+        "received_at_utc": "2026-12-23T21:27:20.308577+00:00",
+        "routing_tag": null,
+        "invalidation_state": null,
+        "is_hard_veto": false,
+        "headline": "Catalyst observation; details withheld",
+        "hard_veto_flags": []
+      },
       {
         "catalyst_score": 15.0,
         "symbol": "FTH",
@@ -669,20 +683,6 @@
         "hard_veto_flags": [
           "HARD_VETO"
         ]
-      },
-      {
-        "catalyst_score": 15.0,
-        "symbol": "PRTS",
-        "leader_ticker": null,
-        "follower_ticker": null,
-        "channel": "sec_edgar",
-        "published_at_utc": "2026-12-23T21:15:18+00:00",
-        "received_at_utc": "2026-12-23T21:16:20.411445+00:00",
-        "routing_tag": null,
-        "invalidation_state": null,
-        "is_hard_veto": false,
-        "headline": "Catalyst observation; details withheld",
-        "hard_veto_flags": []
       },
       {
         "catalyst_score": 15.0,
@@ -1047,7 +1047,7 @@
         "hard_veto_flags": []
       }
     ],
-    "updated_at_et": "2026-12-23 16:26:48 ET"
+    "updated_at_et": "2026-12-23 16:27:37 ET"
   },
   "decision_stream": {
     "trading_enabled": false,
@@ -1056,203 +1056,6 @@
     "schema": "bully.decision-stream.v1",
     "read_only": true,
     "entries": [
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:22 ET",
-        "ts_utc": "2026-12-23T21:21:22.489332Z",
-        "symbols": [
-          "SWRD"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:22 ET",
-        "ts_utc": "2026-12-23T21:21:22.489332Z",
-        "symbols": [
-          "CLNN"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:22 ET",
-        "ts_utc": "2026-12-23T21:21:22.489332Z",
-        "symbols": [
-          "AVAC"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:22 ET",
-        "ts_utc": "2026-12-23T21:21:22.489332Z",
-        "symbols": [
-          "TLWR"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:22 ET",
-        "ts_utc": "2026-12-23T21:21:22.489332Z",
-        "symbols": [
-          "AZIO"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:22 ET",
-        "ts_utc": "2026-12-23T21:21:22.489332Z",
-        "symbols": [
-          "BYOP"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:22 ET",
-        "ts_utc": "2026-12-23T21:21:22.489332Z",
-        "symbols": [
-          "EVRL"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:22 ET",
-        "ts_utc": "2026-12-23T21:21:22.489332Z",
-        "symbols": [
-          "SANA"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": null,
-        "ts_et": "2026-12-23 16:21:33 ET",
-        "ts_utc": "2026-12-23T21:21:33.261334Z",
-        "symbols": [
-          "AAL",
-          "DE",
-          "FN",
-          "LITE",
-          "MRVL",
-          "SMCI",
-          "TSM",
-          "VRT"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:21:47 ET",
-        "ts_utc": "2026-12-23T21:21:47.473635Z",
-        "symbols": [
-          "RGP"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "RADX"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "AZIO"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "TLWR"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "SWRD"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "YQAI"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "EDVA"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "CLNN"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "FUSE"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-23 16:22:15 ET",
-        "ts_utc": "2026-12-23T21:22:15.390873Z",
-        "symbols": [
-          "EVRL"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
       {
         "category": "SEC",
         "ts_et": "2026-12-23 16:22:15 ET",
@@ -2281,13 +2084,210 @@
         ],
         "summary": "Recorded operational event",
         "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:20 ET",
+        "ts_utc": "2026-12-23T21:27:20.308577Z",
+        "symbols": [
+          "WYFI"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": null,
+        "ts_et": "2026-12-23 16:27:27 ET",
+        "ts_utc": "2026-12-23T21:27:27.440738Z",
+        "symbols": [
+          "AAL",
+          "COHR",
+          "DE",
+          "LITE",
+          "MRVL",
+          "SMCI",
+          "TSM",
+          "VRT"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "CLNN"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "BYOP"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "UROY"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "OMSW"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "EDVA"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "SWRD"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "EVOH"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "SUNE"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "FUSE"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "AVAC"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "NTH"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "YQAI"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "TLWR"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "AZIO"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "RADX"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "EVRL"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
+      },
+      {
+        "category": "SEC",
+        "ts_et": "2026-12-23 16:27:37 ET",
+        "ts_utc": "2026-12-23T21:27:37.024709Z",
+        "symbols": [
+          "BOF"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
       }
     ],
     "counts_by_category": {},
     "available_dates": [],
-    "total_events": 25188.0,
+    "total_events": 25207.0,
     "session_date_et": "2026-12-23",
-    "updated_at_et": "2026-12-23 16:26:50 ET"
+    "updated_at_et": "2026-12-23 16:28:00 ET"
   },
   "research_digest": {
     "total_accepted_cards": 6.0,
@@ -2364,8 +2364,8 @@
       "date": "2026-12-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-23T21:26:49.006888+00:00",
-      "observed_at_et": "2026-12-23 16:26:49 ET",
+      "observed_at": "2026-12-23T21:27:59.865562+00:00",
+      "observed_at_et": "2026-12-23 16:27:59 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2381,8 +2381,8 @@
       "date": "2026-12-22",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-23T21:26:49.208551+00:00",
-      "observed_at_et": "2026-12-23 16:26:49 ET",
+      "observed_at": "2026-12-23T21:28:00.064174+00:00",
+      "observed_at_et": "2026-12-23 16:28:00 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2502,8 +2502,8 @@
       "date": "2026-12-21",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-23T21:26:49.413282+00:00",
-      "observed_at_et": "2026-12-23 16:26:49 ET",
+      "observed_at": "2026-12-23T21:28:00.269635+00:00",
+      "observed_at_et": "2026-12-23 16:28:00 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2761,8 +2761,8 @@
       "date": "2026-12-18",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-23T21:26:49.614962+00:00",
-      "observed_at_et": "2026-12-23 16:26:49 ET",
+      "observed_at": "2026-12-23T21:28:00.474966+00:00",
+      "observed_at_et": "2026-12-23 16:28:00 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -3245,8 +3245,8 @@
       "date": "2026-12-17",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-23T21:26:49.866262+00:00",
-      "observed_at_et": "2026-12-23 16:26:49 ET",
+      "observed_at": "2026-12-23T21:28:00.727299+00:00",
+      "observed_at_et": "2026-12-23 16:28:00 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -3888,8 +3888,8 @@
       "date": "2026-12-16",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-23T21:26:50.064372+00:00",
-      "observed_at_et": "2026-12-23 16:26:50 ET",
+      "observed_at": "2026-12-23T21:28:00.947288+00:00",
+      "observed_at_et": "2026-12-23 16:28:00 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
