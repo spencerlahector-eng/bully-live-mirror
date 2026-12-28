@@ -304,7 +304,7 @@
         <div class="stat">
           <span class="stat-label">Session &amp; Risk Gate</span>
           <span class="stat-val" id="val-session-gate">—</span>
-          <span class="stat-sub" id="sub-allocation-rule">$350 max/trade · Spread &le; 8.0% · Call-Only · Flatten 15:50 ET</span>
+          <span class="stat-sub" id="sub-allocation-rule">Awaiting runtime policy</span>
         </div>
       </div>
 
@@ -384,14 +384,14 @@
       <div class="grid-3">
         <div class="intake-field">
           <label class="stat-label" for="intake-spread">Max Option Spread % (1–15%)</label>
-          <input id="intake-spread" disabled aria-disabled="true" class="intake-input mono" type="number" step="0.5" min="1" max="15" value="8.0">
+          <input id="intake-spread" disabled aria-disabled="true" class="intake-input mono" type="number" step="0.5" min="1" max="15" value="">
         </div>
         <div class="intake-field">
           <label class="stat-label" for="intake-alloc">Max Trade Size $ ($100–$1k)</label>
-          <input id="intake-alloc" disabled aria-disabled="true" class="intake-input mono" type="number" step="50" min="100" max="1000" value="350">
+          <input id="intake-alloc" disabled aria-disabled="true" class="intake-input mono" type="number" step="50" min="100" max="1000" value="">
         </div>
         <div class="intake-field">
-          <label class="stat-label" for="intake-pause">New Entries Gate</label>
+          <label class="stat-label" for="intake-pause">Stored mobile pause flag (historical)</label>
           <select id="intake-pause" disabled aria-disabled="true" class="intake-input">
             <option value="false">ACTIVE (Allow Admitted)</option>
             <option value="true">PAUSED (Ratchets/Exits Only)</option>
@@ -407,7 +407,7 @@
 
       <div class="stat" id="active-overrides-box">
         <span class="stat-label">Active Engine Mobile Overrides</span>
-        <span class="stat-val mono" id="val-active-overrides">Spread &le; 8.0% · Max $350/trade · Entries ACTIVE</span>
+        <span class="stat-val mono" id="val-active-overrides">Awaiting runtime policy</span>
         <span class="stat-sub mono" id="sub-active-overrides">Watched: None · Blocked: None</span>
       </div>
 
@@ -657,7 +657,7 @@
       $('val-engine-state').className = 'stat-val ' + (rt.enabled && rt.state === 'RECONCILED' ? 'pos' : 'neu');
       $('sub-engine-age').textContent = `Heartbeat ${rt.heartbeat_age_seconds ?? '—'}s · Broker reconcile ${rt.reconciliation_age_seconds ?? '—'}s (${rt.reconciliation_at_et || '—'})`;
       $('val-session-gate').textContent = String(rt.session_window || '').replaceAll('_', ' ');
-      $('sub-allocation-rule').textContent = rt.allocation_rule || '$1,000 max/trade · Max 10 pos · Flatten 15:50 ET';
+      $('sub-allocation-rule').textContent = rt.allocation_rule || 'Policy unavailable';
 
       const dec = data.auto_decisions || {};
       const cands = safeRows(dec.live_candidates);
@@ -862,9 +862,7 @@
         });
       }
 
-      if (data.mobile_overrides) {
-        renderMobileOverrides(data.mobile_overrides, false);
-      }
+      renderMobileOverrides(data.mobile_overrides || {}, true);
       renderDecisionStream(data.decision_stream);
       renderAlertsAndShockwave(data.notifications_feed);
       renderResearchDigest(data.research_digest);
@@ -1129,15 +1127,24 @@
 
     function renderMobileOverrides(ov, syncInputs = false) {
       if (!ov || typeof ov !== 'object') return;
-      const paused = Boolean(ov.pause_new_entries);
-      const spread = Number(ov.max_option_entry_spread_pct ?? 8.0).toFixed(1);
-      const alloc = Number(ov.max_allocation_per_trade_usd ?? 350).toFixed(0);
+      const rt = currentSnap?.runtime;
+      const age = sourceAgeSeconds(currentSnap?.generated_at);
+      const verified = age !== null && age <= 1200 && verifiedPaper(currentSnap)
+        && rt?.configuration_safety_verified === true && rt.state === 'RECONCILED'
+        && rt.status === 'available' && Number.isFinite(rt.max_option_entry_spread_pct)
+        && Number.isFinite(rt.max_allocation_per_trade_usd) && rt.max_option_entry_spread_pct === 4
+        && rt.max_allocation_per_trade_usd > 0;
+      const spread = verified ? rt.max_option_entry_spread_pct.toFixed(1) : '';
+      const alloc = verified ? rt.max_allocation_per_trade_usd.toFixed(0) : '';
+      const mismatch = verified && (ov.max_option_entry_spread_pct !== rt.max_option_entry_spread_pct
+        || ov.max_allocation_per_trade_usd !== rt.max_allocation_per_trade_usd);
       const watched = Array.isArray(ov.watched_symbols) ? ov.watched_symbols : [];
       const blocked = Array.isArray(ov.blocked_symbols) ? ov.blocked_symbols : [];
 
-      $('intake-status-pill').textContent = paused ? 'ENTRIES PAUSED · PAPER' : 'ENTRIES ACTIVE · PAPER';
-      $('intake-status-pill').className = 'pill mono ' + (paused ? 'pill-warn' : 'pill-ok');
-      $('val-active-overrides').textContent = `Spread ≤ ${spread}% · Max $${alloc}/trade · Entries ${paused ? 'PAUSED' : 'ACTIVE'}`;
+      $('intake-status-pill').textContent = !verified ? 'POLICY UNVERIFIED' :
+        mismatch ? 'MOBILE SETTINGS DIFFER · PAPER' : 'RUNTIME POLICY · PAPER';
+      $('intake-status-pill').className = 'pill mono ' + (!verified || mismatch ? 'pill-warn' : 'pill-ok');
+      $('val-active-overrides').textContent = verified ? `Runtime spread ≤ ${spread}% · Max $${alloc}/trade` : 'Runtime limits unavailable';
       $('sub-active-overrides').textContent = `Watched: ${watched.length ? watched.join(', ') : 'None'} · Blocked: ${blocked.length ? blocked.join(', ') : 'None'} · Updated: ${ov.updated_at_et || 'Baseline'}`;
 
       if (syncInputs || !intakeFormDirty) {
@@ -1145,7 +1152,7 @@
         $('intake-blocked').value = blocked.join(', ');
         $('intake-spread').value = spread;
         $('intake-alloc').value = alloc;
-        $('intake-pause').value = paused ? 'true' : 'false';
+        $('intake-pause').value = typeof ov.pause_new_entries === 'boolean' ? String(ov.pause_new_entries) : '';
       }
 
       const notesList = $('intake-notes-list');
@@ -1189,8 +1196,8 @@
         note: $('intake-note').value.trim(),
         watched_symbols: $('intake-watched').value,
         blocked_symbols: $('intake-blocked').value,
-        max_option_entry_spread_pct: Number($('intake-spread').value || 8.0),
-        max_allocation_per_trade_usd: Number($('intake-alloc').value || 350),
+        max_option_entry_spread_pct: $('intake-spread').valueAsNumber,
+        max_allocation_per_trade_usd: $('intake-alloc').valueAsNumber,
         pause_new_entries: $('intake-pause').value === 'true'
       });
     };
