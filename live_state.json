@@ -1,7 +1,7 @@
 {
-  "generated_at": 1798471802.7659574,
-  "generated_at_iso": "2026-12-28T15:30:02.765957+00:00",
-  "generated_at_et": "2026-12-28 10:30:02 ET",
+  "generated_at": 1798471856.1839437,
+  "generated_at_iso": "2026-12-28T15:30:56.183944+00:00",
+  "generated_at_et": "2026-12-28 10:30:56 ET",
   "today_date": "2026-12-28",
   "default_active_date": "2026-12-24",
   "publisher_host": "render_cloud",
@@ -41,8 +41,8 @@
     "disclosure": "BALANCES_WITHHELD"
   },
   "runtime": {
-    "observed_at": 1798471802.973514,
-    "reconciliation_at": 1798471801.433575,
+    "observed_at": 1798471856.8849442,
+    "reconciliation_at": null,
     "heartbeat_age_seconds": null,
     "reconciliation_age_seconds": null,
     "github_token_days_remaining": 82.0,
@@ -50,18 +50,18 @@
     "max_option_entry_spread_pct": 4.0,
     "execution_owner": "render",
     "configured_execution_owner": "render",
-    "status": "available",
-    "state": "RECONCILED",
+    "status": "unavailable",
+    "state": "NO_RUNTIME_OBSERVATION",
     "session_window": "REGULAR_SESSION_OPEN",
     "session_phase": "REGULAR_RTH",
     "active_session_date_et": "2026-12-28",
-    "observed_at_et": "2026-12-28 10:30:02 ET",
-    "reconciliation_at_et": "2026-12-28 10:30:01 ET",
+    "observed_at_et": "2026-12-28 10:30:56 ET",
+    "reconciliation_at_et": null,
     "policy_version": "bs7-progressive-gain-ratchet-v2",
-    "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
+    "policy_sha256": null,
     "github_token_expires_on": "2027-03-20",
     "github_token_status": "OK",
-    "enabled": true,
+    "enabled": false,
     "configuration_safety_verified": true,
     "allocation_rule": "$1,100 max/trade \u00b7 Option Spread <= 4.0% \u00b7 Call-Only \u00b7 Flatten 15:50 ET",
     "close_gate_rule": "15:50 ET Educated Exit (bs7-educated-exit-v3)",
@@ -71,8 +71,8 @@
     "admitted_count": 0,
     "decision_counts": {},
     "latest_reconcile": {
-      "timestamp_sec": 1798471801.0,
-      "time_et": "2026-12-28 10:30:01 ET"
+      "timestamp_sec": 1798471827.0,
+      "time_et": "2026-12-28 10:30:27 ET"
     },
     "lifecycle_log": [
       {
@@ -360,15 +360,15 @@
     "live_candidates": []
   },
   "flight_recorder": {
-    "observed_at": 1798471781.133104,
+    "observed_at": 1798471842.701764,
     "admitted_count": 0.0,
     "admitted_candidates_total": 0.0,
     "blocked_candidates_total": 3.0,
     "schema": "bully.flight-recorder.v1",
-    "capture_id": "99cbd9478ca948b5b373ac731be85ca0",
-    "captured_at_utc": "2026-12-28T15:29:41.133104+00:00",
-    "timestamp_utc": "2026-12-28T15:29:41.133104+00:00",
-    "timestamp_et": "2026-12-28 10:29:41 ET",
+    "capture_id": "b26b1572decf4dc0b397d5654198c384",
+    "captured_at_utc": "2026-12-28T15:30:42.701764+00:00",
+    "timestamp_utc": "2026-12-28T15:30:42.701764+00:00",
+    "timestamp_et": "2026-12-28 10:30:42 ET",
     "gate_phase": "RTH_ACTIVE_ENTRY_AND_RATCHET",
     "input_scope": "LIVE_OBSERVATION",
     "research_partition": "LIVE_FORWARD_2026",
@@ -381,8 +381,8 @@
     "paper_trading_only": true,
     "covid_leak_count": 0,
     "persistence": {
-      "journal_bytes": 2658037.0,
-      "journal_mtime_epoch": 1798471782.2341566,
+      "journal_bytes": 2660758.0,
+      "journal_mtime_epoch": 1798471844.5026045,
       "archive_file_count": 22.0,
       "status": "COMMITTED",
       "storage_tier": "PERSISTENT_RENDER_DISK",
@@ -1049,7 +1049,7 @@
         "hard_veto_flags": []
       }
     ],
-    "updated_at_et": "2026-12-28 10:30:07 ET"
+    "updated_at_et": "2026-12-28 10:30:57 ET"
   },
   "decision_stream": {
     "trading_enabled": false,
@@ -1058,23 +1058,6 @@
     "schema": "bully.decision-stream.v1",
     "read_only": true,
     "entries": [
-      {
-        "category": null,
-        "ts_et": "2026-12-28 08:38:42 ET",
-        "ts_utc": "2026-12-28T13:38:42.627376Z",
-        "symbols": [
-          "AAL",
-          "AMAT",
-          "CAMT",
-          "FN",
-          "IBM",
-          "LITE",
-          "SCCO",
-          "WDC"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
       {
         "category": "SEC",
         "ts_et": "2026-12-28 08:39:28 ET",
@@ -2526,13 +2509,21 @@
         "symbols": [],
         "summary": "Recorded operational event",
         "detail": null
+      },
+      {
+        "category": "HEARTBEAT",
+        "ts_et": "2026-12-28 10:30:42 ET",
+        "ts_utc": "2026-12-28T15:30:42.701764Z",
+        "symbols": [],
+        "summary": "Recorded operational event",
+        "detail": null
       }
     ],
     "counts_by_category": {},
     "available_dates": [],
-    "total_events": 474.0,
+    "total_events": 475.0,
     "session_date_et": "2026-12-28",
-    "updated_at_et": "2026-12-28 10:30:09 ET"
+    "updated_at_et": "2026-12-28 10:30:59 ET"
   },
   "research_digest": {
     "total_accepted_cards": 6.0,
@@ -2609,8 +2600,8 @@
       "date": "2026-12-28",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T15:30:05.689376+00:00",
-      "observed_at_et": "2026-12-28 10:30:05 ET",
+      "observed_at": "2026-12-28T15:30:57.644922+00:00",
+      "observed_at_et": "2026-12-28 10:30:57 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2626,8 +2617,8 @@
       "date": "2026-12-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T15:30:06.632085+00:00",
-      "observed_at_et": "2026-12-28 10:30:06 ET",
+      "observed_at": "2026-12-28T15:30:58.138895+00:00",
+      "observed_at_et": "2026-12-28 10:30:58 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2837,8 +2828,8 @@
       "date": "2026-12-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T15:30:07.347696+00:00",
-      "observed_at_et": "2026-12-28 10:30:07 ET",
+      "observed_at": "2026-12-28T15:30:58.460315+00:00",
+      "observed_at_et": "2026-12-28 10:30:58 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2854,8 +2845,8 @@
       "date": "2026-12-22",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T15:30:08.117272+00:00",
-      "observed_at_et": "2026-12-28 10:30:08 ET",
+      "observed_at": "2026-12-28T15:30:58.848619+00:00",
+      "observed_at_et": "2026-12-28 10:30:58 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2975,8 +2966,8 @@
       "date": "2026-12-21",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T15:30:08.890923+00:00",
-      "observed_at_et": "2026-12-28 10:30:08 ET",
+      "observed_at": "2026-12-28T15:30:59.406622+00:00",
+      "observed_at_et": "2026-12-28 10:30:59 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -3234,8 +3225,8 @@
       "date": "2026-12-18",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T15:30:09.659125+00:00",
-      "observed_at_et": "2026-12-28 10:30:09 ET",
+      "observed_at": "2026-12-28T15:30:59.626523+00:00",
+      "observed_at_et": "2026-12-28 10:30:59 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
