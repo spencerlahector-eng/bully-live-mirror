@@ -1,9 +1,9 @@
 {
-  "generated_at": 1798474752.3472624,
-  "generated_at_iso": "2026-12-28T16:19:12.347262+00:00",
-  "generated_at_et": "2026-12-28 11:19:12 ET",
+  "generated_at": 1798474806.0696874,
+  "generated_at_iso": "2026-12-28T16:20:06.069687+00:00",
+  "generated_at_et": "2026-12-28 11:20:06 ET",
   "today_date": "2026-12-28",
-  "default_active_date": "2026-12-24",
+  "default_active_date": "2026-12-28",
   "publisher_host": "render_cloud",
   "trading_enabled": false,
   "paper_trading_only": true,
@@ -20,8 +20,8 @@
   "account": {
     "daily_change_pct": 0.0,
     "vs_baseline_pct": -22.15,
-    "open_positions_count": 0.0,
-    "total_confirmed_fills": 62.0,
+    "open_positions_count": 1.0,
+    "total_confirmed_fills": 65.0,
     "cumulative_realized_gross": -65.92,
     "cumulative_realized_gross_known_subtotal": -65.92,
     "status": "ACTIVE",
@@ -41,8 +41,8 @@
     "disclosure": "BALANCES_WITHHELD"
   },
   "runtime": {
-    "observed_at": 1798474747.649672,
-    "reconciliation_at": 1798474745.5725956,
+    "observed_at": 1798474803.2320318,
+    "reconciliation_at": 1798474796.441696,
     "heartbeat_age_seconds": null,
     "reconciliation_age_seconds": null,
     "github_token_days_remaining": 82.0,
@@ -55,8 +55,8 @@
     "session_window": "REGULAR_SESSION_OPEN",
     "session_phase": "REGULAR_RTH",
     "active_session_date_et": "2026-12-28",
-    "observed_at_et": "2026-12-28 11:19:07 ET",
-    "reconciliation_at_et": "2026-12-28 11:19:05 ET",
+    "observed_at_et": "2026-12-28 11:20:03 ET",
+    "reconciliation_at_et": "2026-12-28 11:19:56 ET",
     "policy_version": "bs7-progressive-gain-ratchet-v2",
     "policy_sha256": "93bd5a724c32e170abe88be88c805c97c70eb7975bd9895c59747c62d8a08063",
     "github_token_expires_on": "2027-03-20",
@@ -71,8 +71,8 @@
     "admitted_count": 0,
     "decision_counts": {},
     "latest_reconcile": {
-      "timestamp_sec": 1798474745.0,
-      "time_et": "2026-12-28 11:19:05 ET"
+      "timestamp_sec": 1798474804.0,
+      "time_et": "2026-12-28 11:20:04 ET"
     },
     "lifecycle_log": [
       {
@@ -1049,7 +1049,7 @@
         "hard_veto_flags": []
       }
     ],
-    "updated_at_et": "2026-12-28 11:19:06 ET"
+    "updated_at_et": "2026-12-28 11:20:13 ET"
   },
   "decision_stream": {
     "trading_enabled": false,
@@ -1058,16 +1058,6 @@
     "schema": "bully.decision-stream.v1",
     "read_only": true,
     "entries": [
-      {
-        "category": "SEC",
-        "ts_et": "2026-12-28 09:16:35 ET",
-        "ts_utc": "2026-12-28T14:16:35.207491Z",
-        "symbols": [
-          "ONCY"
-        ],
-        "summary": "Recorded operational event",
-        "detail": null
-      },
       {
         "category": "HEARTBEAT",
         "ts_et": "2026-12-28 09:17:06 ET",
@@ -2374,13 +2364,24 @@
         ],
         "summary": "Recorded operational event",
         "detail": null
+      },
+      {
+        "category": "TRADE",
+        "ts_et": "2026-12-28 11:19:29 ET",
+        "ts_utc": "2026-12-28T16:19:29.651233Z",
+        "symbols": [
+          "DHI",
+          "LEN"
+        ],
+        "summary": "Recorded operational event",
+        "detail": null
       }
     ],
     "counts_by_category": {},
     "available_dates": [],
-    "total_events": 519.0,
+    "total_events": 520.0,
     "session_date_et": "2026-12-28",
-    "updated_at_et": "2026-12-28 11:19:14 ET"
+    "updated_at_et": "2026-12-28 11:20:13 ET"
   },
   "research_digest": {
     "total_accepted_cards": 6.0,
@@ -2446,24 +2447,115 @@
       ]
     }
   },
-  "open_positions": [],
+  "open_positions": [
+    {
+      "qty": 4.0,
+      "avg_entry_price": 131.9,
+      "current_price": 131.9,
+      "market_value": 527.6,
+      "unrealized_pl": 0.0,
+      "unrealized_plpc": 0.0,
+      "unrealized_plpc_pct": 0.0,
+      "stop_floor": 127.94,
+      "eod_sell_qty": 4.0,
+      "eod_retain_qty": 0.0,
+      "dist_to_runner_pct": 1.5,
+      "symbol": "DHI",
+      "asset_class": "us_equity",
+      "eod_exit_decision": null,
+      "ratchet_tier": "Illustrative Non-Guaranteed Policy Stop",
+      "stop_floor_source": "ILLUSTRATIVE_POLICY_PROXY",
+      "stop_floor_non_guaranteed": true,
+      "ratchet_protection": {
+        "floor_price": 127.94,
+        "alpha": null,
+        "tier": "Illustrative Non-Guaranteed Policy Stop \u00b7 UNVERIFIED",
+        "source": "ILLUSTRATIVE_POLICY_PROXY",
+        "non_guaranteed": true,
+        "persistent_peak_verified": false,
+        "realizability": {
+          "Observed Peak": null,
+          "Actionable NBBO Peak": null,
+          "Realized Net Cash": null
+        },
+        "downside": {
+          "Observed Drawdown": null,
+          "Modeled Strategy Downside with Slippage/Spread": null,
+          "Non-Guaranteed Policy Stop": 127.94
+        }
+      }
+    }
+  ],
   "sessions": {
     "2026-12-28": {
-      "fill_count": 0.0,
+      "fill_count": 3.0,
       "realized_gross": 0.0,
       "account_fees": null,
-      "symbols_count": 0.0,
+      "symbols_count": 1.0,
       "closed_symbols_count": 0.0,
       "date": "2026-12-28",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T16:19:13.167888+00:00",
-      "observed_at_et": "2026-12-28 11:19:13 ET",
+      "observed_at": "2026-12-28T16:20:12.044713+00:00",
+      "observed_at_et": "2026-12-28 11:20:12 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
-      "symbols_summary": [],
-      "fills": []
+      "symbols_summary": [
+        {
+          "fill_count": 3.0,
+          "buy_qty": 4.0,
+          "avg_buy_price": 131.9,
+          "buy_notional": 527.6,
+          "sell_qty": 0.0,
+          "avg_sell_price": null,
+          "sell_notional": 0.0,
+          "realized_gross": null,
+          "symbol": "DHI",
+          "state": "OPEN",
+          "last_time_et": "2026-12-28 11:19:31 ET",
+          "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
+          "realized_net": null
+        }
+      ],
+      "fills": [
+        {
+          "qty": 1.0,
+          "price": 131.9,
+          "notional": 131.9,
+          "fee": null,
+          "realized_gross": null,
+          "symbol": "DHI",
+          "side": "buy",
+          "transaction_time": "2026-12-28T16:19:31.346053Z",
+          "time_et": "2026-12-28 11:19:31 ET",
+          "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN"
+        },
+        {
+          "qty": 1.0,
+          "price": 131.9,
+          "notional": 131.9,
+          "fee": null,
+          "realized_gross": null,
+          "symbol": "DHI",
+          "side": "buy",
+          "transaction_time": "2026-12-28T16:19:30.62157Z",
+          "time_et": "2026-12-28 11:19:30 ET",
+          "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN"
+        },
+        {
+          "qty": 2.0,
+          "price": 131.9,
+          "notional": 263.8,
+          "fee": null,
+          "realized_gross": null,
+          "symbol": "DHI",
+          "side": "buy",
+          "transaction_time": "2026-12-28T16:19:29.868668Z",
+          "time_et": "2026-12-28 11:19:29 ET",
+          "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN"
+        }
+      ]
     },
     "2026-12-24": {
       "fill_count": 11.0,
@@ -2474,8 +2566,8 @@
       "date": "2026-12-24",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T16:19:13.365873+00:00",
-      "observed_at_et": "2026-12-28 11:19:13 ET",
+      "observed_at": "2026-12-28T16:20:12.381659+00:00",
+      "observed_at_et": "2026-12-28 11:20:12 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2685,8 +2777,8 @@
       "date": "2026-12-23",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T16:19:13.574016+00:00",
-      "observed_at_et": "2026-12-28 11:19:13 ET",
+      "observed_at": "2026-12-28T16:20:12.632334+00:00",
+      "observed_at_et": "2026-12-28 11:20:12 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2702,8 +2794,8 @@
       "date": "2026-12-22",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T16:19:13.802693+00:00",
-      "observed_at_et": "2026-12-28 11:19:13 ET",
+      "observed_at": "2026-12-28T16:20:12.886401+00:00",
+      "observed_at_et": "2026-12-28 11:20:12 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -2823,8 +2915,8 @@
       "date": "2026-12-21",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T16:19:14.004772+00:00",
-      "observed_at_et": "2026-12-28 11:19:14 ET",
+      "observed_at": "2026-12-28T16:20:13.096102+00:00",
+      "observed_at_et": "2026-12-28 11:20:13 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
@@ -3082,8 +3174,8 @@
       "date": "2026-12-18",
       "status": "READY",
       "coverage": "COMPLETE",
-      "observed_at": "2026-12-28T16:19:14.207302+00:00",
-      "observed_at_et": "2026-12-28 11:19:14 ET",
+      "observed_at": "2026-12-28T16:20:13.796640+00:00",
+      "observed_at_et": "2026-12-28 11:20:13 ET",
       "accounting_status": "FIFO_MATCHED_GROSS_FEES_UNKNOWN",
       "fee_status": "PER_FILL_FEES_NOT_SUPPLIED",
       "realized_net": null,
